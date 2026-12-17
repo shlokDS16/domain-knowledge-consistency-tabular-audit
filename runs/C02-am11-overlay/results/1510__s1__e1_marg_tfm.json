@@ -1,0 +1,71 @@
+{
+ "rows": [
+  {
+   "table": "1510",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "V1",
+   "metric": "vpr",
+   "value": 0.25430579964850614,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "V1",
+   "metric": "vpr_mass",
+   "value": 0.022166979878302608,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "V1",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "V1",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.06946612855579339,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "V1"
+ ],
+ "device": "cuda",
+ "curves_file": "1510__s1__e1_marg_tfm.curves.npz",
+ "n_estimators_resolved": 2,
+ "K": 16,
+ "flat_floor_used": 3.7834979593753815e-06,
+ "exec_s": 27.645951986312866,
+ "peak_uss_gb": 2.4483184814453125,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 29.60345959663391,
+ "unit": "1510__s1__e1_marg_tfm",
+ "table": "1510",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 1,
+ "item": "e1_marg_tfm"
+}

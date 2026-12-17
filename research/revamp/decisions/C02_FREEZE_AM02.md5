@@ -1,0 +1,6 @@
+# C02 freeze amendment AM02 (2026-11-19 17:24 IST, PRP4-S17): GATE DATA S17 F-D1/F-D2: table_meta.json (pos, feature_map, drop/date cols, cap, source_sha256), the AM-01 test and dry-load script, and the freeze tool; no content change [adds to hash control: analysis/revamp/main/dryload_c02.py, analysis/revamp/main/table_meta.json, analysis/revamp/main/tests/test_am01_data.py, tools/freeze_c02.py]
+# Lists only the files AM02 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+88b56f39f231a2280bfc0717a3c5d403  analysis/revamp/main/dryload_c02.py
+bb8bfb144d9157dd7fee323771c6a064  analysis/revamp/main/table_meta.json
+96d3ebda14f01fef5b7d6515bd1ea858  analysis/revamp/main/tests/test_am01_data.py
+eb4a2b1952b1443ddc7a629ad33f1092  tools/freeze_c02.py

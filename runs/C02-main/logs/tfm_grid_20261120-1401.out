@@ -1,0 +1,87 @@
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=1.38 GB free=3.53 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=1.35 GB free=2.66 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.41 GB free=3.70 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.38 GB free=3.50 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.38 GB free=3.82 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.28 GB free=4.07 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.44 GB free=4.08 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.46 GB free=4.17 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.15 GB free=4.49 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.33 GB free=4.07 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.22 GB free=3.66 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=1.20 GB free=4.30 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.38 GB free=3.61 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.41 GB free=3.62 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.40 GB free=4.23 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.38 GB free=4.21 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.59 GB free=4.38 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.48 GB free=4.49 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.48 GB free=4.50 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.51 GB free=4.50 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.50 GB free=4.49 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.46 GB free=3.65 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.46 GB free=3.89 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.38 GB free=4.24 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.44 GB free=3.87 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.35 GB free=3.57 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.45 GB free=4.48 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.50 GB free=4.44 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.44 GB free=4.31 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}

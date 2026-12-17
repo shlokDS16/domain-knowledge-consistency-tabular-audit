@@ -1,0 +1,75 @@
+{
+ "rows": [
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_41",
+   "feature": "V1",
+   "metric": "vpr",
+   "value": 0.43977014451734636,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_41",
+   "feature": "V1",
+   "metric": "vpr_mass",
+   "value": 0.028379087129274536,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_41",
+   "feature": "V1",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_41",
+   "feature": "V1",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_41",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.06378120975540258,
+   "fold": -1
+  }
+ ],
+ "device": "cuda",
+ "grid": {
+  "n": 41,
+  "lo": 0.025,
+  "hi": 0.975
+ },
+ "n_estimators_resolved": 2,
+ "features": [
+  "V1"
+ ],
+ "K": 16,
+ "flat_floor_used": 3.7834979593753815e-06,
+ "exec_s": 40.52888512611389,
+ "peak_uss_gb": 2.506885528564453,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 42.15575456619263,
+ "unit": "1510__s0__e1_grid41",
+ "table": "1510",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "e1_grid41"
+}

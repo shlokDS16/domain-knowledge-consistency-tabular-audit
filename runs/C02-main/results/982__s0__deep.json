@@ -1,0 +1,27 @@
+{
+ "rows": [],
+ "arm_errors": {
+  "A18": "RuntimeError('all 16 configs failed: {0: \"ValueError(\\'NaN values in continuous columns are currently not allowed!\\')\", 1: \"ValueError(\\'NaN values in continuous columns are currently not allowed!\\')\", 2: \"ValueError(\\'NaN values in continuous columns are currently not allowed!\\')\", 3: \"ValueError(\\"
+ },
+ "features": [
+  "trestbps",
+  "chol"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 6.347477436065665e-05,
+ "exec_s": 29.201767206192017,
+ "peak_uss_gb": 0.6140937805175781,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 30.589200973510742,
+ "unit": "982__s0__deep",
+ "table": "982",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "deep"
+}

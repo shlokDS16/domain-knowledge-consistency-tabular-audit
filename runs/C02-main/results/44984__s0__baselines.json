@@ -1,0 +1,160 @@
+{
+ "rows": [
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "education",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "education",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "education",
+   "metric": "excl_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "education",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "",
+   "metric": "loss",
+   "value": 375.35464752677575,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "education",
+   "metric": "vpr",
+   "value": 0.24454469156525388,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "education",
+   "metric": "vpr_mass",
+   "value": 0.023404299126576537,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "education",
+   "metric": "excl_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "education",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "",
+   "metric": "loss",
+   "value": 370.77089650934994,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "education",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "education",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "education",
+   "metric": "excl_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "education",
+   "metric": "flat_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "",
+   "metric": "loss",
+   "value": 438.30908927693,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "education"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0002560094349564796,
+ "exec_s": 2.5181045532226562,
+ "peak_uss_gb": 0.12350082397460938,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 3.730494260787964,
+ "unit": "44984__s0__baselines",
+ "table": "44984",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "baselines"
+}

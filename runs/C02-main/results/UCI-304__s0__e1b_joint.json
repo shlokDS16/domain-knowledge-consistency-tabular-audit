@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.30833333333333335,
+   "fold": 0
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.2645,
+   "fold": 0
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.10833333333333334,
+   "fold": 0
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.1375,
+   "fold": 0
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.15,
+   "fold": 0
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.2265,
+   "fold": 0
+  }
+ ],
+ "counts": {
+  "A1": {
+   "diag_pairs": 120,
+   "diag_viol": 37,
+   "grid_pairs": 2000,
+   "grid_viol": 529
+  },
+  "A2": {
+   "diag_pairs": 120,
+   "diag_viol": 13,
+   "grid_pairs": 2000,
+   "grid_viol": 275
+  },
+  "A15a": {
+   "diag_pairs": 120,
+   "diag_viol": 18,
+   "grid_pairs": 2000,
+   "grid_viol": 453
+  }
+ },
+ "device": "cuda",
+ "features": [
+  "A51",
+  "A52",
+  "A53",
+  "A54"
+ ],
+ "K": 16,
+ "flat_floor_used": 1.2228596385568828e-05,
+ "exec_s": 978.4527461528778,
+ "peak_uss_gb": 2.4671897888183594,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 981.2760555744171,
+ "unit": "UCI-304__s0__e1b_joint",
+ "table": "UCI-304",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e1b_joint"
+}

@@ -1,0 +1,32 @@
+```json
+[
+  {"column": "Administrative", "sign": "none"},
+  {"column": "Administrative_Duration", "sign": "none"},
+  {"column": "Informational", "sign": "none"},
+  {"column": "Informational_Duration", "sign": "none"},
+  {"column": "ProductRelated", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "ProductRelated_Duration", "sign": "none"},
+  {"column": "BounceRates", "sign": "none"},
+  {"column": "ExitRates", "sign": "none"},
+  {
+    "column": "PageValues",
+    "sign": "+",
+    "class": "D",
+    "citation": "Sakar, C. Okan, S. Olcay Polat, Mete Katircioglu, and Yomi Kastro. 'Real-time prediction of online shoppers purchasing intention using multilayer perceptron and LSTM recurrent neural networks.' Neural Computing and Applications 31.10 (2019): 6893-6908. https://doi.org/10.1007/s00521-018-3523-0",
+    "passage": "The 'Page Value' feature represents the average value for a web page that a user visited before completing an e-commerce transaction.",
+    "term": "Page Value",
+    "cue": "before completing an e-commerce transaction"
+  },
+  {
+    "column": "SpecialDay",
+    "sign": "+",
+    "class": "D",
+    "citation": "Sakar, C. Okan, S. Olcay Polat, Mete Katircioglu, and Yomi Kastro. 'Real-time prediction of online shoppers purchasing intention using multilayer perceptron and LSTM recurrent neural networks.' Neural Computing and Applications 31.10 (2019): 6893-6908. https://doi.org/10.1007/s00521-018-3523-0",
+    "passage": "The 'Special Day' feature indicates the closeness of the site visiting time to a specific special day (e.g. the 'Mother's Day' or 'Valentine's Day') in which the sessions are more likely to be finalized with transaction.",
+    "term": "Special Day",
+    "cue": "sessions are more likely to be finalized with transaction"
+  }
+]
+```

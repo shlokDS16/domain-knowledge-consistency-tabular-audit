@@ -1,0 +1,35 @@
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+ok 41147 albert 17825792
+ok 41150 MiniBooNE 51836292
+ok 41156 ada 64695
+ok 41162 kick 2636193
+ok 41540 black_friday 897715
+ok 42705 Yolanda 290828181
+ok 42724 OnlineNewsPopularity 7733402
+ok 42728 Airlines_DepDelay_10M 76416546
+ok 42729 nyc-taxi-green-dec-2016 4435665
+ok 42732 sf-police-incidents 31095086
+ok 42733 Click_prediction_small 1485204
+ok 42742 porto-seguro 13679222
+ok 42769 Higgs 81834171
+ok 44966 solar_flare 12486
+ok 44967 student_performance_por 28526
+ok 44987 socmob 12438
+ok 46905 Amazon_employee_access 438403
+ok 46910 bank-marketing 320466
+ok 46911 Bank_Customer_Churn 174754
+ok 46913 blood-transfusion-service-center 7858
+ok 46915 churn 149708
+ok 46916 coil2000_insurance_policies 304980
+ok 46924 E-CommereShippingData 88617
+ok 46927 Fitness_Club 17741
+ok 46930 hazelnut-spread-contaminant-detection 401854
+ok 46935 HR_Analytics_Job_Change_of_Data_Scientists 131894
+ok 46937 in_vehicle_coupon_recommendation 110071
+ok 46938 Is-this-a-good-customer 24119
+ok 46947 online_shoppers_intention 328478
+ok 46952 qsar-biodeg 105768
+ok 46969 NATICUSdroid 150973
+FAILED_FINAL none

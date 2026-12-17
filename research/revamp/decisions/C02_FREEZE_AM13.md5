@@ -1,0 +1,6 @@
+# C02 freeze amendment AM13 (2026-12-04 04:34 IST, PRP4-S27): AM-13: read-only logit-scale E1 sensitivity for H1 and H1c (plan l.137) and the E4 predict-time timing run (plan l.143); no change to a frozen file, no Holm slot [adds to hash control: analysis/revamp/main/report_e1_logit.py, analysis/revamp/main/run_e4_timing.py, analysis/revamp/main/tests/test_report_e1_logit.py, analysis/revamp/main/tests/test_run_e4_timing.py]
+# Lists only the files AM13 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+1b010f058e267b7dd1d38cd5fa532ac1  analysis/revamp/main/report_e1_logit.py
+1b795c1b3537b019b7c9600826c48753  analysis/revamp/main/run_e4_timing.py
+5b7392d5b4ca03f94fc0156996b7ec0a  analysis/revamp/main/tests/test_report_e1_logit.py
+8d644f4630a861a8a468e0fadb8bcb00  analysis/revamp/main/tests/test_run_e4_timing.py

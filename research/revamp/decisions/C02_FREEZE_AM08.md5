@@ -1,0 +1,4 @@
+# C02 freeze amendment AM08 (2026-11-20 17:44 IST, PRP4-S12): stop-rule condition (i) admits noise-level dips only when batch noise d0 > 0 is measured (1068 seed 0)
+# Lists only the files AM08 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+0274fb787abe6daea7264503ef1f9656  analysis/revamp/main/engine.py
+f8468548fa6cf96ff6a244ab6d27d2be  analysis/revamp/main/tests/test_shared_eval.py

@@ -1,0 +1,14 @@
+2026-12-08 15:58:43 chain start; waiting for tree passes
+2026-12-08 20:51:26 tree passes ended; resume pass for all tables (skips complete units)
+2026-12-09 04:02:59 tree resume rc=0
+2026-12-09 04:02:59 GPU lock taken (mem=0 MiB); A2 cuda pass start
+2026-12-09 04:04:01 A2 pass rc=1; one resume attempt if rc!=0
+2026-12-09 04:04:40 A2 resume rc=1
+2026-12-09 04:04:40 GPU lock released; chain end rc=1
+2026-12-09 04:06:28 A2 relaunch (cap 4.0 GB, floor 1.0 GB, free=60/10 GB, mem=0 MiB): GPU lock taken
+2026-12-09 08:20:06 A2 pass rc=1; one resume attempt if rc!=0
+2026-12-09 08:23:41 A2 resume rc=1
+2026-12-09 08:23:42 GPU lock released; A2 relaunch end rc=1
+2026-12-09 08:24:39 46932 A2 attempt 1: waiting for free RAM >= 4.5 GB and a free GPU lock
+2026-12-09 09:32:52 46932 A2 attempt 1 start (free=55/10 GB)
+2026-12-09 10:12:58 46932 A2 attempt 1 rc=0; lock released

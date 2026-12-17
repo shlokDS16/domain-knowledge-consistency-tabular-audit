@@ -1,0 +1,4 @@
+./.venv-am17/Scripts/python.exe -I analysis/revamp/c3/analyze_c3.py dry-run --make-fixtures   # 2026-12-10, builds tests/fixtures/dryrun (StubTFM, synthetic) and writes dryrun_output.json
+./.venv-am17/Scripts/python.exe -I -m pytest analysis/revamp/c3/tests -q   # TA20 re-derives the file byte for byte
+# appended by lab-engineer 2026-12-10: StubTFM W3 reference for R-C2 (iv) identity checks
+.venv-am17/Scripts/python.exe -I analysis/revamp/c3/run_c3.py --stub-dryrun   # -> runs/C3-dryrun/stub_w3/, log stub_w3.log

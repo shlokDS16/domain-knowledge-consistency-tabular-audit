@@ -1,0 +1,11 @@
+{
+ "memcap_exceeded": "uss=13.13 GB free=3.79 GB",
+ "rows": [],
+ "wall_s": 546.5215747356415,
+ "unit": "UCI-304__s0__e6_ne",
+ "table": "UCI-304",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e6_ne"
+}

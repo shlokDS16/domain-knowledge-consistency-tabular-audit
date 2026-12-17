@@ -1,0 +1,11 @@
+# C02 freeze amendment AM15 (2026-12-08 15:46 IST, PRP4-S31): AM-15 (D0050): part A decision flips from stored curves, part B cross-validated selection check of the decision rule; plan and code frozen before any AM-15 quantity exists; GATE_AM15_STAGED_S31 PASS-WITH-FIXES, item 9 closed in fix round 2 (37 tests) [adds to hash control: research/revamp/design/AM15_ANALYSIS_PLAN.md, research/revamp/design/AM15_PARTA_PROPOSAL.md, research/revamp/design/AM15_RULE_PROPOSAL.md, research/revamp/design/am15_staging/PLAN_HASHES.md5, research/revamp/design/am15_staging/am15_flips.py, research/revamp/design/am15_staging/analyze_am15_rule.py, research/revamp/design/am15_staging/run_am15_rule.py, research/revamp/design/am15_staging/tests/test_am15_flips.py, research/revamp/design/am15_staging/tests/test_am15_rule.py]
+# Lists only the files AM15 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+2bfcee02d3e11d24ecb7b79da9553599  research/revamp/design/AM15_ANALYSIS_PLAN.md
+839370564c374c9b122380bf6f5711a5  research/revamp/design/AM15_PARTA_PROPOSAL.md
+f702783bf76a9330ff44639aedf5790e  research/revamp/design/AM15_RULE_PROPOSAL.md
+c8b698a88a28be85155e4ebc95fc6f3e  research/revamp/design/am15_staging/PLAN_HASHES.md5
+5802680cee9b6f905c7221c70e21e5a5  research/revamp/design/am15_staging/am15_flips.py
+3bfd9a259769354861900841395dd5b8  research/revamp/design/am15_staging/analyze_am15_rule.py
+3a7d9b47d49951a5b4d7c51024692d4b  research/revamp/design/am15_staging/run_am15_rule.py
+795f1efd1f1115ed599041d5acbaed54  research/revamp/design/am15_staging/tests/test_am15_flips.py
+4c635b5658c9aa531550b881e6def533  research/revamp/design/am15_staging/tests/test_am15_rule.py

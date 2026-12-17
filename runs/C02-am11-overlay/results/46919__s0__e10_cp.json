@@ -1,0 +1,363 @@
+{
+ "rows": [
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11d",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11d",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11d",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A11d",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "PAY_0",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "PAY_0",
+   "metric": "e10_vpr_counterfactual",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46919",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "PAY_0",
+   "metric": "e10_mass_counterfactual",
+   "value": NaN,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {
+  "A11b": "NamedLimitation('A11b calibrated lattice (pytorch-lattice 0.2.0): 23 non-constant features > 20 (2**d kernel); no ensemble variant in the plan')"
+ },
+ "arms": [
+  "A4",
+  "A6",
+  "A17",
+  "A9",
+  "A9m",
+  "A11a",
+  "A11b",
+  "A11c",
+  "A11d",
+  "A22"
+ ],
+ "features": [
+  "PAY_0"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 1161.5724170207977,
+ "peak_uss_gb": 0.7951507568359375,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 1163.2372858524323,
+ "unit": "46919__s0__e10_cp",
+ "table": "46919",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e10_cp"
+}

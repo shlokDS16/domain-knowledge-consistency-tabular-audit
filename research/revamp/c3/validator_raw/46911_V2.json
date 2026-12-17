@@ -1,0 +1,12 @@
+```json
+[
+  {"column": "credit_score", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "age", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "tenure", "sign": "none"},
+  {"column": "balance", "sign": "none"},
+  {"column": "products_number", "sign": "none"},
+  {"column": "estimated_salary", "sign": "none"}
+]
+```

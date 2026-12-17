@@ -1,0 +1,21 @@
+```json
+[
+  {"column": "account_length", "sign": "none"},
+  {"column": "number_vmail_messages", "sign": "none"},
+  {"column": "total_day_minutes", "sign": "none"},
+  {"column": "total_day_calls", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "total_day_charge", "sign": "none"},
+  {"column": "total_eve_minutes", "sign": "none"},
+  {"column": "total_eve_calls", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "total_eve_charge", "sign": "none"},
+  {"column": "total_night_minutes", "sign": "none"},
+  {"column": "total_night_calls", "sign": "none"},
+  {"column": "total_night_charge", "sign": "none"},
+  {"column": "total_intl_minutes", "sign": "none"},
+  {"column": "total_intl_calls", "sign": "none"},
+  {"column": "total_intl_charge", "sign": "none"},
+  {"column": "number_customer_service_calls", "sign": "none"}
+]
+```

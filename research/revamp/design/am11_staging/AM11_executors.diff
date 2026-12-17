@@ -1,0 +1,75 @@
+--- analysis/revamp/main/executors.py
++++ research/revamp/design/am11_staging/executors.py
+@@ -27,6 +27,7 @@
+                        MAX_CONSTRAINED_FEATURES, NGRID, OUTER_FOLDS, PROBE_ROWS, K1_ZERO_ARMS, A15_STABILITY_TAGS)
+ from endpoints import curve_vpr
+ from engine import (a15_predictor, compare_additive_nested, compose_additive_repair, curves, knn_grid, probe_rows, row, run_repair_suite)
++from am11_sens import marginal_grid   # AM-11 (sensitivity i): new file under hash control
+ 
+ 
+ class OwnerApprovalRequired(RuntimeError):
+@@ -307,7 +308,7 @@
+     fit, fit_cal, _ = M.gbdt_fit_fns(fam, ctx.task, None, ctx.K)
+     rows += _suite(ctx, fit, base, with_repairs or {}, fit_cal=fit_cal if with_repairs else None, curve_sink=sink)
+     fit4, _, _ = M.gbdt_fit_fns(fam, ctx.task, ctx.mono, ctx.K)
+-    rows += _suite(ctx, fit4, native, {})
++    rows += _suite(ctx, fit4, native, {}, curve_sink=sink)   # AM-11: the native arm's grid curves are saved too (same file; load_curves filters by arm)
+     return dict(rows=rows, features=[f[0] for f in ctx.feats], curves_file=_save_curves(ctx, unit, sink))
+ 
+ 
+@@ -331,8 +332,9 @@
+ 
+ 
+ def ex_baselines(unit, ctx):
+-    rows, errs = _arm_errors(ctx, [(a, lambda a=a: _suite(ctx, build_fit(ctx, a), a, {})) for a in ("A10", "A19", "A20")])
+-    return dict(rows=rows, arm_errors=errs)
++    sink = {}   # AM-11: curves saved (A10 is one of the arms the plan's zero test names)
++    rows, errs = _arm_errors(ctx, [(a, lambda a=a: _suite(ctx, build_fit(ctx, a), a, {}, curve_sink=sink)) for a in ("A10", "A19", "A20")])
++    return dict(rows=rows, arm_errors=errs, curves_file=_save_curves(ctx, unit, sink))
+ 
+ 
+ def ex_deep(unit, ctx):
+@@ -356,9 +358,10 @@
+ 
+ 
+ def ex_fact_students(unit, ctx):
+-    jobs = [(c, lambda c=c: _suite(ctx, student_fit(ctx, c), c, {})) for c in ("R0", "R1", "A21", "A22", "A23", "A24")]
++    sink = {}   # AM-11: curves of every student cell saved (A22 must show E1 VPR 0, plan s4 HDI line)
++    jobs = [(c, lambda c=c: _suite(ctx, student_fit(ctx, c), c, {}, curve_sink=sink)) for c in ("R0", "R1", "A21", "A22", "A23", "A24")]
+     rows, errs = _arm_errors(ctx, jobs)
+-    return dict(rows=rows, arm_errors=errs)
++    return dict(rows=rows, arm_errors=errs, curves_file=_save_curves(ctx, unit, sink))
+ 
+ 
+ def ex_e5_gbdt(unit, ctx):
+@@ -427,6 +430,22 @@
+     return dict(rows=rows, features=[f[0] for f in ctx.feats], device=ctx.device, curves_file=_save_curves(ctx, unit, sink), **state)
+ 
+ 
++def ex_e1_marg_tfm(unit, ctx):
++    """AM-11 sensitivity (i), plan s3 line 135: A1 (same fit as the main A1, n_estimators 2) on the unclipped marginal-quantile grid. Base arm only."""
++    state, sink = {}, {}
++    fit = tfm_fit("tabpfn", ctx.task, 2, ctx.seed, state)
++    rows = _suite(ctx, fit, "A1_marg", {}, grid_fn=marginal_grid, dominance=False, stop_rule=False, curve_sink=sink)
++    return dict(rows=rows, features=[f[0] for f in ctx.feats], device=ctx.device, curves_file=_save_curves(ctx, unit, sink), **state)
++
++
++def ex_e1_marg_lgb(unit, ctx):
++    """AM-11 sensitivity (i), plan s3 line 135: A3 (same fit as the main A3) on the unclipped marginal-quantile grid. Base arm only."""
++    sink = {}
++    fit, _, _ = M.gbdt_fit_fns("lgb", ctx.task, None, ctx.K)
++    rows = _suite(ctx, fit, "A3_marg", {}, grid_fn=marginal_grid, dominance=False, stop_rule=False, curve_sink=sink)
++    return dict(rows=rows, features=[f[0] for f in ctx.feats], curves_file=_save_curves(ctx, unit, sink))
++
++
+ def ex_a13(unit, ctx):
+     state = {}
+     fit = tfm_fit("tabicl", ctx.task, 8, ctx.seed, state)
+@@ -676,6 +695,7 @@
+     "mono_nets": ex_mono_nets, "tfm_grid": ex_tfm_grid, "a13": ex_a13, "a15_refseed": ex_a15_refseed, "fact_labels_tfm": ex_fact_labels_tfm, "fact_students": ex_fact_students,
+     "e1_grid41": ex_e1_grid41, "e1b_joint": ex_e1b_joint, "a2_nest": ex_a2_nest, "e5_tfm": ex_e5_tfm, "e5_gbdt": ex_e5_gbdt, "e6_ne": ex_e6_ne, "e7_sim": ex_e7_sim,
+     "e9_ablation": ex_e9_ablation, "e10_cp": ex_e10_cp, "jitter": ex_jitter, "gbdt_k64": ex_gbdt_k64, "gpu_pending": ex_gpu_pending,
++    "e1_marg_tfm": ex_e1_marg_tfm, "e1_marg_lgb": ex_e1_marg_lgb,
+ }
+ 
+ 

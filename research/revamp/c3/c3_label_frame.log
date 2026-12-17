@@ -1,0 +1,3 @@
+NOTE table 41147: OpenML feature record not fetched (HTTPError); names and types from the ARFF header
+NOTE table 41147: parquet target column not read (ArrowInvalid); counts from the ARFF target column
+OK 51 tables; 45 with at least one eligible column; 1794 aliases

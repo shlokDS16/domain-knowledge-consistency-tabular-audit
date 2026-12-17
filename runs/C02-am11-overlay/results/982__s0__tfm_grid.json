@@ -1,0 +1,603 @@
+{
+ "rows": [
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "trestbps",
+   "metric": "vpr",
+   "value": 0.3797290985520785,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "trestbps",
+   "metric": "vpr_mass",
+   "value": 0.05616206018925391,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "trestbps",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "trestbps",
+   "metric": "flat_share",
+   "value": 0.09271523178807947,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "chol",
+   "metric": "vpr",
+   "value": 0.3993599461007243,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "chol",
+   "metric": "vpr_mass",
+   "value": 0.06148961789150278,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "chol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "chol",
+   "metric": "flat_share",
+   "value": 0.06291390728476821,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "trestbps",
+   "metric": "vpr",
+   "value": 0.34260614934114203,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "trestbps",
+   "metric": "vpr_mass",
+   "value": 0.0522683702262454,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "trestbps",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "trestbps",
+   "metric": "flat_share",
+   "value": 0.1,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "chol",
+   "metric": "vpr",
+   "value": 0.31534834992142485,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "chol",
+   "metric": "vpr_mass",
+   "value": 0.03738339998407622,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "chol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "chol",
+   "metric": "flat_share",
+   "value": 0.09,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "trestbps",
+   "metric": "vpr",
+   "value": 0.3235724743777452,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "trestbps",
+   "metric": "vpr_mass",
+   "value": 0.04261286517105138,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "trestbps",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "trestbps",
+   "metric": "flat_share",
+   "value": 0.1,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "chol",
+   "metric": "vpr",
+   "value": 0.35520246027678115,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "chol",
+   "metric": "vpr_mass",
+   "value": 0.04142095258507654,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "chol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "chol",
+   "metric": "flat_share",
+   "value": 0.07,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "trestbps",
+   "metric": "vpr",
+   "value": 0.2562893081761006,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "trestbps",
+   "metric": "vpr_mass",
+   "value": 0.013159696311080927,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "trestbps",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "trestbps",
+   "metric": "flat_share",
+   "value": 0.17,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "chol",
+   "metric": "vpr",
+   "value": 0.32054794520547947,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "chol",
+   "metric": "vpr_mass",
+   "value": 0.024389563177710624,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "chol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "chol",
+   "metric": "flat_share",
+   "value": 0.13,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.37133056376475154,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.37113290877109434,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.36809583009695723,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.3700146205081774,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.06799037304452467,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.047285464098073555,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.028021015761821366,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.03677758318739054,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.2516556291390728,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 0.3953117668261557,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.2516556291390728,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 0.3922495600951564,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "trestbps",
+   "metric": "vpr",
+   "value": 0.3112449799196787,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "trestbps",
+   "metric": "vpr_mass",
+   "value": 0.036436875687097456,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "trestbps",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "trestbps",
+   "metric": "flat_share",
+   "value": 0.02,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "chol",
+   "metric": "vpr",
+   "value": 0.35628310062590274,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "chol",
+   "metric": "vpr_mass",
+   "value": 0.045081525361213355,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "chol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "chol",
+   "metric": "flat_share",
+   "value": 0.01,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "trestbps",
+   "metric": "vpr",
+   "value": 0.29103989535644215,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "trestbps",
+   "metric": "vpr_mass",
+   "value": 0.02976370911553678,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "trestbps",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "trestbps",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "chol",
+   "metric": "vpr",
+   "value": 0.3336510962821735,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "chol",
+   "metric": "vpr_mass",
+   "value": 0.03817397545586455,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "chol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "chol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.37679990749838504,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.37550656043977926,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a05",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.047285464098073555,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A16a_a01",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.03852889667250438,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "trestbps",
+  "chol"
+ ],
+ "device": "cuda",
+ "curves_file": "982__s0__tfm_grid.curves.npz",
+ "n_estimators_resolved": 2,
+ "K": 16,
+ "flat_floor_used": 6.377696990966797e-05,
+ "exec_s": 568.7857956886292,
+ "peak_uss_gb": 2.6657791137695312,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 570.6471674442291,
+ "unit": "982__s0__tfm_grid",
+ "table": "982",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "tfm_grid"
+}

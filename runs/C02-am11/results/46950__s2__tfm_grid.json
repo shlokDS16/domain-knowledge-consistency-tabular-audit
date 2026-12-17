@@ -1,0 +1,272 @@
+{
+ "rows": [
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "net_profit_to_total_assets",
+   "metric": "vpr",
+   "value": 0.5010279703562037,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "net_profit_to_total_assets",
+   "metric": "vpr_mass",
+   "value": 0.049790809606255856,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "net_profit_to_total_assets",
+   "metric": "excl_share",
+   "value": 0.004,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "net_profit_to_total_assets",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "vpr",
+   "value": 0.4517332058331341,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "vpr_mass",
+   "value": 0.03599338882966594,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "excl_share",
+   "value": 0.004,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "working_capital_to_total_assets",
+   "metric": "vpr",
+   "value": 0.44011475017929713,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "working_capital_to_total_assets",
+   "metric": "vpr_mass",
+   "value": 0.03383170326126237,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "working_capital_to_total_assets",
+   "metric": "excl_share",
+   "value": 0.004,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "working_capital_to_total_assets",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "vpr",
+   "value": 0.35069282266853496,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "vpr_mass",
+   "value": 0.061175632420974915,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "excl_share",
+   "value": 0.086,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.058012732036439814,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.062084035342383256,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.03,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A2",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.366,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 0.05012622183893701,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.366,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 0.0737828136175473,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A16a_a05",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 2,
+   "arm": "A16a_a01",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "net_profit_to_total_assets",
+  "total_liabilities_to_total_assets",
+  "working_capital_to_total_assets",
+  "retained_earnings_to_total_assets"
+ ],
+ "device": "cuda",
+ "curves_file": "46950__s2__tfm_grid.curves.npz",
+ "n_estimators_resolved": 2,
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 1626.0177273750305,
+ "peak_uss_gb": 2.6483612060546875,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 1627.7108824253082,
+ "unit": "46950__s2__tfm_grid",
+ "table": "46950",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 2,
+ "item": "tfm_grid"
+}

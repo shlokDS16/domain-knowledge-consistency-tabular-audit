@@ -1,0 +1,5 @@
+hardware: {"cpu": "Intel(R) Core(TM) Ultra 9 275HX", "logical_cpus": 24, "ram_total_gb": 31.43, "platform": "Windows-11-10.0.26300-SP0", "python": "3.14.3", "env": {"LOKY_MAX_CPU_COUNT": "4", "C02_THREADS": null, "OMP_NUM_THREADS": "8", "MKL_NUM_THREADS": "8", "OPENBLAS_NUM_THREADS": "8", "CUDA_VISIBLE_DEVICES": "-1", "C02_USS_CAP_GB": "3.5"}, "versions": {"numpy": "2.4.2", "torch": "2.11.0+cu130", "tabpfn": "10.0.0", "lightgbm": "4.7.0", "xgboost": "3.4.1", "scikit-learn": "1.8.0"}, "torch_threads": 8, "torch_cuda_available": false}
+{"scope": {"tables": ["1510"], "features": "first", "arms": ["A2", "A8a", "A15a", "A16a", "A5", "A8b", "A15b", "A16b", "A4", "A22"], "batch": 128, "tfm_max_train": 1200, "reps": 3, "reps_fast": 31, "seed": 0, "fold": 0}, "preflight": {"free_ram_gb": 12.33, "free_disk_gb": 101.2, "cpu_percent_at_start": 29.0}}
+table 1510: task=clf n_train=455 batch B=114 (requested 128; headline 128; B < headline: separate stratum) timed features=['V1']
+done 1510 B=114 n_train=455 wall_s=446.0 cells=10 errors=[]
+rc=0

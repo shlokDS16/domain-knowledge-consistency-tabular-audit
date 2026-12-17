@@ -1,0 +1,11 @@
+{
+ "memcap_exceeded": "uss=9.11 GB free=3.33 GB",
+ "rows": [],
+ "wall_s": 4547.427097082138,
+ "unit": "UCI-304__s0__tfm_grid",
+ "table": "UCI-304",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "tfm_grid"
+}

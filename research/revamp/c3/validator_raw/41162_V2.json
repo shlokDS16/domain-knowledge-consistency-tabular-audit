@@ -1,0 +1,20 @@
+```json
+[
+  {"column": "PurchDate", "sign": "none"},
+  {"column": "VehYear", "sign": "none"},
+  {"column": "VehicleAge", "sign": "none"},
+  {"column": "VehOdo", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "MMRAcquisitionAuctionAveragePrice", "sign": "none"},
+  {"column": "MMRAcquisitionAuctionCleanPrice", "sign": "none"},
+  {"column": "MMRAcquisitionRetailAveragePrice", "sign": "none"},
+  {"column": "MMRAcquisitonRetailCleanPrice", "sign": "none"},
+  {"column": "MMRCurrentAuctionAveragePrice", "sign": "none"},
+  {"column": "MMRCurrentAuctionCleanPrice", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "MMRCurrentRetailAveragePrice", "sign": "none"},
+  {"column": "MMRCurrentRetailCleanPrice", "sign": "none"},
+  {"column": "VehBCost", "sign": "none"},
+  {"column": "WarrantyCost", "sign": "none"}
+]
+```

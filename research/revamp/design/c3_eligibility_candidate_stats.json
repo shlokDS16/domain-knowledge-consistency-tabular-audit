@@ -1,0 +1,27 @@
+{
+ "cache_md5": "88c5e12c53a7178df0bce9983b833163",
+ "counts": {
+  "after structural filters": 133,
+  "eligible": 74,
+  "pool after de-duplication": 123,
+  "raw suite datasets (ids)": 158,
+  "removed: development tables (by id)": 11,
+  "removed: same source as a study/development table": 11,
+  "removed: study tables (by id)": 27
+ },
+ "csv_md5": "31e889403d472b2adc0142482a8a78e6",
+ "eligible_by_task": {
+  "clf": 52,
+  "reg": 22
+ },
+ "eligible_est_raw_bytes_upper": 186674072,
+ "removal_reason_counts": {
+  "development_table": 11,
+  "duplicate_of": 10,
+  "eligible": 74,
+  "filter": 25,
+  "same_source_as_development_table": 5,
+  "same_source_as_study_table": 6,
+  "study_table": 27
+ }
+}

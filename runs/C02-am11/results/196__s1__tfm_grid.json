@@ -1,0 +1,235 @@
+{
+ "rows": [
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.09895895656336005,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.0035669876649267267,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.3909040692321856,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.05682751070720702,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.2230681385610963,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 0.012874900377761525,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5653266331658291,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.3683499236730263,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "loss",
+   "value": 3.094386187909547,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0026,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A2",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.6507537688442211,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 2.018919054592054,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.6507537688442211,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 2.065465972958638,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A16a_a05",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A16a_a01",
+   "feature": "",
+   "metric": "loss",
+   "value": NaN,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "weight",
+  "displacement",
+  "horsepower"
+ ],
+ "device": "cuda",
+ "curves_file": "196__s1__tfm_grid.curves.npz",
+ "n_estimators_resolved": 2,
+ "K": 16,
+ "flat_floor_used": 0.0001332823963700669,
+ "exec_s": 136.46416878700256,
+ "peak_uss_gb": 2.679882049560547,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 138.18839812278748,
+ "unit": "196__s1__tfm_grid",
+ "table": "196",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 1,
+ "item": "tfm_grid"
+}

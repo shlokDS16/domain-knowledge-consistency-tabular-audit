@@ -1,0 +1,5 @@
+# C02 freeze amendment AM06 (2026-11-20 16:10 IST, PRP4-S12): GATE AM05 fixes R1 (log d0) and R2 (d0 ceiling 1% of base span)
+# Lists only the files AM06 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+dbaa4b8a3a64133ff286d9b0131e285f  analysis/revamp/main/constants.py
+d51dea14fa6c7e38e5681ddfd88bbed4  analysis/revamp/main/engine.py
+c7bf77c7ef42bc7a95aac4d6c7f8a0cf  analysis/revamp/main/tests/test_shared_eval.py

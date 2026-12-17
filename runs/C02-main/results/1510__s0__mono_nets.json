@@ -1,0 +1,165 @@
+{
+ "rows": [
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "V1",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "V1",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "V1",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "V1",
+   "metric": "flat_share",
+   "value": 0.27768014059753954,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.07321048985064506,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "V1",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "V1",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "V1",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "V1",
+   "metric": "flat_share",
+   "value": 0.8699472759226714,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.18312004716926736,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11e",
+   "feature": "V1",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11e",
+   "feature": "V1",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11e",
+   "feature": "V1",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11e",
+   "feature": "V1",
+   "metric": "flat_share",
+   "value": 0.5500878734622144,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A11e",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.0760985270480034,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {
+  "A11d": "OptimizationError('PIRLS optimization has diverged.\\nTry increasing regularization, or specifying an initial value for self.coef_')"
+ },
+ "named_limitations": {
+  "A11b": "A11b calibrated lattice (pytorch-lattice 0.2.0): 30 non-constant features > 20 (2**d kernel); no ensemble variant in the plan"
+ },
+ "features": [
+  "V1"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 3.7834979593753815e-06,
+ "exec_s": 629.1588480472565,
+ "peak_uss_gb": 0.5732536315917969,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 630.4915637969971,
+ "unit": "1510__s0__mono_nets",
+ "table": "1510",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "mono_nets"
+}

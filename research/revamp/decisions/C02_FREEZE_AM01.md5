@@ -1,0 +1,4 @@
+# C02 freeze amendment AM01 (2026-11-19 17:14 IST, lab-S17-am01): feature resolution, string/id/date columns, UCI-304 loader (C02_POST_FREEZE_RECORD AM-01)
+# Lists only the files AM01 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+a92fd277a0b90fcc56c95f48e0e20c4b  analysis/revamp/main/data_loader.py
+cffa197f58d359a3ae7c093026df8b00  analysis/revamp/main/executors.py

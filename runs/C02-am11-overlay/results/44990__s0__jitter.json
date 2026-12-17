@@ -1,0 +1,91 @@
+{
+ "rows": [
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "area",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.0001511075040596767,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "rooms",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.00021141649048647776,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "bathroom",
+   "metric": "jitter_floor_rel_p99",
+   "value": 8.464788998422047e-05,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "parking_spaces",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.0001385031351799427,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.0001385031351799427,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_abs_p99",
+   "value": 0.0033376990950273466,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_above_1e-4",
+   "value": 1.0,
+   "fold": -1
+  }
+ ],
+ "floor_abs_p99": 0.0033376990950273466,
+ "floor_rel_p99": 0.0001385031351799427,
+ "device": "cuda",
+ "features": [
+  "area",
+  "rooms",
+  "bathroom",
+  "parking_spaces"
+ ],
+ "K": 16,
+ "flat_floor_used": null,
+ "exec_s": 140.6869194507599,
+ "peak_uss_gb": 2.3912353515625,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "min_free_gb": 4.5
+ },
+ "wall_s": 142.51560592651367,
+ "unit": "44990__s0__jitter",
+ "table": "44990",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "jitter"
+}

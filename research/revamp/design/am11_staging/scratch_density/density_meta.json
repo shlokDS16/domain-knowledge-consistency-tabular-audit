@@ -1,0 +1,30 @@
+{
+ "runs": "runs/C02-main",
+ "tables": [
+  "UCI-304"
+ ],
+ "arms": [
+  "A1",
+  "A3"
+ ],
+ "units": [
+  "UCI-304__s0__A3",
+  "UCI-304__s1__A3",
+  "UCI-304__s2__A1",
+  "UCI-304__s2__A3"
+ ],
+ "n_rows": 48,
+ "selfcheck_mismatches": [],
+ "wall_s": 26.230008840560913,
+ "timing_s": {
+  "UCI-304__s0__load": 1.5378756523132324,
+  "UCI-304__s0__A3": 5.756554365158081,
+  "UCI-304__s1__load": 1.1768178939819336,
+  "UCI-304__s1__A3": 5.429646968841553,
+  "UCI-304__s2__load": 1.1125903129577637,
+  "UCI-304__s2__A1": 5.3387291431427,
+  "UCI-304__s2__A3": 5.832178831100464
+ },
+ "rule": "dropped point removed; neighbours adjacent",
+ "floors_dir": "runs\\C02-main\\floors"
+}

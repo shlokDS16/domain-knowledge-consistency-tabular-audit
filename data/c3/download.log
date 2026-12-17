@@ -1,0 +1,36 @@
+ok 3 kr-vs-kp 33845
+ok 15 breast-w 11933
+ok 29 credit-approval 21999
+ok 50 tic-tac-toe 10485
+ok 151 electricity 427719
+ok 201 pol 246540
+ok 216 elevators 245828
+ok 546 sensory 10128
+ok 550 quake 32520
+ok 574 house_16H 2291893
+ok 1169 airlines 3128080
+ok 1462 banknote-authentication 50048
+ok 4534 PhishingWebsites 63550
+ok 4549 Buzzinsocialmedia_Twitter 60077101
+ok 6332 cylinder-bands 49720
+ok 23381 dresses-sales 14215
+ok 23517 numerai28.6 2729768
+ok 40900 Satellite 186000
+ok 40994 climate-model-simulation-crashes 106416
+ok 41146 sylvine 201501
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+retry https://www.openml.org/api/v1/json/data/features/41147 HTTP Error 500: Internal Server Error
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\c3_download.py", line 84, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\c3_download.py", line 69, in main
+    if not p.exists(): p.write_bytes(get(url))
+                                     ~~~^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\c3_download.py", line 23, in get
+    raise RuntimeError(url)
+RuntimeError: https://www.openml.org/api/v1/json/data/features/41147

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\run_main.py", line 171, in run_plan
+    rec = execute(u)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\run_main.py", line 356, in execute
+    rec, _ = execute_unit(u, cache[key], sign_rows, a.device, probe=a.probe, out_dir=out)
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 686, in execute_unit
+    rec = EXECUTORS[unit.item](unit, ctx)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 424, in ex_tfm_grid
+    rows = _suite(ctx, fit, "A1", dict(pava="A2", sort="A8a", a15="A15a"), curve_sink=sink)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 158, in _suite
+    return run_repair_suite(ctx.table, ctx.task, ctx.seed, ctx.folds, ctx.X, ctx.y, ctx.cat, ctx.feats, fit, base, reps or {}, probe=ctx.probe,
+                            fit_cal_fn=fit_cal, **kw)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 443, in run_repair_suite
+    _stop_check(arm, name, c, s, xg, F, g, Xe, tol, flat_floor, len(cols), predict=predict, base_shared=base_F.get(c))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 201, in _stop_check
+    raise RuntimeError(f"STOP RULE (plan s10.20 item 2): shared and unshared deployed values of {arm} on feature {name} differ by "
+                       f"{float(diff.max()):.3g} (> tolerance x row range; batch d0 {d0:.3g}) on {int(bad.sum())} of {m} rows")
+RuntimeError: STOP RULE (plan s10.20 item 2): shared and unshared deployed values of A2 on feature CYCLOMATIC_COMPLEXITY differ by 9.49e-05 (> tolerance x row range; batch d0 0) on 1 of 5 rows

@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"01a262bf-3832-7132-8cee-c33df513777f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Exceeded skills context budget. All skill descriptions were removed and 122 additional skills were not included in the model-visible skills list."}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"[\n  {\"column\":\"ctrl_a\",\"sign\":\"+\"},\n  {\"column\":\"impression\",\"sign\":\"none\"},\n  {\"column\":\"url_hash\",\"sign\":\"none\"},\n  {\"column\":\"depth\",\"sign\":\"none\"},\n  {\"column\":\"position\",\"sign\":\"none\"},\n  {\"column\":\"ctrl_b\",\"sign\":\"-\"},\n  {\"column\":\"query_id\",\"sign\":\"none\"}\n]"}}
+{"type":"turn.completed","usage":{"input_tokens":17863,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":81,"reasoning_output_tokens":0}}

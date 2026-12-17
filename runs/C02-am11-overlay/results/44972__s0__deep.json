@@ -1,0 +1,116 @@
+{
+ "rows": [
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.0001157273463719477,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 9.053198838347898e-07,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.009941144468074583,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.0004745304893607249,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.6547513206640343,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A18",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0002,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "exec_s": 431.1915783882141,
+ "peak_uss_gb": 0.9091758728027344,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 432.41175532341003,
+ "unit": "44972__s0__deep",
+ "table": "44972",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "deep"
+}

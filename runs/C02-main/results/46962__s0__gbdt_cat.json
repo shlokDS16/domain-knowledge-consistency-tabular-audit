@@ -1,0 +1,352 @@
+{
+ "rows": [
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "vpr",
+   "value": 0.03723809523809524,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "vpr_mass",
+   "value": 0.015386037610707278,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "vpr",
+   "value": 0.023904761904761904,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "vpr_mass",
+   "value": 0.010792866124190436,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "vpr",
+   "value": 0.02362017238916139,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "vpr_mass",
+   "value": 0.008805678846086315,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "vpr",
+   "value": 0.027191771036716033,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "vpr_mass",
+   "value": 0.009299957827543491,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.08360087030543574,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0084,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_A_Before_Interest_After_Tax",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_B_Before_Interest_Depreciation_After_Tax",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "ROA_C_Before_Interest_Depreciation",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Debt_Ratio_Percent",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.08123116952262516,
+   "fold": -1
+  },
+  {
+   "table": "46962",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "ROA_A_Before_Interest_After_Tax",
+  "ROA_B_Before_Interest_Depreciation_After_Tax",
+  "ROA_C_Before_Interest_Depreciation",
+  "Debt_Ratio_Percent"
+ ],
+ "curves_file": "46962__s0__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 3504.8730504512787,
+ "peak_uss_gb": 0.21950531005859375,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 3506.287880897522,
+ "unit": "46962__s0__gbdt_cat",
+ "table": "46962",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_cat"
+}

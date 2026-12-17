@@ -1,0 +1,1 @@
+Figure s34_h1c_grid (PRP4-S34). Script paper/c02_kbs/make_s34_figures.py. Sources: runs/C02-am11-e1sens/e1_sens.json matched.i_marginal_grid.H1c and sensitivities.i_marginal_grid.H1c; runs/C02-am11-overlay/analysis.json hypotheses.H1c.primary. Signed: STAT_SIGNOFF_S25.md sections C, E items 1 and 7. Caption: paper/c02_kbs/FIGURES_S34.md.

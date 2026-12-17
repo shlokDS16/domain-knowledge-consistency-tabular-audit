@@ -1,0 +1,41 @@
+{
+ "rows": [],
+ "labels": [
+  "46932__s2__f0.npz",
+  "46932__s2__f1.npz",
+  "46932__s2__f2.npz",
+  "46932__s2__f3.npz",
+  "46932__s2__f4.npz"
+ ],
+ "label_seconds": [
+  65.41302850004286,
+  59.058033500099555,
+  59.289184499997646,
+  58.89886189997196,
+  59.5275202000048
+ ],
+ "device": "cuda",
+ "n_estimators_resolved": 2,
+ "features": [
+  "ExternalRiskEstimate",
+  "NumTrades60Ever2DerogPubRec",
+  "NumTrades90Ever2DerogPubRec",
+  "MSinceOldestTradeOpen"
+ ],
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 302.2911808490753,
+ "peak_uss_gb": 2.5347442626953125,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 303.8120129108429,
+ "unit": "46932__s2__fact_labels_tfm",
+ "table": "46932",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 2,
+ "item": "fact_labels_tfm"
+}

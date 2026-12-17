@@ -1,0 +1,16 @@
+{"attempt":1,"code_state":"A","event":"start","table":"1480","utc":"2026-12-10T10:32:45Z"}
+{"attempt":1,"code_state":"A","device":"cpu","event":"unit_start","table":"1480","unit":"floor","utc":"2026-12-10T10:32:45Z"}
+{"attempt":1,"code_state":"A","complete":true,"event":"unit_end","table":"1480","unit":"floor","utc":"2026-12-10T10:33:38Z","wall_s":52.415}
+{"attempt":1,"code_state":"A","device":"cpu","event":"unit_start","table":"1480","unit":"w1_k0","utc":"2026-12-10T10:33:38Z"}
+{"attempt":1,"code_state":"A","complete":true,"event":"unit_end","table":"1480","unit":"w1_k0","utc":"2026-12-10T10:33:44Z","wall_s":6.189}
+{"attempt":1,"code_state":"A","device":"cpu","event":"unit_start","table":"1480","unit":"a3_k0","utc":"2026-12-10T10:33:44Z"}
+{"attempt":1,"code_state":"A","complete":true,"event":"unit_end","table":"1480","unit":"a3_k0","utc":"2026-12-10T10:33:44Z","wall_s":0.304}
+{"attempt":1,"code_state":"A","device":"cpu","event":"unit_start","table":"1480","unit":"w4_k0","utc":"2026-12-10T10:33:44Z"}
+{"attempt":1,"code_state":"A","complete":true,"event":"unit_end","table":"1480","unit":"w4_k0","utc":"2026-12-10T10:33:47Z","wall_s":3.056}
+{"attempt":1,"code_state":"A","device":"cpu","event":"unit_start","table":"1480","unit":"w3t_k0","utc":"2026-12-10T10:33:47Z"}
+{"attempt":1,"code_state":"A","complete":true,"event":"unit_end","table":"1480","unit":"w3t_k0","utc":"2026-12-10T10:34:09Z","wall_s":21.463}
+{"attempt":1,"code_state":"A","device":"cpu","event":"unit_start","table":"1480","unit":"w3a_k0","utc":"2026-12-10T10:34:09Z"}
+{"attempt":1,"code_state":"A","complete":true,"event":"unit_end","table":"1480","unit":"w3a_k0","utc":"2026-12-10T10:52:40Z","wall_s":1110.706}
+{"attempt":1,"code_state":"A","device":"cpu","event":"unit_start","table":"1480","unit":"seal","utc":"2026-12-10T10:52:40Z"}
+{"attempt":1,"code_state":"A","complete":true,"event":"unit_end","table":"1480","unit":"seal","utc":"2026-12-10T10:52:40Z","wall_s":0.127}
+{"attempt":1,"code_state":"A","complete":true,"event":"end","status":"complete","table":"1480","utc":"2026-12-10T10:52:40Z","wall_s":1195.178}

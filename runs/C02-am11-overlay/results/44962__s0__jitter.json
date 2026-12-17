@@ -1,0 +1,91 @@
+{
+ "rows": [
+  {
+   "table": "44962",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "FFMC",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.004612864973776511,
+   "fold": -1
+  },
+  {
+   "table": "44962",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "DMC",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.00504511284563301,
+   "fold": -1
+  },
+  {
+   "table": "44962",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "DC",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.004909382593217905,
+   "fold": -1
+  },
+  {
+   "table": "44962",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "ISI",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.004923937626240634,
+   "fold": -1
+  },
+  {
+   "table": "44962",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_rel_p99",
+   "value": 0.004923937626240634,
+   "fold": -1
+  },
+  {
+   "table": "44962",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_abs_p99",
+   "value": 0.0036683596300921013,
+   "fold": -1
+  },
+  {
+   "table": "44962",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_above_1e-4",
+   "value": 1.0,
+   "fold": -1
+  }
+ ],
+ "floor_abs_p99": 0.0036683596300921013,
+ "floor_rel_p99": 0.004923937626240634,
+ "device": "cuda",
+ "features": [
+  "FFMC",
+  "DMC",
+  "DC",
+  "ISI"
+ ],
+ "K": 16,
+ "flat_floor_used": null,
+ "exec_s": 49.43130540847778,
+ "peak_uss_gb": 2.391399383544922,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "min_free_gb": 4.5
+ },
+ "wall_s": 51.18021535873413,
+ "unit": "44962__s0__jitter",
+ "table": "44962",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "jitter"
+}

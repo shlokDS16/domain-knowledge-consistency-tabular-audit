@@ -1,0 +1,6 @@
+# C02 freeze amendment AM04 (2026-11-20 14:54 IST, PRP4-S12): GPU free-RAM rule at launch per plan s10.4 (owner-approved 2026-11-20)
+# Lists only the files AM04 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+48e297fc117c2a5ec452268fa08deeee  analysis/revamp/main/constants.py
+1ce42fa09e9ba86ecc88d4b35ba9e5da  analysis/revamp/main/roster.py
+36116c85e289c2d0226cfcc8cf59b537  analysis/revamp/main/run_main.py
+1a030c67d2894d1fefd8b24a165a4713  analysis/revamp/main/tests/test_runner_loader.py

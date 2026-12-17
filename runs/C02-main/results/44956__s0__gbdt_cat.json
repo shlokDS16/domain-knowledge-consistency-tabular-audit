@@ -1,0 +1,352 @@
+{
+ "rows": [
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "length",
+   "metric": "vpr",
+   "value": 0.349830464267084,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "length",
+   "metric": "vpr_mass",
+   "value": 0.05123250531676451,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "length",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "length",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "diameter",
+   "metric": "vpr",
+   "value": 0.18863520315121454,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "diameter",
+   "metric": "vpr_mass",
+   "value": 0.034694974683716275,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "diameter",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "diameter",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "whole_weight",
+   "metric": "vpr",
+   "value": 0.08134977535608451,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "whole_weight",
+   "metric": "vpr_mass",
+   "value": 0.007309637836512565,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "whole_weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "whole_weight",
+   "metric": "flat_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "shell_weight",
+   "metric": "vpr",
+   "value": 0.020507862195308126,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "shell_weight",
+   "metric": "vpr_mass",
+   "value": 0.0005308913707870119,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "shell_weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "shell_weight",
+   "metric": "flat_share",
+   "value": 0.005,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.123673516784962,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0046,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "length",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "length",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "length",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "length",
+   "metric": "flat_share",
+   "value": 0.193,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "diameter",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "diameter",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "diameter",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "diameter",
+   "metric": "flat_share",
+   "value": 0.096,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "whole_weight",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "whole_weight",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "whole_weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "whole_weight",
+   "metric": "flat_share",
+   "value": 0.008,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "shell_weight",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "shell_weight",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "shell_weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "shell_weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.1273770819730524,
+   "fold": -1
+  },
+  {
+   "table": "44956",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "length",
+  "diameter",
+  "whole_weight",
+  "shell_weight"
+ ],
+ "curves_file": "44956__s0__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 3.438023004212886e-05,
+ "exec_s": 778.1145448684692,
+ "peak_uss_gb": 0.1991424560546875,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 779.7239780426025,
+ "unit": "44956__s0__gbdt_cat",
+ "table": "44956",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_cat"
+}

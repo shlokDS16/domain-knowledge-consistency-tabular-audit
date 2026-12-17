@@ -1,0 +1,11 @@
+```json
+[
+  {"column": "month", "sign": "none"},
+  {"column": "credit_amount", "sign": "none"},
+  {"column": "credit_term", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "age", "sign": "none"},
+  {"column": "income", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"}
+]
+```

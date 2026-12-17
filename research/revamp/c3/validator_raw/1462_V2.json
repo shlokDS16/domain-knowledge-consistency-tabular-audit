@@ -1,0 +1,10 @@
+```json
+[
+  {"column": "V1", "sign": "none"},
+  {"column": "V2", "sign": "none"},
+  {"column": "V3", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "V4", "sign": "none"}
+]
+```

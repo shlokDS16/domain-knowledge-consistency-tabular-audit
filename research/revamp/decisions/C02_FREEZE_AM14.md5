@@ -1,0 +1,4 @@
+# C02 freeze amendment AM14 (2026-12-04 09:27 IST, PRP4-S28): AM-14: --device cuda option for the E4 predict-time timing run (GPU stratum, D0038, D0041); cpu path unchanged; supersedes the AM13 hash of run_e4_timing.py; gate GATE_AM14_STAGED_S28 re-check PASS, STAT_AM14_GPU_READING_S28 re-read ACCEPT [adds to hash control: analysis/revamp/main/run_e4_timing.py, analysis/revamp/main/tests/test_am14_run_e4_timing.py]
+# Lists only the files AM14 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+937104af4b5cee01c2c267b1caedae68  analysis/revamp/main/run_e4_timing.py
+aa878546af2f3dd478fe0e1051dfc29e  analysis/revamp/main/tests/test_am14_run_e4_timing.py

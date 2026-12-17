@@ -1,0 +1,51 @@
+start 196__s0__tfm_grid
+ERROR 196__s0__tfm_grid  feature {name} differ by "
+                       f"{float(diff.max()):.3g} (> tolerance x row range) on {int(bad.sum())} of {m} rows")
+RuntimeError: STOP RULE (plan s10.20 item 2): shared and unshared deployed values of A15a on feature weight differ by 5.3 (> tolerance x row range) on 5 of 5 rows
+
+one_item {'done': 0, 'skipped': 0, 'errors': 1, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (earlier error, --retry-errors to rerun) 196__s0__tfm_grid
+start 196__s1__tfm_grid
+done 196__s1__tfm_grid 180s
+one_item {'done': 1, 'skipped': 1, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (earlier error, --retry-errors to rerun) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+start 196__s2__tfm_grid
+done 196__s2__tfm_grid 182s
+one_item {'done': 1, 'skipped': 2, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (earlier error, --retry-errors to rerun) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+start 982__s0__tfm_grid
+ERROR 982__s0__tfm_grid ure {name} differ by "
+                       f"{float(diff.max()):.3g} (> tolerance x row range) on {int(bad.sum())} of {m} rows")
+RuntimeError: STOP RULE (plan s10.20 item 2): shared and unshared deployed values of A2 on feature trestbps differ by 0.000102 (> tolerance x row range) on 5 of 5 rows
+
+one_item {'done': 0, 'skipped': 3, 'errors': 1, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (earlier error, --retry-errors to rerun) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (earlier error, --retry-errors to rerun) 982__s0__tfm_grid
+start 982__s1__tfm_grid
+done 982__s1__tfm_grid 105s
+one_item {'done': 1, 'skipped': 4, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (earlier error, --retry-errors to rerun) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (earlier error, --retry-errors to rerun) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+start 982__s2__tfm_grid
+done 982__s2__tfm_grid 109s
+one_item {'done': 1, 'skipped': 5, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (earlier error, --retry-errors to rerun) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (earlier error, --retry-errors to rerun) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+start 1050__s0__tfm_grid
+ERROR 1050__s0__tfm_grid ffer by "
+                       f"{float(diff.max()):.3g} (> tolerance x row range) on {int(bad.sum())} of {m} rows")
+RuntimeError: STOP RULE (plan s10.20 item 2): shared and unshared deployed values of A2 on feature CYCLOMATIC_COMPLEXITY differ by 9.49e-05 (> tolerance x row range) on 1 of 5 rows
+
+one_item {'done': 0, 'skipped': 6, 'errors': 1, 'unported': 0, 'blocked': 0, 'memcap': 0}

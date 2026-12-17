@@ -1,0 +1,20 @@
+[
+  {"column":"ctrl_b","sign":"-"},
+  {"column":"P1","sign":"none"},
+  {"column":"P5p1","sign":"none"},
+  {"column":"P6p2","sign":"none"},
+  {"column":"P11p4","sign":"none"},
+  {"column":"P14p9","sign":"none"},
+  {"column":"P15p1","sign":"none"},
+  {"column":"P15p3","sign":"none"},
+  {"column":"P16p2","sign":"none"},
+  {"column":"P18p2","sign":"none"},
+  {"column":"P27p4","sign":"none"},
+  {"column":"H2p2","sign":"none"},
+  {"column":"H8p2","sign":"none"},
+  {"column":"H10p1","sign":"none"},
+  {"column":"H13p1","sign":"none"},
+  {"column":"H18pA","sign":"none"},
+  {"column":"H40p4","sign":"none"},
+  {"column":"ctrl_a","sign":"+"}
+]

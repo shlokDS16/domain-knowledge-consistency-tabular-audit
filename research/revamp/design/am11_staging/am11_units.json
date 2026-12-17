@@ -1,0 +1,342 @@
+[
+ {
+  "block": "C1",
+  "items": [
+   "jitter"
+  ],
+  "device": "cuda",
+  "units": 7,
+  "unit_keys": [
+   "196__s0__jitter",
+   "982__s0__jitter",
+   "46929__s0__jitter",
+   "46950__s0__jitter",
+   "46940__s0__jitter",
+   "38__s0__jitter",
+   "46920__s0__jitter"
+  ],
+  "seconds": 578.7028875350952,
+  "hours": 0.160750802093082,
+  "kind": "MEASURED",
+  "note": "jitter floor of the 7 affected tables (RERUN, before everything that reads floors/)"
+ },
+ {
+  "block": "C2",
+  "items": [
+   "tfm_grid"
+  ],
+  "device": "cuda",
+  "units": 15,
+  "unit_keys": [
+   "196__s0__tfm_grid",
+   "196__s1__tfm_grid",
+   "196__s2__tfm_grid",
+   "982__s0__tfm_grid",
+   "982__s1__tfm_grid",
+   "982__s2__tfm_grid",
+   "46929__s0__tfm_grid",
+   "46929__s1__tfm_grid",
+   "46929__s2__tfm_grid",
+   "46950__s0__tfm_grid",
+   "46950__s1__tfm_grid",
+   "46950__s2__tfm_grid",
+   "46940__s0__tfm_grid",
+   "38__s0__tfm_grid",
+   "46920__s0__tfm_grid"
+  ],
+  "seconds": 26264.16659116745,
+  "hours": 7.295601830879847,
+  "kind": "MEASURED",
+  "note": "A1, A2, A8a, A15a, A16a (tier B: A1, A2, A8a)"
+ },
+ {
+  "block": "C3",
+  "items": [
+   "gbdt_lgb"
+  ],
+  "device": "cpu",
+  "units": 15,
+  "unit_keys": [
+   "196__s0__gbdt_lgb",
+   "196__s1__gbdt_lgb",
+   "196__s2__gbdt_lgb",
+   "982__s0__gbdt_lgb",
+   "982__s1__gbdt_lgb",
+   "982__s2__gbdt_lgb",
+   "46929__s0__gbdt_lgb",
+   "46929__s1__gbdt_lgb",
+   "46929__s2__gbdt_lgb",
+   "46950__s0__gbdt_lgb",
+   "46950__s1__gbdt_lgb",
+   "46950__s2__gbdt_lgb",
+   "46940__s0__gbdt_lgb",
+   "38__s0__gbdt_lgb",
+   "46920__s0__gbdt_lgb"
+  ],
+  "seconds": 1276.7015416622162,
+  "hours": 0.35463931712839336,
+  "kind": "MEASURED",
+  "note": "A3, A4, A5, A8b, A15b, A16b"
+ },
+ {
+  "block": "C4",
+  "items": [
+   "baselines"
+  ],
+  "device": "cpu",
+  "units": 15,
+  "unit_keys": [
+   "196__s0__baselines",
+   "196__s1__baselines",
+   "196__s2__baselines",
+   "982__s0__baselines",
+   "982__s1__baselines",
+   "982__s2__baselines",
+   "46929__s0__baselines",
+   "46929__s1__baselines",
+   "46929__s2__baselines",
+   "46950__s0__baselines",
+   "46950__s1__baselines",
+   "46950__s2__baselines",
+   "46940__s0__baselines",
+   "38__s0__baselines",
+   "46920__s0__baselines"
+  ],
+  "seconds": 31.621966123580933,
+  "hours": 0.008783879478772481,
+  "kind": "MEASURED",
+  "note": "A10, A19, A20"
+ },
+ {
+  "block": "N3",
+  "items": [
+   "gbdt_xgb"
+  ],
+  "device": "cpu",
+  "units": 6,
+  "unit_keys": [
+   "196__s0__gbdt_xgb",
+   "196__s1__gbdt_xgb",
+   "196__s2__gbdt_xgb",
+   "46950__s0__gbdt_xgb",
+   "46950__s1__gbdt_xgb",
+   "46950__s2__gbdt_xgb"
+  ],
+  "seconds": 811.9296214580536,
+  "hours": 0.22553600596057044,
+  "kind": "MEASURED",
+  "note": "A6u, A6"
+ },
+ {
+  "block": "N4",
+  "items": [
+   "gbdt_cat"
+  ],
+  "device": "cpu",
+  "units": 6,
+  "unit_keys": [
+   "196__s0__gbdt_cat",
+   "196__s1__gbdt_cat",
+   "196__s2__gbdt_cat",
+   "46950__s0__gbdt_cat",
+   "46950__s1__gbdt_cat",
+   "46950__s2__gbdt_cat"
+  ],
+  "seconds": 13020.745638132095,
+  "hours": 3.6168737883700266,
+  "kind": "MEASURED",
+  "note": "A17u, A17"
+ },
+ {
+  "block": "N5",
+  "items": [
+   "fact_labels_tfm"
+  ],
+  "device": "cuda",
+  "units": 6,
+  "unit_keys": [
+   "196__s0__fact_labels_tfm",
+   "196__s1__fact_labels_tfm",
+   "196__s2__fact_labels_tfm",
+   "46950__s0__fact_labels_tfm",
+   "46950__s1__fact_labels_tfm",
+   "46950__s2__fact_labels_tfm"
+  ],
+  "seconds": 1409.922637462616,
+  "hours": 0.3916451770729489,
+  "kind": "MEASURED",
+  "note": "A21, A22 labels, 196 and 46950"
+ },
+ {
+  "block": "N6",
+  "items": [
+   "fact_students"
+  ],
+  "device": "cpu",
+  "units": 6,
+  "unit_keys": [
+   "196__s0__fact_students",
+   "196__s1__fact_students",
+   "196__s2__fact_students",
+   "46950__s0__fact_students",
+   "46950__s1__fact_students",
+   "46950__s2__fact_students"
+  ],
+  "seconds": 3276.881597995758,
+  "hours": 0.910244888332155,
+  "kind": "MEASURED",
+  "note": "R0, R1, A21-A24 students, 196 and 46950 (needs N5 in the same --out)"
+ },
+ {
+  "block": "N5x",
+  "items": [
+   "fact_labels_tfm"
+  ],
+  "device": "cuda",
+  "units": 6,
+  "unit_keys": [
+   "982__s0__fact_labels_tfm",
+   "982__s1__fact_labels_tfm",
+   "982__s2__fact_labels_tfm",
+   "46929__s0__fact_labels_tfm",
+   "46929__s1__fact_labels_tfm",
+   "46929__s2__fact_labels_tfm"
+  ],
+  "seconds": 934.5308136940002,
+  "hours": 0.2595918926927778,
+  "kind": "MEASURED",
+  "note": "OI-037 extension: A21, A22 labels, 46929 and 982"
+ },
+ {
+  "block": "N6x",
+  "items": [
+   "fact_students"
+  ],
+  "device": "cpu",
+  "units": 6,
+  "unit_keys": [
+   "982__s0__fact_students",
+   "982__s1__fact_students",
+   "982__s2__fact_students",
+   "46929__s0__fact_students",
+   "46929__s1__fact_students",
+   "46929__s2__fact_students"
+  ],
+  "seconds": 1207.5060777664185,
+  "hours": 0.33541835493511624,
+  "kind": "MEASURED",
+  "note": "OI-037 extension: students, 46929 and 982 (needs N5x)"
+ },
+ {
+  "block": "S1",
+  "items": [
+   "e1_marg_tfm"
+  ],
+  "device": "cuda",
+  "units": 42,
+  "unit_keys": [
+   "196__s0__e1_marg_tfm",
+   "196__s1__e1_marg_tfm",
+   "196__s2__e1_marg_tfm",
+   "982__s0__e1_marg_tfm",
+   "982__s1__e1_marg_tfm",
+   "982__s2__e1_marg_tfm",
+   "1050__s0__e1_marg_tfm",
+   "1050__s1__e1_marg_tfm",
+   "1050__s2__e1_marg_tfm",
+   "1068__s0__e1_marg_tfm",
+   "1068__s1__e1_marg_tfm",
+   "1068__s2__e1_marg_tfm",
+   "1480__s0__e1_marg_tfm",
+   "1480__s1__e1_marg_tfm",
+   "1480__s2__e1_marg_tfm",
+   "1510__s0__e1_marg_tfm",
+   "1510__s1__e1_marg_tfm",
+   "1510__s2__e1_marg_tfm",
+   "1590__s0__e1_marg_tfm",
+   "1590__s1__e1_marg_tfm",
+   "1590__s2__e1_marg_tfm",
+   "42192__s0__e1_marg_tfm",
+   "42192__s1__e1_marg_tfm",
+   "42192__s2__e1_marg_tfm",
+   "44972__s0__e1_marg_tfm",
+   "44972__s1__e1_marg_tfm",
+   "44972__s2__e1_marg_tfm",
+   "46919__s0__e1_marg_tfm",
+   "46919__s1__e1_marg_tfm",
+   "46919__s2__e1_marg_tfm",
+   "46929__s0__e1_marg_tfm",
+   "46929__s1__e1_marg_tfm",
+   "46929__s2__e1_marg_tfm",
+   "46932__s0__e1_marg_tfm",
+   "46932__s1__e1_marg_tfm",
+   "46932__s2__e1_marg_tfm",
+   "46950__s0__e1_marg_tfm",
+   "46950__s1__e1_marg_tfm",
+   "46950__s2__e1_marg_tfm",
+   "UCI-304__s0__e1_marg_tfm",
+   "UCI-304__s1__e1_marg_tfm",
+   "UCI-304__s2__e1_marg_tfm"
+  ],
+  "seconds": 28502.102017879486,
+  "hours": 7.9172505605220795,
+  "kind": "PROXY upper bound",
+  "note": "sensitivity (i): A1_marg, 14 tier-A tables x 3 seeds"
+ },
+ {
+  "block": "S2",
+  "items": [
+   "e1_marg_lgb"
+  ],
+  "device": "cpu",
+  "units": 42,
+  "unit_keys": [
+   "196__s0__e1_marg_lgb",
+   "196__s1__e1_marg_lgb",
+   "196__s2__e1_marg_lgb",
+   "982__s0__e1_marg_lgb",
+   "982__s1__e1_marg_lgb",
+   "982__s2__e1_marg_lgb",
+   "1050__s0__e1_marg_lgb",
+   "1050__s1__e1_marg_lgb",
+   "1050__s2__e1_marg_lgb",
+   "1068__s0__e1_marg_lgb",
+   "1068__s1__e1_marg_lgb",
+   "1068__s2__e1_marg_lgb",
+   "1480__s0__e1_marg_lgb",
+   "1480__s1__e1_marg_lgb",
+   "1480__s2__e1_marg_lgb",
+   "1510__s0__e1_marg_lgb",
+   "1510__s1__e1_marg_lgb",
+   "1510__s2__e1_marg_lgb",
+   "1590__s0__e1_marg_lgb",
+   "1590__s1__e1_marg_lgb",
+   "1590__s2__e1_marg_lgb",
+   "42192__s0__e1_marg_lgb",
+   "42192__s1__e1_marg_lgb",
+   "42192__s2__e1_marg_lgb",
+   "44972__s0__e1_marg_lgb",
+   "44972__s1__e1_marg_lgb",
+   "44972__s2__e1_marg_lgb",
+   "46919__s0__e1_marg_lgb",
+   "46919__s1__e1_marg_lgb",
+   "46919__s2__e1_marg_lgb",
+   "46929__s0__e1_marg_lgb",
+   "46929__s1__e1_marg_lgb",
+   "46929__s2__e1_marg_lgb",
+   "46932__s0__e1_marg_lgb",
+   "46932__s1__e1_marg_lgb",
+   "46932__s2__e1_marg_lgb",
+   "46950__s0__e1_marg_lgb",
+   "46950__s1__e1_marg_lgb",
+   "46950__s2__e1_marg_lgb",
+   "UCI-304__s0__e1_marg_lgb",
+   "UCI-304__s1__e1_marg_lgb",
+   "UCI-304__s2__e1_marg_lgb"
+  ],
+  "seconds": 3433.538584470749,
+  "hours": 0.9537607179085413,
+  "kind": "PROXY upper bound",
+  "note": "sensitivity (i): A3_marg, 14 tier-A tables x 3 seeds"
+ }
+]

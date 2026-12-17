@@ -1,0 +1,15 @@
+{
+ "figure": "paper/c02_kbs/figures/audit_protocol.pdf",
+ "script": "analysis/revamp/figures/fig_audit_protocol.py",
+ "script_md5": "677f817a93e7071cea1e6549a0891ee3",
+ "inputs": {
+  "paper/c02_kbs/sections/methods.tex": "516e30981d9a10fdaf65539d7dcfcf6e",
+  "paper/c02_kbs/sections/data.tex": "1071e9bda8ac217293c8fc944e2c4961",
+  "paper/c02_kbs/sections/prereg.tex": "0c872b43b04b32dff192886f9430fbc7"
+ },
+ "note": "schematic; no data read; terms from the three section files",
+ "outputs": {
+  "pdf": "d4bffc3c6051851101bcef7a8bcb4a6c",
+  "png": "9b3be5005f080547c3433088d4ec6416"
+ }
+}

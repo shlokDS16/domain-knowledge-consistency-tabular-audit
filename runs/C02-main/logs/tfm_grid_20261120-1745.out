@@ -1,0 +1,2069 @@
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+start 1068__s0__tfm_grid
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000133 base_span=0.524
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.000133 base_span=0.524
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000175 base_span=0.492
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.000175 base_span=0.492
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000238 base_span=0.445
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.000238 base_span=0.445
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000155 base_span=0.653
+stop-check (i) arm=A2 feature=v(g): 1 noise-level pair(s) admitted, d0=0.000155
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.000155 base_span=0.653
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.00017 base_span=0.468
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.00017 base_span=0.468
+done 1068__s0__tfm_grid 238s
+one_item {'done': 1, 'skipped': 9, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+start 1068__s1__tfm_grid
+done 1068__s1__tfm_grid 167s
+one_item {'done': 1, 'skipped': 10, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+start 1068__s2__tfm_grid
+done 1068__s2__tfm_grid 172s
+one_item {'done': 1, 'skipped': 11, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+start 1480__s0__tfm_grid
+stop-check d0 arm=A2 feature=V3 k=4 d0=0.000174 base_span=0.561
+stop-check d0 arm=A15a feature=V3 k=4 d0=0.000174 base_span=0.561
+stop-check d0 arm=A2 feature=V3 k=4 d0=0.000163 base_span=0.452
+stop-check d0 arm=A15a feature=V3 k=4 d0=0.000163 base_span=0.452
+stop-check d0 arm=A2 feature=V3 k=4 d0=0.000421 base_span=0.614
+stop-check d0 arm=A15a feature=V3 k=4 d0=0.000421 base_span=0.614
+stop-check d0 arm=A2 feature=V3 k=4 d0=0.000337 base_span=0.213
+stop-check d0 arm=A15a feature=V3 k=4 d0=0.000337 base_span=0.213
+stop-check d0 arm=A2 feature=V3 k=4 d0=0.000201 base_span=0.279
+stop-check d0 arm=A15a feature=V3 k=4 d0=0.000201 base_span=0.279
+done 1480__s0__tfm_grid 3119s
+one_item {'done': 1, 'skipped': 12, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+start 1480__s1__tfm_grid
+done 1480__s1__tfm_grid 358s
+one_item {'done': 1, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+start 1480__s2__tfm_grid
+done 1480__s2__tfm_grid 349s
+one_item {'done': 1, 'skipped': 14, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+start 1510__s0__tfm_grid
+stop-check d0 arm=A2 feature=V1 k=1 d0=8.46e-05 base_span=0.0207
+stop-check d0 arm=A15a feature=V1 k=1 d0=8.46e-05 base_span=0.0207
+stop-check d0 arm=A2 feature=V1 k=1 d0=0.000432 base_span=0.143
+stop-check d0 arm=A15a feature=V1 k=1 d0=0.000432 base_span=0.143
+stop-check d0 arm=A2 feature=V1 k=1 d0=0.000711 base_span=0.949
+stop-check d0 arm=A15a feature=V1 k=1 d0=0.000711 base_span=0.949
+stop-check d0 arm=A2 feature=V1 k=1 d0=0.000569 base_span=0.197
+stop-check d0 arm=A15a feature=V1 k=1 d0=0.000569 base_span=0.197
+stop-check d0 arm=A2 feature=V1 k=1 d0=8.41e-05 base_span=1
+stop-check d0 arm=A15a feature=V1 k=1 d0=8.41e-05 base_span=1
+done 1510__s0__tfm_grid 188s
+one_item {'done': 1, 'skipped': 15, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+start 1510__s1__tfm_grid
+done 1510__s1__tfm_grid 130s
+one_item {'done': 1, 'skipped': 16, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+start 1510__s2__tfm_grid
+done 1510__s2__tfm_grid 97s
+one_item {'done': 1, 'skipped': 17, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+start 1590__s0__tfm_grid
+stop-check d0 arm=A2 feature=capital-gain k=2 d0=7.51e-06 base_span=0.998
+stop-check d0 arm=A15a feature=capital-gain k=2 d0=7.51e-06 base_span=0.998
+stop-check d0 arm=A2 feature=capital-gain k=2 d0=1.78e-05 base_span=0.294
+stop-check d0 arm=A15a feature=capital-gain k=2 d0=1.78e-05 base_span=0.294
+stop-check d0 arm=A2 feature=capital-gain k=2 d0=4.93e-05 base_span=0.985
+stop-check d0 arm=A15a feature=capital-gain k=2 d0=4.93e-05 base_span=0.985
+stop-check d0 arm=A2 feature=capital-gain k=2 d0=0.000121 base_span=0.873
+stop-check d0 arm=A15a feature=capital-gain k=2 d0=0.000121 base_span=0.873
+stop-check d0 arm=A2 feature=capital-gain k=2 d0=5.15e-05 base_span=0.988
+stop-check d0 arm=A15a feature=capital-gain k=2 d0=5.15e-05 base_span=0.988
+done 1590__s0__tfm_grid 1898s
+one_item {'done': 1, 'skipped': 18, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+start 1590__s1__tfm_grid
+done 1590__s1__tfm_grid 568s
+one_item {'done': 1, 'skipped': 19, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+start 1590__s2__tfm_grid
+done 1590__s2__tfm_grid 566s
+one_item {'done': 1, 'skipped': 20, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+start 42192__s0__tfm_grid
+stop-check d0 arm=A2 feature=priors_count k=4 d0=0.000244 base_span=0.588
+stop-check d0 arm=A15a feature=priors_count k=4 d0=0.000244 base_span=0.588
+stop-check d0 arm=A2 feature=priors_count k=4 d0=0.000138 base_span=0.616
+stop-check d0 arm=A15a feature=priors_count k=4 d0=0.000138 base_span=0.616
+stop-check d0 arm=A2 feature=priors_count k=4 d0=0.000121 base_span=0.581
+stop-check d0 arm=A15a feature=priors_count k=4 d0=0.000121 base_span=0.581
+stop-check d0 arm=A2 feature=priors_count k=4 d0=0.000182 base_span=0.728
+stop-check d0 arm=A15a feature=priors_count k=4 d0=0.000182 base_span=0.728
+stop-check d0 arm=A2 feature=priors_count k=4 d0=0.000137 base_span=0.685
+stop-check d0 arm=A15a feature=priors_count k=4 d0=0.000137 base_span=0.685
+done 42192__s0__tfm_grid 6756s
+one_item {'done': 1, 'skipped': 21, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+start 42192__s1__tfm_grid
+done 42192__s1__tfm_grid 1098s
+one_item {'done': 1, 'skipped': 22, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+start 42192__s2__tfm_grid
+done 42192__s2__tfm_grid 1096s
+one_item {'done': 1, 'skipped': 23, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+start 44972__s0__tfm_grid
+stop-check d0 arm=A2 feature=alcohol k=2 d0=0.000975 base_span=0.988
+stop-check d0 arm=A15a feature=alcohol k=2 d0=0.000975 base_span=0.988
+stop-check d0 arm=A2 feature=alcohol k=2 d0=0.000929 base_span=0.69
+stop-check d0 arm=A15a feature=alcohol k=2 d0=0.000929 base_span=0.69
+stop-check d0 arm=A2 feature=alcohol k=2 d0=0.000663 base_span=1.24
+stop-check d0 arm=A15a feature=alcohol k=2 d0=0.000663 base_span=1.24
+stop-check d0 arm=A2 feature=alcohol k=2 d0=0.000839 base_span=0.765
+stop-check d0 arm=A15a feature=alcohol k=2 d0=0.000839 base_span=0.765
+stop-check d0 arm=A2 feature=alcohol k=2 d0=0.000882 base_span=1.16
+stop-check d0 arm=A15a feature=alcohol k=2 d0=0.000882 base_span=1.16
+done 44972__s0__tfm_grid 886s
+one_item {'done': 1, 'skipped': 24, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+start 44972__s1__tfm_grid
+done 44972__s1__tfm_grid 273s
+one_item {'done': 1, 'skipped': 25, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+start 44972__s2__tfm_grid
+done 44972__s2__tfm_grid 277s
+one_item {'done': 1, 'skipped': 26, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+start 46919__s0__tfm_grid
+stop-check d0 arm=A2 feature=PAY_0 k=1 d0=0.000165 base_span=0.741
+stop-check d0 arm=A15a feature=PAY_0 k=1 d0=0.000165 base_span=0.741
+stop-check d0 arm=A2 feature=PAY_0 k=1 d0=6.55e-05 base_span=0.46
+stop-check d0 arm=A15a feature=PAY_0 k=1 d0=6.55e-05 base_span=0.46
+stop-check d0 arm=A2 feature=PAY_0 k=1 d0=7.37e-05 base_span=0.638
+stop-check d0 arm=A15a feature=PAY_0 k=1 d0=7.37e-05 base_span=0.638
+stop-check d0 arm=A2 feature=PAY_0 k=1 d0=0.000121 base_span=0.502
+stop-check d0 arm=A15a feature=PAY_0 k=1 d0=0.000121 base_span=0.502
+stop-check d0 arm=A2 feature=PAY_0 k=1 d0=0.000118 base_span=0.61
+stop-check d0 arm=A15a feature=PAY_0 k=1 d0=0.000118 base_span=0.61
+done 46919__s0__tfm_grid 526s
+one_item {'done': 1, 'skipped': 27, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+start 46919__s1__tfm_grid
+done 46919__s1__tfm_grid 397s
+one_item {'done': 1, 'skipped': 28, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+start 46919__s2__tfm_grid
+done 46919__s2__tfm_grid 400s
+one_item {'done': 1, 'skipped': 29, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+start 46929__s0__tfm_grid
+stop-check d0 arm=A2 feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=4.99e-05 base_span=0.208
+stop-check d0 arm=A15a feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=4.99e-05 base_span=0.208
+stop-check d0 arm=A2 feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=2.83e-05 base_span=0.6
+stop-check d0 arm=A15a feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=2.83e-05 base_span=0.6
+stop-check d0 arm=A2 feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=1.04e-05 base_span=0.125
+stop-check d0 arm=A15a feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=1.04e-05 base_span=0.125
+stop-check d0 arm=A2 feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=5.24e-05 base_span=0.181
+stop-check d0 arm=A15a feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=5.24e-05 base_span=0.181
+stop-check d0 arm=A2 feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=9.21e-05 base_span=0.604
+stop-check d0 arm=A15a feature=NumberOfTime30-59DaysPastDueNotWorse k=4 d0=9.21e-05 base_span=0.604
+done 46929__s0__tfm_grid 6511s
+one_item {'done': 1, 'skipped': 30, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+start 46929__s1__tfm_grid
+done 46929__s1__tfm_grid 1060s
+one_item {'done': 1, 'skipped': 31, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+start 46929__s2__tfm_grid
+done 46929__s2__tfm_grid 1070s
+one_item {'done': 1, 'skipped': 32, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+start 46932__s0__tfm_grid
+stop-check d0 arm=A2 feature=ExternalRiskEstimate k=4 d0=0.000173 base_span=0.611
+stop-check d0 arm=A15a feature=ExternalRiskEstimate k=4 d0=0.000173 base_span=0.611
+stop-check d0 arm=A2 feature=ExternalRiskEstimate k=4 d0=8.36e-05 base_span=0.818
+stop-check d0 arm=A15a feature=ExternalRiskEstimate k=4 d0=8.36e-05 base_span=0.818
+stop-check d0 arm=A2 feature=ExternalRiskEstimate k=4 d0=0.000106 base_span=0.555
+stop-check d0 arm=A15a feature=ExternalRiskEstimate k=4 d0=0.000106 base_span=0.555
+stop-check d0 arm=A2 feature=ExternalRiskEstimate k=4 d0=0.00018 base_span=0.819
+stop-check d0 arm=A15a feature=ExternalRiskEstimate k=4 d0=0.00018 base_span=0.819
+stop-check d0 arm=A2 feature=ExternalRiskEstimate k=4 d0=0.000241 base_span=0.597
+stop-check d0 arm=A15a feature=ExternalRiskEstimate k=4 d0=0.000241 base_span=0.597
+done 46932__s0__tfm_grid 7231s
+one_item {'done': 1, 'skipped': 33, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+start 46932__s1__tfm_grid
+done 46932__s1__tfm_grid 1165s
+one_item {'done': 1, 'skipped': 34, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+start 46932__s2__tfm_grid
+done 46932__s2__tfm_grid 1212s
+one_item {'done': 1, 'skipped': 35, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+start 46950__s0__tfm_grid
+stop-check d0 arm=A2 feature=net_profit_to_total_assets k=4 d0=2.22e-05 base_span=0.0738
+stop-check d0 arm=A15a feature=net_profit_to_total_assets k=4 d0=2.22e-05 base_span=0.0738
+stop-check d0 arm=A2 feature=net_profit_to_total_assets k=4 d0=2.86e-06 base_span=0.0466
+stop-check d0 arm=A15a feature=net_profit_to_total_assets k=4 d0=2.86e-06 base_span=0.0466
+stop-check d0 arm=A2 feature=net_profit_to_total_assets k=4 d0=9.24e-05 base_span=0.908
+stop-check d0 arm=A15a feature=net_profit_to_total_assets k=4 d0=9.24e-05 base_span=0.908
+stop-check d0 arm=A2 feature=net_profit_to_total_assets k=4 d0=2.38e-05 base_span=0.0548
+stop-check d0 arm=A15a feature=net_profit_to_total_assets k=4 d0=2.38e-05 base_span=0.0548
+stop-check d0 arm=A2 feature=net_profit_to_total_assets k=4 d0=0.000122 base_span=0.477
+stop-check d0 arm=A15a feature=net_profit_to_total_assets k=4 d0=0.000122 base_span=0.477
+done 46950__s0__tfm_grid 9446s
+one_item {'done': 1, 'skipped': 36, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+start 46950__s1__tfm_grid
+done 46950__s1__tfm_grid 1590s
+one_item {'done': 1, 'skipped': 37, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+start 46950__s2__tfm_grid
+done 46950__s2__tfm_grid 1586s
+one_item {'done': 1, 'skipped': 38, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+start UCI-304__s0__tfm_grid
+stop-check d0 arm=A2 feature=A51 k=4 d0=0.0342 base_span=67.5
+stop-check d0 arm=A15a feature=A51 k=4 d0=0.0342 base_span=67.5
+MEMCAP recorded, never retried: UCI-304__s0__tfm_grid uss=9.11 GB free=3.33 GB
+one_item {'done': 0, 'skipped': 39, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 1}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+start UCI-304__s1__tfm_grid
+MEMCAP recorded, never retried: UCI-304__s1__tfm_grid uss=4.00 GB free=6.26 GB
+one_item {'done': 0, 'skipped': 40, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 1}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+start UCI-304__s2__tfm_grid
+done UCI-304__s2__tfm_grid 4053s
+one_item {'done': 1, 'skipped': 41, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+start 44956__s0__tfm_grid
+stop-check d0 arm=A2 feature=length k=4 d0=0.000673 base_span=3.97
+stop-check d0 arm=A2 feature=length k=4 d0=0.000967 base_span=3.1
+stop-check d0 arm=A2 feature=length k=4 d0=0.0007 base_span=11.2
+stop-check d0 arm=A2 feature=length k=4 d0=0.000848 base_span=6.21
+stop-check d0 arm=A2 feature=length k=4 d0=0.000948 base_span=6.25
+done 44956__s0__tfm_grid 1978s
+one_item {'done': 1, 'skipped': 42, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+start 46940__s0__tfm_grid
+stop-check d0 arm=A2 feature=Recency k=1 d0=5.55e-05 base_span=0.224
+stop-check d0 arm=A2 feature=Recency k=1 d0=0.000253 base_span=0.564
+stop-check d0 arm=A2 feature=Recency k=1 d0=8.08e-05 base_span=0.389
+stop-check d0 arm=A2 feature=Recency k=1 d0=0.000244 base_span=0.829
+stop-check d0 arm=A2 feature=Recency k=1 d0=0.000117 base_span=0.705
+done 46940__s0__tfm_grid 135s
+one_item {'done': 1, 'skipped': 43, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+start 44960__s0__tfm_grid
+stop-check d0 arm=A2 feature=glazing_area k=1 d0=0.00026 base_span=15.6
+stop-check d0 arm=A2 feature=glazing_area k=1 d0=0.000239 base_span=26.2
+stop-check d0 arm=A2 feature=glazing_area k=1 d0=0.000204 base_span=20.1
+stop-check d0 arm=A2 feature=glazing_area k=1 d0=0.000271 base_span=35.2
+stop-check d0 arm=A2 feature=glazing_area k=1 d0=0.000366 base_span=34.7
+done 44960__s0__tfm_grid 68s
+one_item {'done': 1, 'skipped': 44, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+start 46962__s0__tfm_grid
+stop-check d0 arm=A2 feature=ROA_A_Before_Interest_After_Tax k=4 d0=9.08e-05 base_span=0.156
+stop-check d0 arm=A2 feature=ROA_A_Before_Interest_After_Tax k=4 d0=2.03e-05 base_span=0.0433
+stop-check d0 arm=A2 feature=ROA_A_Before_Interest_After_Tax k=4 d0=0.000101 base_span=0.196
+stop-check d0 arm=A2 feature=ROA_A_Before_Interest_After_Tax k=4 d0=9.07e-05 base_span=0.255
+stop-check d0 arm=A2 feature=ROA_A_Before_Interest_After_Tax k=4 d0=9.86e-05 base_span=0.339
+done 46962__s0__tfm_grid 3808s
+one_item {'done': 1, 'skipped': 45, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+start 44994__s0__tfm_grid
+stop-check d0 arm=A2 feature=Mileage k=2 d0=0.713 base_span=2.19e+04
+stop-check d0 arm=A2 feature=Mileage k=2 d0=0.307 base_span=1.6e+04
+stop-check d0 arm=A2 feature=Mileage k=2 d0=0.541 base_span=2.04e+04
+stop-check d0 arm=A2 feature=Mileage k=2 d0=0.508 base_span=1.38e+04
+stop-check d0 arm=A2 feature=Mileage k=2 d0=0.478 base_span=7.23e+03
+done 44994__s0__tfm_grid 310s
+one_item {'done': 1, 'skipped': 46, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+start 44__s0__tfm_grid
+ERROR 44__s0__tfm_grid ile "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 144, in build_ctx
+    raise RuntimeError(f"table {unit.table} has no usable sign (tier {unit.tier}, plan s10.2)")
+RuntimeError: table 44 has no usable sign (tier B, plan s10.2)
+
+one_item {'done': 0, 'skipped': 47, 'errors': 1, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+start 44992__s0__tfm_grid
+ERROR 44992__s0__tfm_grid  "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 144, in build_ctx
+    raise RuntimeError(f"table {unit.table} has no usable sign (tier {unit.tier}, plan s10.2)")
+RuntimeError: table 44992 has no usable sign (tier B, plan s10.2)
+
+one_item {'done': 0, 'skipped': 48, 'errors': 1, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+start 44970__s0__tfm_grid
+stop-check d0 arm=A2 feature=MLOGP k=1 d0=3.95e-05 base_span=3.23
+stop-check d0 arm=A2 feature=MLOGP k=1 d0=9.72e-05 base_span=3.29
+stop-check d0 arm=A2 feature=MLOGP k=1 d0=4.52e-05 base_span=1.71
+stop-check d0 arm=A2 feature=MLOGP k=1 d0=3.26e-05 base_span=3.17
+stop-check d0 arm=A2 feature=MLOGP k=1 d0=4.74e-05 base_span=3.57
+done 44970__s0__tfm_grid 78s
+one_item {'done': 1, 'skipped': 49, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+start 45012__s0__tfm_grid
+stop-check d0 arm=A2 feature=overall k=2 d0=29.4 base_span=8.14e+04
+stop-check d0 arm=A2 feature=overall k=2 d0=275 base_span=1.44e+05
+stop-check d0 arm=A2 feature=overall k=2 d0=11 base_span=1.6e+05
+stop-check d0 arm=A2 feature=overall k=2 d0=9.99 base_span=6.96e+04
+stop-check d0 arm=A2 feature=overall k=2 d0=31.3 base_span=9.68e+04
+done 45012__s0__tfm_grid 804s
+one_item {'done': 1, 'skipped': 50, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+start 46956__s0__tfm_grid
+stop-check d0 arm=A2 feature=genergy k=2 d0=8.51e-05 base_span=0.314
+stop-check d0 arm=A2 feature=genergy k=2 d0=5.31e-05 base_span=0.0862
+stop-check d0 arm=A2 feature=genergy k=2 d0=6.89e-05 base_span=0.34
+stop-check d0 arm=A2 feature=genergy k=2 d0=5.92e-05 base_span=0.164
+stop-check d0 arm=A2 feature=genergy k=2 d0=2.89e-05 base_span=0.31
+done 46956__s0__tfm_grid 604s
+one_item {'done': 1, 'skipped': 51, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+start 44974__s0__tfm_grid
+stop-check d0 arm=A2 feature=frames k=2 d0=0.00043 base_span=12.3
+stop-check d0 arm=A2 feature=frames k=2 d0=0.000266 base_span=4.9
+stop-check d0 arm=A2 feature=frames k=2 d0=0.00163 base_span=35.5
+stop-check d0 arm=A2 feature=frames k=2 d0=0.00227 base_span=57.2
+stop-check d0 arm=A2 feature=frames k=2 d0=0.00023 base_span=3.79
+done 44974__s0__tfm_grid 687s
+one_item {'done': 1, 'skipped': 52, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+skip (done) 44974__s0__tfm_grid
+start 44984__s0__tfm_grid
+stop-check d0 arm=A2 feature=education k=1 d0=0.0149 base_span=721
+stop-check d0 arm=A2 feature=education k=1 d0=0.00705 base_span=617
+stop-check d0 arm=A2 feature=education k=1 d0=0.00882 base_span=809
+stop-check d0 arm=A2 feature=education k=1 d0=0.0106 base_span=980
+stop-check d0 arm=A2 feature=education k=1 d0=0.00889 base_span=928
+done 44984__s0__tfm_grid 150s
+one_item {'done': 1, 'skipped': 53, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+skip (done) 44974__s0__tfm_grid
+skip (done) 44984__s0__tfm_grid
+start 44990__s0__tfm_grid
+stop-check d0 arm=A2 feature=area k=4 d0=0.313 base_span=1.54e+04
+stop-check d0 arm=A2 feature=area k=4 d0=0.161 base_span=6.17e+03
+stop-check d0 arm=A2 feature=area k=4 d0=0.157 base_span=1.3e+04
+stop-check d0 arm=A2 feature=area k=4 d0=0.202 base_span=1.69e+03
+stop-check d0 arm=A2 feature=area k=4 d0=0.237 base_span=6.73e+03
+done 44990__s0__tfm_grid 2161s
+one_item {'done': 1, 'skipped': 54, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+skip (done) 44974__s0__tfm_grid
+skip (done) 44984__s0__tfm_grid
+skip (done) 44990__s0__tfm_grid
+start 44962__s0__tfm_grid
+stop-check d0 arm=A2 feature=FFMC k=4 d0=0.00997 base_span=3.71
+stop-check d0 arm=A2 feature=FFMC k=4 d0=0.0186 base_span=8.47
+stop-check d0 arm=A2 feature=FFMC k=4 d0=0.0224 base_span=18.4
+stop-check d0 arm=A2 feature=FFMC k=4 d0=0.0132 base_span=9.09
+stop-check d0 arm=A2 feature=FFMC k=4 d0=0.0247 base_span=12.2
+done 44962__s0__tfm_grid 821s
+one_item {'done': 1, 'skipped': 55, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+skip (done) 44974__s0__tfm_grid
+skip (done) 44984__s0__tfm_grid
+skip (done) 44990__s0__tfm_grid
+skip (done) 44962__s0__tfm_grid
+start 38__s0__tfm_grid
+stop-check d0 arm=A2 feature=TSH k=2 d0=2.98e-05 base_span=0.995
+stop-check d0 arm=A2 feature=TSH k=2 d0=3.76e-06 base_span=0.0117
+stop-check d0 arm=A2 feature=TSH k=2 d0=1.13e-05 base_span=0.0145
+stop-check d0 arm=A2 feature=TSH k=2 d0=5.7e-06 base_span=0.0173
+stop-check d0 arm=A2 feature=TSH k=2 d0=1.9e-06 base_span=0.00452
+done 38__s0__tfm_grid 741s
+one_item {'done': 1, 'skipped': 56, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+skip (done) 44974__s0__tfm_grid
+skip (done) 44984__s0__tfm_grid
+skip (done) 44990__s0__tfm_grid
+skip (done) 44962__s0__tfm_grid
+skip (done) 38__s0__tfm_grid
+start 46922__s0__tfm_grid
+stop-check d0 arm=A2 feature=number_inpatient k=2 d0=0 base_span=0.127
+stop-check d0 arm=A2 feature=number_inpatient k=2 d0=2e-05 base_span=0.0399
+stop-check d0 arm=A2 feature=number_inpatient k=2 d0=5.33e-05 base_span=0.12
+stop-check d0 arm=A2 feature=number_inpatient k=2 d0=4.81e-05 base_span=0.16
+stop-check d0 arm=A2 feature=number_inpatient k=2 d0=2.82e-05 base_span=0.0572
+done 46922__s0__tfm_grid 820s
+one_item {'done': 1, 'skipped': 57, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+skip (done) 44974__s0__tfm_grid
+skip (done) 44984__s0__tfm_grid
+skip (done) 44990__s0__tfm_grid
+skip (done) 44962__s0__tfm_grid
+skip (done) 38__s0__tfm_grid
+skip (done) 46922__s0__tfm_grid
+start 46920__s0__tfm_grid
+stop-check d0 arm=A2 feature=DepartureDelayinMinutes k=2 d0=0.000102 base_span=0.996
+stop-check d0 arm=A2 feature=DepartureDelayinMinutes k=2 d0=0.000176 base_span=0.996
+stop-check d0 arm=A2 feature=DepartureDelayinMinutes k=2 d0=7.8e-05 base_span=0.963
+stop-check d0 arm=A2 feature=DepartureDelayinMinutes k=2 d0=0.000101 base_span=0.999
+stop-check d0 arm=A2 feature=DepartureDelayinMinutes k=2 d0=8.68e-05 base_span=0.72
+done 46920__s0__tfm_grid 743s
+one_item {'done': 1, 'skipped': 58, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+skip (done) 1068__s0__tfm_grid
+skip (done) 1068__s1__tfm_grid
+skip (done) 1068__s2__tfm_grid
+skip (done) 1480__s0__tfm_grid
+skip (done) 1480__s1__tfm_grid
+skip (done) 1480__s2__tfm_grid
+skip (done) 1510__s0__tfm_grid
+skip (done) 1510__s1__tfm_grid
+skip (done) 1510__s2__tfm_grid
+skip (done) 1590__s0__tfm_grid
+skip (done) 1590__s1__tfm_grid
+skip (done) 1590__s2__tfm_grid
+skip (done) 42192__s0__tfm_grid
+skip (done) 42192__s1__tfm_grid
+skip (done) 42192__s2__tfm_grid
+skip (done) 44972__s0__tfm_grid
+skip (done) 44972__s1__tfm_grid
+skip (done) 44972__s2__tfm_grid
+skip (done) 46919__s0__tfm_grid
+skip (done) 46919__s1__tfm_grid
+skip (done) 46919__s2__tfm_grid
+skip (done) 46929__s0__tfm_grid
+skip (done) 46929__s1__tfm_grid
+skip (done) 46929__s2__tfm_grid
+skip (done) 46932__s0__tfm_grid
+skip (done) 46932__s1__tfm_grid
+skip (done) 46932__s2__tfm_grid
+skip (done) 46950__s0__tfm_grid
+skip (done) 46950__s1__tfm_grid
+skip (done) 46950__s2__tfm_grid
+skip (done) UCI-304__s0__tfm_grid
+skip (done) UCI-304__s1__tfm_grid
+skip (done) UCI-304__s2__tfm_grid
+skip (done) 44956__s0__tfm_grid
+skip (done) 46940__s0__tfm_grid
+skip (done) 44960__s0__tfm_grid
+skip (done) 46962__s0__tfm_grid
+skip (done) 44994__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44__s0__tfm_grid
+skip (earlier error, --retry-errors to rerun) 44992__s0__tfm_grid
+skip (done) 44970__s0__tfm_grid
+skip (done) 45012__s0__tfm_grid
+skip (done) 46956__s0__tfm_grid
+skip (done) 44974__s0__tfm_grid
+skip (done) 44984__s0__tfm_grid
+skip (done) 44990__s0__tfm_grid
+skip (done) 44962__s0__tfm_grid
+skip (done) 38__s0__tfm_grid
+skip (done) 46922__s0__tfm_grid
+skip (done) 46920__s0__tfm_grid
+complete {'done': 0, 'skipped': 59, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}

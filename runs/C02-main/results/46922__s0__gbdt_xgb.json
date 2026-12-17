@@ -1,0 +1,206 @@
+{
+ "rows": [
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_inpatient",
+   "metric": "vpr",
+   "value": 0.03333333333333333,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_inpatient",
+   "metric": "vpr_mass",
+   "value": 0.0333,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_inpatient",
+   "metric": "excl_share",
+   "value": 0.994,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_inpatient",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_emergency",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_emergency",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_emergency",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "number_emergency",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.2733437170814418,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0412,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_inpatient",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_inpatient",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_inpatient",
+   "metric": "excl_share",
+   "value": 0.994,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_inpatient",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_emergency",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_emergency",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_emergency",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "number_emergency",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.2742191667822827,
+   "fold": -1
+  },
+  {
+   "table": "46922",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "number_inpatient",
+  "number_emergency"
+ ],
+ "curves_file": "46922__s0__gbdt_xgb.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 33.91868853569031,
+ "peak_uss_gb": 0.25439453125,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 35.20649862289429,
+ "unit": "46922__s0__gbdt_xgb",
+ "table": "46922",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_xgb"
+}

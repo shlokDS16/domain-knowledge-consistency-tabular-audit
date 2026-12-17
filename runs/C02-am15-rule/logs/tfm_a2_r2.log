@@ -1,0 +1,147 @@
+982 seed=0: complete
+982 seed=1: complete
+982 seed=2: complete
+1050 seed=0: complete
+1050 seed=1: complete
+1050 seed=2: complete
+1068 seed=0: complete
+1068 seed=1: complete
+1068 seed=2: complete
+1480 seed=0: complete
+1480 seed=1: complete
+1480 seed=2: complete
+1510 seed=0: complete
+1510 seed=1: complete
+1510 seed=2: complete
+1590 seed=0: complete
+1590 seed=1: complete
+1590 seed=2: complete
+42192 seed=0: complete
+42192 seed=1: complete
+42192 seed=2: complete
+44972 seed=0: complete
+44972 seed=1: complete
+44972 seed=2: complete
+46919 seed=0: complete
+46919 seed=1: complete
+46919 seed=2: complete
+46929 seed=0: complete
+46929 seed=1: complete
+46929 seed=2: complete
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 311, in main
+    print(f"{t} seed={s}: {run_unit(t, s, arms, a.device, a.run_root, a.data_root)}", flush=True)
+                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 257, in run_unit
+    outer_losses, states, outer_n, test_ids = _outer_arm_predictions(table, ctx, actual_device, str(table_id), seed, fi)
+                                              ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 180, in _outer_arm_predictions
+    rows = _run_frozen_fold_probe(seed, fold_id, lambda: EX._suite(
+        local, EX.tfm_fit("tabpfn", ctx.task, 2, seed, state), "A1", {"pava": "A2"},
+        dominance=False, stop_rule=False))
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 152, in _run_frozen_fold_probe
+    return fn()
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 180, in <lambda>
+    rows = _run_frozen_fold_probe(seed, fold_id, lambda: EX._suite(
+                                                         ~~~~~~~~~^
+        local, EX.tfm_fit("tabpfn", ctx.task, 2, seed, state), "A1", {"pava": "A2"},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dominance=False, stop_rule=False))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 159, in _suite
+    return run_repair_suite(ctx.table, ctx.task, ctx.seed, ctx.folds, ctx.X, ctx.y, ctx.cat, ctx.feats, fit, base, reps or {}, probe=ctx.probe,
+                            fit_cal_fn=fit_cal, **kw)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 437, in run_repair_suite
+    byk, node_parts = node_multi_predict(predict, Xtr, cat, cols, signs, sorted(set(node_kind.values())), Xp, clip=clip, f0=f0_base)
+                      ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 156, in node_multi_predict
+    F = {c: curves(predict, X, c, xn[c]) for c in cols}
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 82, in curves
+    return np.asarray(predict(expand(Xq, col, xg)), float).reshape(xg.shape)
+                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 194, in <lambda>
+    return lambda X: M.tfm_predict(m, np.asarray(X, float), task)
+                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 105, in tfm_predict
+    guard()
+    ~~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 71, in guard
+    raise e
+models.MemGuard: uss=2.90 GB free=0.99 GB
+982 seed=0: skipped
+982 seed=1: skipped
+982 seed=2: skipped
+1050 seed=0: skipped
+1050 seed=1: skipped
+1050 seed=2: skipped
+1068 seed=0: skipped
+1068 seed=1: skipped
+1068 seed=2: skipped
+1480 seed=0: skipped
+1480 seed=1: skipped
+1480 seed=2: skipped
+1510 seed=0: skipped
+1510 seed=1: skipped
+1510 seed=2: skipped
+1590 seed=0: skipped
+1590 seed=1: skipped
+1590 seed=2: skipped
+42192 seed=0: skipped
+42192 seed=1: skipped
+42192 seed=2: skipped
+44972 seed=0: skipped
+44972 seed=1: skipped
+44972 seed=2: skipped
+46919 seed=0: skipped
+46919 seed=1: skipped
+46919 seed=2: skipped
+46929 seed=0: skipped
+46929 seed=1: skipped
+46929 seed=2: skipped
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 311, in main
+    print(f"{t} seed={s}: {run_unit(t, s, arms, a.device, a.run_root, a.data_root)}", flush=True)
+                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 257, in run_unit
+    outer_losses, states, outer_n, test_ids = _outer_arm_predictions(table, ctx, actual_device, str(table_id), seed, fi)
+                                              ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 180, in _outer_arm_predictions
+    rows = _run_frozen_fold_probe(seed, fold_id, lambda: EX._suite(
+        local, EX.tfm_fit("tabpfn", ctx.task, 2, seed, state), "A1", {"pava": "A2"},
+        dominance=False, stop_rule=False))
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 152, in _run_frozen_fold_probe
+    return fn()
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 180, in <lambda>
+    rows = _run_frozen_fold_probe(seed, fold_id, lambda: EX._suite(
+                                                         ~~~~~~~~~^
+        local, EX.tfm_fit("tabpfn", ctx.task, 2, seed, state), "A1", {"pava": "A2"},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dominance=False, stop_rule=False))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 159, in _suite
+    return run_repair_suite(ctx.table, ctx.task, ctx.seed, ctx.folds, ctx.X, ctx.y, ctx.cat, ctx.feats, fit, base, reps or {}, probe=ctx.probe,
+                            fit_cal_fn=fit_cal, **kw)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 464, in run_repair_suite
+    grid_cache[(c, nr)] = node_grid_curves(predict, Xtr, cat, cols, signs, sorted(set(node_kind.values())), c, Xe, xg, node_parts, clip)
+                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 190, in node_grid_curves
+    Fl = curves(predict, big, c, xn)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\engine.py", line 82, in curves
+    return np.asarray(predict(expand(Xq, col, xg)), float).reshape(xg.shape)
+                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 194, in <lambda>
+    return lambda X: M.tfm_predict(m, np.asarray(X, float), task)
+                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 105, in tfm_predict
+    guard()
+    ~~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 71, in guard
+    raise e
+models.MemGuard: uss=2.46 GB free=0.99 GB

@@ -1,0 +1,313 @@
+{
+ "cache_extra_md5": "184a5e7247ca8a7972ac7abe6418762e",
+ "cache_final_md5": "e9515161c816340ab5e3a8e577c127e7",
+ "cache_md5": "88c5e12c53a7178df0bce9983b833163",
+ "counts_before": {
+  "after structural filters": 174,
+  "eligible": 107,
+  "pool after de-duplication": 159,
+  "raw suite datasets (ids)": 230,
+  "removed: development tables (by id)": 11,
+  "removed: same source as a study/development table": 14,
+  "removed: study tables (by id)": 27
+ },
+ "csv_md5": "f7611a11ca3de1e5254b44902c8e0f79",
+ "expected_K_at_25pct": 12.75,
+ "final_by_task": {
+  "binary": 37,
+  "reg": 14
+ },
+ "final_est_raw_bytes_upper": 2725354584,
+ "final_pool": 51,
+ "removal_reason_counts": {
+  "controller_excluded": 1,
+  "development_table": 11,
+  "duplicate_of": 15,
+  "eligible": 51,
+  "filter": 56,
+  "licence_unknown": 1,
+  "near_source_of": 2,
+  "previously_used_by_project": 15,
+  "same_source_as_development_table": 5,
+  "same_source_as_previously_used": 5,
+  "same_source_as_study_table": 9,
+  "scope": 32,
+  "study_table": 27
+ },
+ "steps": [
+  {
+   "in": 107,
+   "out": 75,
+   "removed": 32,
+   "step": "S0 v2 eligible, scope binary classification + regression"
+  },
+  {
+   "in": 75,
+   "out": 60,
+   "removed": 15,
+   "step": "S1 previously_used_by_project (id in data/manifest.jsonl, runs/*/config*.json, contexts_index.csv or runs file names)"
+  },
+  {
+   "in": 60,
+   "out": 55,
+   "removed": 5,
+   "step": "S2 same source or alias as a previously used id"
+  },
+  {
+   "in": 55,
+   "out": 54,
+   "removed": 1,
+   "step": "S3 OpenML 531 (boston) excluded by id"
+  },
+  {
+   "in": 54,
+   "out": 54,
+   "removed": 0,
+   "step": "S4 ethical-use concern in the OpenML description (regex 'ethic|racis[mt]|\\\\bmoral')"
+  },
+  {
+   "in": 54,
+   "out": 53,
+   "removed": 1,
+   "step": "S5 licence missing / NA / unknown"
+  },
+  {
+   "in": 53,
+   "out": 51,
+   "removed": 2,
+   "step": "S6 near-source cluster inside the pool (keep best precedence; greedy, not transitive)"
+  }
+ ],
+ "used_ids": {
+  "1050": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "1068": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "1480": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "1510": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "1590": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "196": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "37": [
+   "runs_file_name"
+  ],
+  "38": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "41021": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "42192": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "44": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "44956": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "44957": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44958": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44959": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44960": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "44962": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "44963": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44964": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44969": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44970": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "44971": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44972": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "44973": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44974": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "44975": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44976": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44977": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "44978": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44979": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44980": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44981": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44983": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44984": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "44989": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44990": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "44992": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "44993": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "44994": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "45012": [
+   "runs_config",
+   "runs_contexts_index",
+   "runs_file_name"
+  ],
+  "45402": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "46907": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "46919": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46920": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46922": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46928": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "46929": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46931": [
+   "runs_config",
+   "runs_contexts_index"
+  ],
+  "46932": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46940": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46950": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46956": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "46962": [
+   "manifest",
+   "runs_file_name"
+  ],
+  "900001": [
+   "runs_contexts_index"
+  ],
+  "900002": [
+   "runs_contexts_index"
+  ],
+  "982": [
+   "manifest",
+   "runs_file_name"
+  ]
+ },
+ "used_ids_total": 56
+}

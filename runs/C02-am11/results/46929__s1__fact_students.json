@@ -1,0 +1,1001 @@
+{
+ "rows": [
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.04225352112676056,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.03254062690354247,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.987,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.998,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr",
+   "value": 0.047619047619047616,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr_mass",
+   "value": 0.0003659969332463335,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "excl_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr",
+   "value": 0.2997166857199662,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr_mass",
+   "value": 0.03359378625217855,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.19868184931473024,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.13,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.987,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.998,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "excl_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.19458354251187499,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.07042253521126761,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.028098591549295775,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.987,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.5,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.14235714285714288,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.998,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr",
+   "value": 0.19047619047619047,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr_mass",
+   "value": 0.09504761904761905,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "excl_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr",
+   "value": 0.13932103981311197,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr_mass",
+   "value": 0.0032026201308539524,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.2004509499136087,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0562,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.987,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.998,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "excl_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.19930483671697385,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.1267605633802817,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.02807520365835326,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.987,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.35714285714285715,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.17394366521706983,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.998,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr",
+   "value": 0.3333333333333333,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr_mass",
+   "value": 0.007945119015663598,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "excl_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr",
+   "value": 0.16705601670063125,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr_mass",
+   "value": 0.0014192605307324954,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.20323726304552422,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0148,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.987,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.998,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "excl_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.20197996282756275,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "curves_file": "46929__s1__fact_students.curves.npz",
+ "features": [
+  "NumberOfTime30-59DaysPastDueNotWorse",
+  "NumberOfTime60-89DaysPastDueNotWorse",
+  "NumberOfTimes90DaysLate",
+  "RevolvingUtilizationOfUnsecuredLines"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 303.4894642829895,
+ "peak_uss_gb": 0.2671356201171875,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 304.93677592277527,
+ "unit": "46929__s1__fact_students",
+ "table": "46929",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 1,
+ "item": "fact_students"
+}

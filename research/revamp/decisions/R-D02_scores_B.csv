@@ -1,0 +1,15 @@
+journal,if_2025,p,n_p,ev,c1,c2,c3_fit,c4_speed,c5_format,c6_risk,score,p_cols
+Neurocomputing,6.7,0.2925,3,1.960,6.70,10.00,8,8,8,9,8.425,p_s04+p_s05+p_rt
+Knowledge-Based Systems,8.0,0.2200,3,1.760,8.00,7.52,7,9,7,9,7.732,p_s04+p_s05+p_rt
+Journal of Big Data,10.8,0.2200,1,2.376,10.00,7.52,4,6,5,7,7.182,p_s04+p_s05+p_rt
+Expert Systems with Applications,9.4,0.1900,2,1.786,7.40,6.50,6,8,8,9,7.074,p_s04+p_s05+p_rt
+Engineering Applications of AI,9.0,0.1900,2,1.710,9.00,6.50,4,6,8,9,6.974,p_s04+p_s05+p_rt
+Applied Soft Computing,7.8,0.2100,2,1.638,5.80,7.18,5,5,8,9,6.463,p_s04+p_s05+p_rt
+Pattern Recognition,9.1,0.0917,3,0.834,9.10,3.13,6,5,9,9,6.122,p_s04+p_s05+p_rt
+Information Sciences,6.0,0.1900,2,1.140,4.00,6.50,4,8,8,9,5.924,p_s04+p_s05+p_rt
+Neural Networks,7.2,0.1437,2,1.035,5.20,4.91,6,7,8,9,5.870,p_s04+p_s05+p_rt
+Patterns,10.8,0.1000,2,1.080,10.00,3.42,4,8,3,8,5.797,p_s04+p_s05+p_rt
+ACM TIST,10.7,0.1062,2,1.137,10.00,3.63,3,4,4,9,5.471,p_s04+p_s05+p_rt
+JMLR,6.8,0.1025,2,0.697,6.80,3.50,5,3,9,9,5.326,p_s04+p_s05+p_rt
+Information Fusion,17.4,0.0440,2,0.766,10.00,1.50,3,5,8,5,5.026,p_s04+p_s05+p_rt
+Data Mining and Knowledge Discovery,5.5,0.1487,2,0.818,3.50,5.09,4,6,8,7,5.005,p_s04+p_s05+p_rt

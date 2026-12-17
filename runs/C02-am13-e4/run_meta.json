@@ -1,0 +1,47 @@
+{
+ "argv": [
+  "analysis/revamp/main/run_e4_timing.py",
+  "--out",
+  "runs/C02-am13-e4",
+  "--features",
+  "first",
+  "--reps",
+  "3",
+  "--reps-fast",
+  "31",
+  "--reps-plain",
+  "7"
+ ],
+ "started": "2026-12-04 04:42:55",
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+  "logical_cpus": 24,
+  "ram_total_gb": 31.43,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.3",
+  "env": {
+   "LOKY_MAX_CPU_COUNT": "4",
+   "C02_THREADS": null,
+   "OMP_NUM_THREADS": "8",
+   "MKL_NUM_THREADS": "8",
+   "OPENBLAS_NUM_THREADS": "8",
+   "CUDA_VISIBLE_DEVICES": "-1",
+   "C02_USS_CAP_GB": "3.5"
+  },
+  "versions": {
+   "numpy": "2.4.2",
+   "torch": "2.11.0+cu130",
+   "tabpfn": "10.0.0",
+   "lightgbm": "4.7.0",
+   "xgboost": "3.4.1",
+   "scikit-learn": "1.8.0"
+  },
+  "torch_threads": 8,
+  "torch_cuda_available": false
+ },
+ "preflight": {
+  "free_ram_gb": 12.47,
+  "free_disk_gb": 101.2,
+  "cpu_percent_at_start": 14.7
+ }
+}

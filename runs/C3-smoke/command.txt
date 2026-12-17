@@ -1,0 +1,9 @@
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/run_c3.py --smoke-table 1480 --run-dir runs/C3-smoke/rep1 --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2
+# rep1 above ended 'breached' (MemGuard cap: TFM unit w3a_k0 on CPU above the frozen 2.5 GB CPU-class USS cap). rep2: same settings, smoke-only TFM-on-CPU cap 6 GB
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/run_c3.py --smoke-table 1480 --run-dir runs/C3-smoke/rep2 --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2 --smoke-tfm-cap-gb 6
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/c3_unit_once.py --table 1480 --unit a3_k0 --run-dir runs/C3-smoke/once_a --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/c3_unit_once.py --table 1480 --unit w4_k0 --run-dir runs/C3-smoke/once_a --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/c3_unit_once.py --table 1480 --unit w1_k0 --run-dir runs/C3-smoke/once_a --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/c3_unit_once.py --table 1480 --unit a3_k0 --run-dir runs/C3-smoke/once_b --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/c3_unit_once.py --table 1480 --unit w4_k0 --run-dir runs/C3-smoke/once_b --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2
+.venv-am17/Scripts/python.exe -I -W ignore analysis/revamp/c3/c3_unit_once.py --table 1480 --unit w1_k0 --run-dir runs/C3-smoke/once_b --tfm-device cpu --probe 10 --ngrid 5 --max-folds 1 --K 2

@@ -1,0 +1,81 @@
+start 196__s0__a15_refseed
+stop-check d0 arm=A15a_ref1 feature=weight k=3 d0=0.00557 base_span=5.74
+stop-check d0 arm=A15a_ref1 feature=weight k=3 d0=0.00969 base_span=15
+stop-check d0 arm=A15a_ref1 feature=weight k=3 d0=0.00724 base_span=18.9
+stop-check d0 arm=A15a_ref1 feature=weight k=3 d0=0.00475 base_span=14.9
+stop-check d0 arm=A15a_ref1 feature=weight k=3 d0=0.00592 base_span=17.9
+stop-check d0 arm=A15a_ref2 feature=weight k=3 d0=0.00557 base_span=5.74
+stop-check d0 arm=A15a_ref2 feature=weight k=3 d0=0.00969 base_span=15
+stop-check d0 arm=A15a_ref2 feature=weight k=3 d0=0.00724 base_span=18.9
+stop-check d0 arm=A15a_ref2 feature=weight k=3 d0=0.00475 base_span=14.9
+stop-check d0 arm=A15a_ref2 feature=weight k=3 d0=0.00592 base_span=17.9
+done 196__s0__a15_refseed 2347s
+one_item {'done': 1, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__a15_refseed
+start 982__s0__a15_refseed
+stop-check d0 arm=A15a_ref1 feature=trestbps k=2 d0=0.000109 base_span=0.899
+stop-check d0 arm=A15a_ref1 feature=trestbps k=2 d0=0.000236 base_span=0.904
+stop-check d0 arm=A15a_ref1 feature=trestbps k=2 d0=0.000137 base_span=0.975
+stop-check d0 arm=A15a_ref1 feature=trestbps k=2 d0=0.000202 base_span=0.857
+stop-check d0 arm=A15a_ref1 feature=trestbps k=2 d0=0.0002 base_span=0.711
+stop-check d0 arm=A15a_ref2 feature=trestbps k=2 d0=0.000109 base_span=0.899
+stop-check d0 arm=A15a_ref2 feature=trestbps k=2 d0=0.000236 base_span=0.904
+stop-check d0 arm=A15a_ref2 feature=trestbps k=2 d0=0.000137 base_span=0.975
+stop-check d0 arm=A15a_ref2 feature=trestbps k=2 d0=0.000202 base_span=0.857
+stop-check d0 arm=A15a_ref2 feature=trestbps k=2 d0=0.0002 base_span=0.711
+done 982__s0__a15_refseed 918s
+one_item {'done': 1, 'skipped': 1, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__a15_refseed
+skip (done) 982__s0__a15_refseed
+start 1068__s0__a15_refseed
+stop-check d0 arm=A15a_ref1 feature=v(g) k=1 d0=0.000133 base_span=0.524
+stop-check d0 arm=A15a_ref1 feature=v(g) k=1 d0=0.000175 base_span=0.492
+stop-check d0 arm=A15a_ref1 feature=v(g) k=1 d0=0.000238 base_span=0.445
+stop-check d0 arm=A15a_ref1 feature=v(g) k=1 d0=0.000155 base_span=0.653
+stop-check d0 arm=A15a_ref1 feature=v(g) k=1 d0=0.00017 base_span=0.468
+stop-check d0 arm=A15a_ref2 feature=v(g) k=1 d0=0.000133 base_span=0.524
+stop-check d0 arm=A15a_ref2 feature=v(g) k=1 d0=0.000175 base_span=0.492
+stop-check d0 arm=A15a_ref2 feature=v(g) k=1 d0=0.000238 base_span=0.445
+stop-check d0 arm=A15a_ref2 feature=v(g) k=1 d0=0.000155 base_span=0.653
+stop-check d0 arm=A15a_ref2 feature=v(g) k=1 d0=0.00017 base_span=0.468
+done 1068__s0__a15_refseed 306s
+one_item {'done': 1, 'skipped': 2, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__a15_refseed
+skip (done) 982__s0__a15_refseed
+skip (done) 1068__s0__a15_refseed
+start 1480__s0__a15_refseed
+stop-check d0 arm=A15a_ref1 feature=V3 k=4 d0=0.000174 base_span=0.561
+stop-check d0 arm=A15a_ref1 feature=V3 k=4 d0=0.000163 base_span=0.452
+stop-check d0 arm=A15a_ref1 feature=V3 k=4 d0=0.000421 base_span=0.614
+stop-check d0 arm=A15a_ref1 feature=V3 k=4 d0=0.000337 base_span=0.213
+stop-check d0 arm=A15a_ref1 feature=V3 k=4 d0=0.000201 base_span=0.279
+stop-check d0 arm=A15a_ref2 feature=V3 k=4 d0=0.000174 base_span=0.561
+stop-check d0 arm=A15a_ref2 feature=V3 k=4 d0=0.000163 base_span=0.452
+stop-check d0 arm=A15a_ref2 feature=V3 k=4 d0=0.000421 base_span=0.614
+stop-check d0 arm=A15a_ref2 feature=V3 k=4 d0=0.000337 base_span=0.213
+stop-check d0 arm=A15a_ref2 feature=V3 k=4 d0=0.000201 base_span=0.279
+done 1480__s0__a15_refseed 4566s
+one_item {'done': 1, 'skipped': 3, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__a15_refseed
+skip (done) 982__s0__a15_refseed
+skip (done) 1068__s0__a15_refseed
+skip (done) 1480__s0__a15_refseed
+start 1510__s0__a15_refseed
+stop-check d0 arm=A15a_ref1 feature=V1 k=1 d0=8.46e-05 base_span=0.0207
+stop-check d0 arm=A15a_ref1 feature=V1 k=1 d0=0.000432 base_span=0.143
+stop-check d0 arm=A15a_ref1 feature=V1 k=1 d0=0.000711 base_span=0.949
+stop-check d0 arm=A15a_ref1 feature=V1 k=1 d0=0.000569 base_span=0.197
+stop-check d0 arm=A15a_ref1 feature=V1 k=1 d0=8.41e-05 base_span=1
+stop-check d0 arm=A15a_ref2 feature=V1 k=1 d0=8.46e-05 base_span=0.0207
+stop-check d0 arm=A15a_ref2 feature=V1 k=1 d0=0.000432 base_span=0.143
+stop-check d0 arm=A15a_ref2 feature=V1 k=1 d0=0.000711 base_span=0.949
+stop-check d0 arm=A15a_ref2 feature=V1 k=1 d0=0.000569 base_span=0.197
+stop-check d0 arm=A15a_ref2 feature=V1 k=1 d0=8.41e-05 base_span=1
+done 1510__s0__a15_refseed 223s
+one_item {'done': 1, 'skipped': 4, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__a15_refseed
+skip (done) 982__s0__a15_refseed
+skip (done) 1068__s0__a15_refseed
+skip (done) 1480__s0__a15_refseed
+skip (done) 1510__s0__a15_refseed
+complete {'done': 0, 'skipped': 5, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}

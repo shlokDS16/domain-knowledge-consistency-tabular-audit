@@ -1,0 +1,8 @@
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9101/w3t_k0.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:18:49.457070Z","who":"run_c3"}
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9101/w3a_k0.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:18:49.468041Z","who":"run_c3"}
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9101/w3t_k1.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:18:49.480654Z","who":"run_c3"}
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9101/w3a_k1.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:18:49.492408Z","who":"run_c3"}
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9102/w3t_k0.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:19:57.679620Z","who":"run_c3"}
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9102/w3a_k0.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:19:57.684171Z","who":"run_c3"}
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9102/w3t_k1.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:19:57.694137Z","who":"run_c3"}
+{"path":"runs/C3-dryrun/stub_w3/ckpt/9102/w3a_k1.json","pid":31676,"purpose":"resume","utc":"2026-12-10T10:19:57.699172Z","who":"run_c3"}

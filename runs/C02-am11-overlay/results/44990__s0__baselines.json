@@ -1,0 +1,514 @@
+{
+ "rows": [
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "area",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "area",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "area",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "area",
+   "metric": "flat_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "rooms",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "rooms",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "rooms",
+   "metric": "excl_share",
+   "value": 0.936,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "rooms",
+   "metric": "flat_share",
+   "value": 0.064,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "bathroom",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "bathroom",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "bathroom",
+   "metric": "excl_share",
+   "value": 0.82,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "bathroom",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "parking_spaces",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "parking_spaces",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "parking_spaces",
+   "metric": "excl_share",
+   "value": 0.671,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "parking_spaces",
+   "metric": "flat_share",
+   "value": 0.329,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "",
+   "metric": "loss",
+   "value": 22.081384123454445,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "area",
+   "metric": "vpr",
+   "value": 0.28859530870854677,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "area",
+   "metric": "vpr_mass",
+   "value": 0.026733143478466524,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "area",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "area",
+   "metric": "flat_share",
+   "value": 0.036,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "rooms",
+   "metric": "vpr",
+   "value": 0.44970414201183434,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "rooms",
+   "metric": "vpr_mass",
+   "value": 0.12602502757994202,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "rooms",
+   "metric": "excl_share",
+   "value": 0.936,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "rooms",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "bathroom",
+   "metric": "vpr",
+   "value": 0.37336024217961655,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "bathroom",
+   "metric": "vpr_mass",
+   "value": 0.10138303897262069,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "bathroom",
+   "metric": "excl_share",
+   "value": 0.82,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "bathroom",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "parking_spaces",
+   "metric": "vpr",
+   "value": 0.42638179284718997,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "parking_spaces",
+   "metric": "vpr_mass",
+   "value": 0.11497789746073386,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "parking_spaces",
+   "metric": "excl_share",
+   "value": 0.671,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "parking_spaces",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "",
+   "metric": "loss",
+   "value": 1015.234070888025,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0934,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "area",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "area",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "area",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "area",
+   "metric": "flat_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "rooms",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "rooms",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "rooms",
+   "metric": "excl_share",
+   "value": 0.936,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "rooms",
+   "metric": "flat_share",
+   "value": 0.064,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "bathroom",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "bathroom",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "bathroom",
+   "metric": "excl_share",
+   "value": 0.82,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "bathroom",
+   "metric": "flat_share",
+   "value": 0.18,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "parking_spaces",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "parking_spaces",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "parking_spaces",
+   "metric": "excl_share",
+   "value": 0.671,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "parking_spaces",
+   "metric": "flat_share",
+   "value": 0.329,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "",
+   "metric": "loss",
+   "value": 4353.373704316198,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "area",
+  "rooms",
+  "bathroom",
+  "parking_spaces"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0033376990950273466,
+ "exec_s": 6.432451486587524,
+ "peak_uss_gb": 0.12490463256835938,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 7.681156396865845,
+ "unit": "44990__s0__baselines",
+ "table": "44990",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "baselines"
+}

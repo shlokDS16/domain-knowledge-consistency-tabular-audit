@@ -1,0 +1,4 @@
+# C02 figure: per-table H1 estimates (decision D0044 item b)
+Reads only runs/C02-am11-overlay (saved grid curves, floors, analysis.json). Point estimate per table = the analysed table VPR (median over documented features of the seed-mean pooled-fold pair rate), recomputed from the curves; the 13 H1 tables reproduce the Hodges-Lehmann estimate 0.34197 of analysis.json exactly (asserted in the script). UCI-304 is not in H1 (seeds 0 and 1 missing).
+Models: TabPFN-3.5 (A1) and unconstrained LightGBM (A3), same rows and rule. Intervals are DESCRIPTIVE: percentile bootstrap (2.5, 97.5) over probe rows within each seed x feature, folds pooled, B=2000, seed 20261208, whole estimator recomputed per replicate. They show within-table row sampling only and enter no test.
+Reproduce from the project root: C:/Users/Shlok/envs/prp4-lattice312/Scripts/python.exe -I analysis/revamp/figures/fig_h1_per_table.py

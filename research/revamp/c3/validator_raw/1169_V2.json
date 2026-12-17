@@ -1,0 +1,7 @@
+[
+  {"column": "Flight", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "Time", "sign": "none"},
+  {"column": "Length", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"}
+]

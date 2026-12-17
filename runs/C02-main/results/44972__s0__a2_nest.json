@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss_s2",
+   "value": 0.651328326512885,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "loss_s2",
+   "value": 0.6547756223487436,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "median_abs_diff_share",
+   "value": 0.0011209412038493127,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "rel_loss_diff",
+   "value": 0.0052927159706303364,
+   "fold": -1
+  }
+ ],
+ "s2": {
+  "n_rows": 100,
+  "n_folds": 5,
+  "k": 2,
+  "median_abs_diff_share": 0.0011209412038493127,
+  "mean_abs_diff_share": 0.0022836766102050593,
+  "max_abs_diff_share": 0.029756285228732082,
+  "output_range": 5.0,
+  "loss_additive": 0.651328326512885,
+  "loss_nested": 0.6547756223487436,
+  "loss_base": 0.6526562039222984,
+  "rel_loss_diff": 0.0052927159706303364,
+  "abs_rel_loss_diff": 0.0052927159706303364
+ },
+ "device": "cuda",
+ "n_estimators_resolved": 2,
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "exec_s": 79.97262597084045,
+ "peak_uss_gb": 2.559467315673828,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 81.07656955718994,
+ "unit": "44972__s0__a2_nest",
+ "table": "44972",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "a2_nest"
+}

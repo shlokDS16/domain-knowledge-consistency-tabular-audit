@@ -1,0 +1,909 @@
+{
+ "rows": [
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "net_profit_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "total_liabilities_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "working_capital_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "retained_earnings_to_total_assets",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {
+  "A11a": "RuntimeError('all 16 configs failed: {}')",
+  "A11b": "NamedLimitation('A11b calibrated lattice (pytorch-lattice 0.2.0): 64 non-constant features > 20 (2**d kernel); no ensemble variant in the plan')",
+  "A11c": "RuntimeError('all 16 configs failed: {}')",
+  "A11d": "RuntimeError('all 16 configs failed: {0: \"ValueError(\\'X data must not contain Inf nor NaN\\')\", 1: \"ValueError(\\'X data must not contain Inf nor NaN\\')\", 2: \"ValueError(\\'X data must not contain Inf nor NaN\\')\", 3: \"ValueError(\\'X data must not contain Inf nor NaN\\')\", 4: \"ValueError(\\'X data must n"
+ },
+ "arms": [
+  "A4",
+  "A6",
+  "A17",
+  "A9",
+  "A9m",
+  "A11a",
+  "A11b",
+  "A11c",
+  "A11d",
+  "A22"
+ ],
+ "features": [
+  "net_profit_to_total_assets",
+  "total_liabilities_to_total_assets",
+  "working_capital_to_total_assets",
+  "retained_earnings_to_total_assets"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 3493.9609196186066,
+ "peak_uss_gb": 0.6890029907226562,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 3495.1207304000854,
+ "unit": "46950__s0__e10_cp",
+ "table": "46950",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e10_cp"
+}

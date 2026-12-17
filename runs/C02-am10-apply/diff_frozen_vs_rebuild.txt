@@ -1,0 +1,24 @@
+differing leaf paths: 23
+/not_implemented/<len> | 8 -> 7
+/provenance | "<absent>" -> {"amendment": "AM-10", "script": "analysis/revamp/main/analyze_secondary.py", "run": "runs/C02-main", "out": "runs\\C02-
+/sections/<len> | 14 -> 15
+/sections/4/items/student A22 (listed beside A2)/arms/A22/zero_violation/n_vpr_zero | 11 -> 13
+/sections/4/items/student A22 (listed beside A2)/arms/A22/zero_violation/n_zero_violation | 11 -> 13
+/sections/7/items/41-point against 21-point grid, A1 seed 0, tables with both/mean_abs_difference | 0.04354759034775969 -> 0.03072363483896745
+/sections/7/items/41-point against 21-point grid, A1 seed 0, tables with both/mean_signed_difference | 0.029376973203331002 -> 0.015675827022318244
+/sections/7/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1050/g21 | 0.43096503381712714 -> 0.45138592750533046
+/sections/7/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1068/g21 | 0.5296020616349869 -> 0.5113741446273349
+/sections/7/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1480/g21 | 0.2470064061442785 -> 0.2789209064094763
+/sections/7/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1510/g21 | 0.42214714488203775 -> 0.43739537997991296
+/sections/7/items/41-point against 21-point grid, A1 seed 0, tables with both/values/44972/g21 | 0.15660029674727877 -> 0.17575031560871823
+/sections/8/items/E5/LightGBM/by_n/full/median_mass_common | 0.021590222836746848 -> 0.015529675800270773
+/sections/8/items/E5/LightGBM/by_n/full/median_vpr_all | 0.13850033820961788 -> 0.12046655005426385
+/sections/8/items/E5/LightGBM/by_n/full/median_vpr_common | 0.13826367121834396 -> 0.10854684410609176
+/sections/8/items/E5/TabICLv2/by_n/full/median_mass_common | 0.04161063244322935 -> 0.03119373476849985
+/sections/8/items/E5/TabICLv2/by_n/full/median_vpr_all | 0.27764306048560167 -> 0.23730662182824452
+/sections/8/items/E5/TabICLv2/by_n/full/median_vpr_common | 0.2839984899014223 -> 0.23843233913387596
+/sections/8/items/E5/TabPFN/by_n/full/median_mass_common | 0.050545059881978396 -> 0.03853910644639934
+/sections/8/items/E5/TabPFN/by_n/full/median_vpr_all | 0.2961887642233335 -> 0.3316582914572864
+/sections/8/items/E5/TabPFN/by_n/full/median_vpr_common | 0.29595117938644 -> 0.3138336816532806
+/sections/11/items/A15a reference-draw stability, 5 smallest tier-A tables, seed 0 (main draw beside two alternatives)/A15a/vpr/1068 | 0.5169556376567637 -> 0.4956537821342704
+/sections/11/items/A15a reference-draw stability, 5 smallest tier-A tables, seed 0 (main draw beside two alternatives)/A15a/vpr/1510 | 0.38000179965730124 -> 0.3982477446217904

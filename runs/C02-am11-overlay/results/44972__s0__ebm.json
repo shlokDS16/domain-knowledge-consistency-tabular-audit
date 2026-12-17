@@ -1,0 +1,296 @@
+{
+ "rows": [
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.0070015044555028355,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 0.0002076032412058042,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.014491320045501755,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.001293543791472563,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.6599284309176088,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0004,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.6606937182472611,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.6603191770296649,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "exec_s": 58.6485960483551,
+ "peak_uss_gb": 0.12538909912109375,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 59.86995768547058,
+ "unit": "44972__s0__ebm",
+ "table": "44972",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "ebm"
+}

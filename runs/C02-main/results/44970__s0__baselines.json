@@ -1,0 +1,160 @@
+{
+ "rows": [
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "MLOGP",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "MLOGP",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "MLOGP",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "MLOGP",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.9565817542513925,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "MLOGP",
+   "metric": "vpr",
+   "value": 0.1617416610700694,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "MLOGP",
+   "metric": "vpr_mass",
+   "value": 0.013626085134559074,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "MLOGP",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "MLOGP",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.9106483078105819,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "MLOGP",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "MLOGP",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "MLOGP",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "MLOGP",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44970",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "",
+   "metric": "loss",
+   "value": 1.4573641383389602,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "MLOGP"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 1.9224724769592285,
+ "peak_uss_gb": 0.11880111694335938,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 3.380471706390381,
+ "unit": "44970__s0__baselines",
+ "table": "44970",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "baselines"
+}

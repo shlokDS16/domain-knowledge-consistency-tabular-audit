@@ -1,0 +1,28 @@
+{
+ "analysis.json": [
+  "/hypotheses/H1/e6/primary_seed0_median",
+  "/hypotheses/H1/random_state_sd"
+ ],
+ "secondary.json": [
+  "/sections[4]/items/student A22 (listed beside A2)/arms/A22/zero_violation/n_vpr_zero",
+  "/sections[4]/items/student A22 (listed beside A2)/arms/A22/zero_violation/n_zero_violation",
+  "/sections[7]/items/41-point against 21-point grid, A1 seed 0, tables with both/mean_abs_difference",
+  "/sections[7]/items/41-point against 21-point grid, A1 seed 0, tables with both/mean_signed_difference",
+  "/sections[7]/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1050/g21",
+  "/sections[7]/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1068/g21",
+  "/sections[7]/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1480/g21",
+  "/sections[7]/items/41-point against 21-point grid, A1 seed 0, tables with both/values/1510/g21",
+  "/sections[7]/items/41-point against 21-point grid, A1 seed 0, tables with both/values/44972/g21",
+  "/sections[8]/items/E5/LightGBM/by_n/full/median_mass_common",
+  "/sections[8]/items/E5/LightGBM/by_n/full/median_vpr_all",
+  "/sections[8]/items/E5/LightGBM/by_n/full/median_vpr_common",
+  "/sections[8]/items/E5/TabICLv2/by_n/full/median_mass_common",
+  "/sections[8]/items/E5/TabICLv2/by_n/full/median_vpr_all",
+  "/sections[8]/items/E5/TabICLv2/by_n/full/median_vpr_common",
+  "/sections[8]/items/E5/TabPFN/by_n/full/median_mass_common",
+  "/sections[8]/items/E5/TabPFN/by_n/full/median_vpr_all",
+  "/sections[8]/items/E5/TabPFN/by_n/full/median_vpr_common",
+  "/sections[11]/items/A15a reference-draw stability, 5 smallest tier-A tables, seed 0 (main draw beside two alternatives)/A15a/vpr/1068",
+  "/sections[11]/items/A15a reference-draw stability, 5 smallest tier-A tables, seed 0 (main draw beside two alternatives)/A15a/vpr/1510"
+ ]
+}

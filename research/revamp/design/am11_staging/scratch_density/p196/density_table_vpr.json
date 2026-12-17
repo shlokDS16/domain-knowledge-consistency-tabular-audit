@@ -1,0 +1,28 @@
+{
+ "A1_dens": {
+  "values": {},
+  "dropped": [
+   {
+    "table": "196",
+    "arm": "A1_dens",
+    "seeds": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "A3_dens": {
+  "values": {},
+  "dropped": [
+   {
+    "table": "196",
+    "arm": "A3_dens",
+    "seeds": [
+     1,
+     2
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+```json
+[
+  {"column": "passenger_count", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "tolls_amount", "sign": "none"},
+  {"column": "total_amount", "sign": "none"},
+  {"column": "lpep_pickup_datetime_day", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "lpep_pickup_datetime_hour", "sign": "none"},
+  {"column": "lpep_pickup_datetime_minute", "sign": "none"},
+  {"column": "lpep_dropoff_datetime_day", "sign": "none"},
+  {"column": "lpep_dropoff_datetime_hour", "sign": "none"},
+  {"column": "lpep_dropoff_datetime_minute", "sign": "none"}
+]
+```

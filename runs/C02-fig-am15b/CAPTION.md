@@ -1,0 +1,1 @@
+Exploratory, post-freeze. Per-table log-loss regret of the selected arm against the better fixed arm on the 9 plan tables (982 and 46929 excluded), with always-foundation-model and always-tree beside; dagger, tree is the oracle. Lower panel: Hodges-Lehmann estimates, 90 % intervals. Dashed line, log(1.01) for a 1 % cost.

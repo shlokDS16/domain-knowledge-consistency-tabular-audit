@@ -1,0 +1,206 @@
+{
+ "rows": [
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Mileage",
+   "metric": "vpr",
+   "value": 0.20569770196635867,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Mileage",
+   "metric": "vpr_mass",
+   "value": 0.016298974321569727,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Mileage",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Mileage",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Cylinder",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Cylinder",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Cylinder",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "Cylinder",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 2196.3030180083406,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.1212,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Mileage",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Mileage",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Mileage",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Mileage",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Cylinder",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Cylinder",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Cylinder",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "Cylinder",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 2090.1078107493513,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "Mileage",
+  "Cylinder"
+ ],
+ "curves_file": "44994__s0__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.11280552549314958,
+ "exec_s": 551.890830039978,
+ "peak_uss_gb": 0.19094085693359375,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 553.2879395484924,
+ "unit": "44994__s0__gbdt_cat",
+ "table": "44994",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_cat"
+}

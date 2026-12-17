@@ -1,0 +1,14 @@
+[
+  {"column":"Administrative","sign":"none"},
+  {"column":"Administrative_Duration","sign":"none"},
+  {"column":"Informational","sign":"none"},
+  {"column":"Informational_Duration","sign":"none"},
+  {"column":"ProductRelated","sign":"none"},
+  {"column":"ctrl_b","sign":"-"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"ProductRelated_Duration","sign":"none"},
+  {"column":"BounceRates","sign":"none"},
+  {"column":"ExitRates","sign":"none"},
+  {"column":"PageValues","sign":"none"},
+  {"column":"SpecialDay","sign":"none"}
+]

@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "table": "1590",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss_s2",
+   "value": 0.28720052846192134,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "loss_s2",
+   "value": 0.28594515566165774,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "median_abs_diff_share",
+   "value": 1.2008963446864807e-05,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "rel_loss_diff",
+   "value": -0.0043710671668560465,
+   "fold": -1
+  }
+ ],
+ "s2": {
+  "n_rows": 100,
+  "n_folds": 5,
+  "k": 2,
+  "median_abs_diff_share": 1.2008963446864807e-05,
+  "mean_abs_diff_share": 0.0033104389790643662,
+  "max_abs_diff_share": 0.11182562779142391,
+  "output_range": 1.0,
+  "loss_additive": 0.28720052846192134,
+  "loss_nested": 0.28594515566165774,
+  "loss_base": 0.23210652577484972,
+  "rel_loss_diff": -0.0043710671668560465,
+  "abs_rel_loss_diff": 0.0043710671668560465
+ },
+ "device": "cuda",
+ "n_estimators_resolved": 2,
+ "features": [
+  "capital-gain",
+  "hours-per-week"
+ ],
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 133.60233116149902,
+ "peak_uss_gb": 2.558971405029297,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 134.73137283325195,
+ "unit": "1590__s0__a2_nest",
+ "table": "1590",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "a2_nest"
+}

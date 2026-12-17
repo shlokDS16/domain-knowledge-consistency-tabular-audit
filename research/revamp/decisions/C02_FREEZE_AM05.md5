@@ -1,0 +1,5 @@
+# C02 freeze amendment AM05 (2026-11-20 16:00 IST, PRP4-S12): AM-05a own_index NaN fix; AM-05b stop-rule batch-noise allowance (owner-approved 2026-11-20)
+# Lists only the files AM05 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+691955e3a6e704aee4bb19fb64360a50  analysis/revamp/main/constants.py
+58afb2e7a15593d86d120141f1ddbc68  analysis/revamp/main/engine.py
+96fd570f0a514d9619363c500db0aa82  analysis/revamp/main/tests/test_shared_eval.py

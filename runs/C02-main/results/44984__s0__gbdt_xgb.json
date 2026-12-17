@@ -1,0 +1,115 @@
+{
+ "rows": [
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "education",
+   "metric": "vpr",
+   "value": 0.078052874527906,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "education",
+   "metric": "vpr_mass",
+   "value": 0.0030378466019562226,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "education",
+   "metric": "excl_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "education",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6u",
+   "feature": "",
+   "metric": "loss",
+   "value": 369.8262772857918,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "education",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "education",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "education",
+   "metric": "excl_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "education",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "",
+   "metric": "loss",
+   "value": 370.15304593136324,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "education"
+ ],
+ "curves_file": "44984__s0__gbdt_xgb.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0002560094349564796,
+ "exec_s": 39.414252519607544,
+ "peak_uss_gb": 0.2500343322753906,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 40.64959645271301,
+ "unit": "44984__s0__gbdt_xgb",
+ "table": "44984",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_xgb"
+}

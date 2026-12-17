@@ -1,0 +1,2 @@
+2026-11-23 02:02:10 launch e6_ne log runs/C02-main/logs/e6_ne_20261123-0202 (gpu used 13 MiB, free 13.63 GB)
+2026-11-23 04:20:02 end e6_ne rc=0 :: complete {'done': 0, 'skipped': 14, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0} :: done=12 memcap=2 error=0

@@ -1,0 +1,15 @@
+journal,if_2025,if_source,jcr_q1_verified,p_s04,p_s05,p_rt,c3_fit,c4_speed,c5_format,c6_risk,notes
+Knowledge-Based Systems,8.0,METRICS_VERIFY row 3 (P insights + 2x3P),1,0.315,0.17,0.175,7,9,7,9,15 tab titles; 3/56 days; soft 20 double-spaced page preference
+Neurocomputing,6.7,METRICS_VERIFY row 7 (P insights + 2x3P),1,0.3375,0.3,0.24,8,8,8,9,"25 tab titles, 2 TabPFN; 8/62 days"
+Pattern Recognition,9.1,METRICS_VERIFY row 1 (P insights + 2x3P),1,0.14,0.06,0.075,6,5,9,9,12 tab titles; PR-literature grounding; 37/103 days; wrapper paper/journals/pr exists
+Neural Networks,7.2,METRICS_VERIFY row 2 (P insights + 1x3P quartile),0,0.1575,0.13,,6,7,8,9,"MultiTabPFN, in-context universality; 9/78 days"
+Expert Systems with Applications,9.4,METRICS_VERIFY row 5 (P insights + 1x3P quartile),0,0.18,0.2,,6,8,8,9,application-oriented scope text
+Engineering Applications of AI,9.0,METRICS_VERIFY row 6 (2x3P; Elsevier page 8.0 = 2024),1,0.16,0.22,,4,6,8,9,application bias; 27/85 days
+Applied Soft Computing,7.8,METRICS_VERIFY row 9 (P insights + 1x3P quartile),0,0.22,0.2,,5,5,8,9,architecture-oriented tabular titles
+Information Sciences,6.0,METRICS_VERIFY row 4 (P insights + 1x3P quartile),0,0.24,0.14,,4,8,8,9,one TFM distillation title; 2/62 days
+Information Fusion,17.4,METRICS_VERIFY row 8 (2x3P),1,0.048,0.04,,3,5,8,5,needs fusion/combination face; TFM stacking is TKDE-TFM topic T3 (off-limits)
+ACM TIST,10.7,METRICS_VERIFY row 16 (2x3P),1,0.1225,0.09,,3,4,4,9,ACM full OA APC from 2026 unless ACM Open; 3-4 months
+Patterns,10.8,METRICS_VERIFY row 19 (3P; ESCI not SCIE),1,0.12,0.08,,4,8,3,8,mandatory APC about USD 4900 [3P]; ESCI caveat
+JMLR,6.8,METRICS_VERIFY row 12 (4x3P; fragile Q1),1,0.105,0.1,,5,3,9,9,free diamond OA; slow; Talent toolbox paper
+Data Mining and Knowledge Discovery,5.5,METRICS_VERIFY row 22 (P Springer + 1x3P quartile),0,0.1575,0.14,,4,6,8,7,data-mining flavour; Springer sister of rejected ML journal (different editors)
+Journal of Big Data,10.8,LANDSCAPE_S05 s1 (P SpringerOpen home 2025; JCR Q1 2x3P),1,,0.22,,4,6,5,7,big-data scope weak for n<=10k; IF jumped 6.4 to 10.8; fully OA APC amount NR

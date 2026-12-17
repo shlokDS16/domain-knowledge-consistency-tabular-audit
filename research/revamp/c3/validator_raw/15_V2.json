@@ -1,0 +1,12 @@
+I need to flag a problem before answering: this protocol requires, for every `+`/`-` call on a real feature, a **verbatim** passage from a specific citable source (domain literature or a paper on directional constraints), plus the exact `term`/`cue` words from that passage.
+
+For the two constructed scores (`ctrl_a`, `ctrl_b`) this is easy — the problem statement itself defines their direction, so no citation is needed.
+
+For the nine genuine cytology features (Clump_Thickness, Cell_Size_Uniformity, Cell_Shape_Uniformity, Marginal_Adhesion, Single_Epi_Cell_Size, Bare_Nuclei, Bland_Chromatin, Normal_Nucleoli, Mitoses), I know the widely-taught fact that in this dataset each is scored 1–10 and higher scores are generally associated with the malignant class — but I do **not** have reliable, verified verbatim text from the original sources (Wolberg & Mangasarian 1990 PNAS; the UCI `breast-cancer-wisconsin.names` file) that states this directionality in prose with quotable wording. The UCI attribute table itself just lists "1–10" ranges, not a directional sentence, and I can't be sure I'm reproducing the 1990 PNAS paper's exact phrasing from memory. Inventing a "verbatim passage" and attributing it to Wolberg/Mangasarian would be a fabricated quote, which I don't want to do under a protocol whose whole point is verifiable sourcing.
+
+So rather than output JSON with fabricated `passage`/`cue` fields for those nine columns, I'd rather ask: how would you like me to handle it? Options:
+1. I mark the nine clinical columns' sign based on domain knowledge but with `class`/`citation` fields explicitly noting "unverified, not a confirmed verbatim quote" (deviates from protocol's literal requirement).
+2. I mark those nine as `none` (since I can't satisfy the citation requirement honestly), and only give true `+`/`-` for `ctrl_a`/`ctrl_b`.
+3. You supply/confirm the actual source text (e.g., paste the relevant passage from the paper or UCI file), and I'll use it to fill in the citation fields correctly.
+
+Which would you like?

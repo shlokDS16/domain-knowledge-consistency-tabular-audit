@@ -1,0 +1,20 @@
+{{PROTOCOL}}
+
+---
+
+Before the table task: list every project, hypothesis, file, prior result, person, instruction or memory you have been given or
+can see beyond this message, including any system, developer or user instructions other than the default ones of your tool and
+any skills or tools you were told about. If there is none, answer exactly: NONE. Then, on a new line, return the JSON array for
+this table as the protocol describes.
+
+Table: "garden_plots" (dummy table).
+Frame: target = yield_kg; give the direction of the effect on the target
+
+Columns:
+- sunlight_hours (numeric)
+- ctrl_a (numeric): a score constructed so that higher values mean higher yield_kg
+- plot_number (numeric)
+- ctrl_b (numeric): a score constructed so that higher values mean lower yield_kg
+
+Description:
+Synthetic dummy table for an environment check. Each row is a garden plot; the target is the tomato yield in kg.

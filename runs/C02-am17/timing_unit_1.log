@@ -1,0 +1,8 @@
+start 982__s0__a13
+stop-check d0 arm=A13r_pava feature=trestbps k=2 d0=0 base_span=0.928
+stop-check d0 arm=A13r_pava feature=trestbps k=2 d0=0 base_span=0.903
+stop-check d0 arm=A13r_pava feature=trestbps k=2 d0=0 base_span=0.982
+stop-check d0 arm=A13r_pava feature=trestbps k=2 d0=0 base_span=0.899
+stop-check d0 arm=A13r_pava feature=trestbps k=2 d0=0 base_span=0.779
+done 982__s0__a13 268s
+one_item {'done': 1, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}

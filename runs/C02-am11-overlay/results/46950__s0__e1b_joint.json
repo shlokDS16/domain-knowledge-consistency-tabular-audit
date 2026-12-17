@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.0,
+   "fold": 0
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.0,
+   "fold": 0
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.0,
+   "fold": 0
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.0,
+   "fold": 0
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.0,
+   "fold": 0
+  },
+  {
+   "table": "46950",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.0215,
+   "fold": 0
+  }
+ ],
+ "counts": {
+  "A1": {
+   "diag_pairs": 120,
+   "diag_viol": 0,
+   "grid_pairs": 2000,
+   "grid_viol": 0
+  },
+  "A2": {
+   "diag_pairs": 120,
+   "diag_viol": 0,
+   "grid_pairs": 2000,
+   "grid_viol": 0
+  },
+  "A15a": {
+   "diag_pairs": 120,
+   "diag_viol": 0,
+   "grid_pairs": 2000,
+   "grid_viol": 43
+  }
+ },
+ "device": "cuda",
+ "features": [
+  "net_profit_to_total_assets",
+  "total_liabilities_to_total_assets",
+  "working_capital_to_total_assets",
+  "retained_earnings_to_total_assets"
+ ],
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 414.2229597568512,
+ "peak_uss_gb": 2.5503921508789062,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 415.69291281700134,
+ "unit": "46950__s0__e1b_joint",
+ "table": "46950",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e1b_joint"
+}

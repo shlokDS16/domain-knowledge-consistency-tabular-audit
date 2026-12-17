@@ -1,0 +1,8 @@
+```json
+[
+  {"column": "temperature", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "time", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"}
+]
+```

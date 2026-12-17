@@ -1,0 +1,4 @@
+# C02 freeze amendment AM10 (2026-12-03 14:37 IST, PRP4-S25): AM-10 (D0029; SECONDARY_AND_NAN_S20.md l.76-84): separate labelled script for secondary and exploratory quantities (tier B, HDI, H2a, S, D1, E2, E7) run on the frozen and the AM-11 overlay run; E7 section; --run/--out/--overwrite guard (F1: never into runs/C02-main); NaN cause documented, not repaired [adds to hash control: analysis/revamp/main/analyze_secondary.py, analysis/revamp/main/tests/test_analyze_secondary.py]
+# Lists only the files AM10 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+bc15bd383ec8b036a2b3c1b0095d1bed  analysis/revamp/main/analyze_secondary.py
+836f1966a6a7c932ab445b48f6e53781  analysis/revamp/main/tests/test_analyze_secondary.py

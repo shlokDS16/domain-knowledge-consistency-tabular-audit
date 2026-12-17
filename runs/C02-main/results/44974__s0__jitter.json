@@ -1,0 +1,71 @@
+{
+ "rows": [
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "frames",
+   "metric": "jitter_floor_rel_p99",
+   "value": 2.8736518225527077e-05,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "bitrate",
+   "metric": "jitter_floor_rel_p99",
+   "value": 1.1009153329756958e-05,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_rel_p99",
+   "value": 1.1009153329756958e-05,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_abs_p99",
+   "value": 1.05948232971084e-05,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_above_1e-4",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "floor_abs_p99": 1.05948232971084e-05,
+ "floor_rel_p99": 1.1009153329756958e-05,
+ "device": "cuda",
+ "features": [
+  "frames",
+  "bitrate"
+ ],
+ "K": 16,
+ "flat_floor_used": null,
+ "exec_s": 77.24592566490173,
+ "peak_uss_gb": 2.4049911499023438,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "min_free_gb": 4.5
+ },
+ "wall_s": 79.11073851585388,
+ "unit": "44974__s0__jitter",
+ "table": "44974",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "jitter"
+}

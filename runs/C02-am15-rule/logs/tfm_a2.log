@@ -1,0 +1,54 @@
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 311, in main
+    print(f"{t} seed={s}: {run_unit(t, s, arms, a.device, a.run_root, a.data_root)}", flush=True)
+                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 261, in run_unit
+    inner = _inner_losses_for_arms(table, ctx, seed, fi, fresh, actual_device.get("A2", "cpu"), unsupported) if fresh else {}
+            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 208, in _inner_losses_for_arms
+    _, p2, states["A2"] = _tfm_predictions(ctx.task, X[inner_fit], y[inner_fit], ctx.cat, ctx.feats,
+                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                            X[inner_val], seed, device)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 85, in _tfm_predictions
+    return np.asarray(pred(Xeval), float), np.asarray(repaired(Xeval), float), state
+                      ~~~~^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 194, in <lambda>
+    return lambda X: M.tfm_predict(m, np.asarray(X, float), task)
+                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 105, in tfm_predict
+    guard()
+    ~~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 71, in guard
+    raise e
+models.MemGuard: uss=2.52 GB free=3.17 GB
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 311, in main
+    print(f"{t} seed={s}: {run_unit(t, s, arms, a.device, a.run_root, a.data_root)}", flush=True)
+                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 261, in run_unit
+    inner = _inner_losses_for_arms(table, ctx, seed, fi, fresh, actual_device.get("A2", "cpu"), unsupported) if fresh else {}
+            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 208, in _inner_losses_for_arms
+    _, p2, states["A2"] = _tfm_predictions(ctx.task, X[inner_fit], y[inner_fit], ctx.cat, ctx.feats,
+                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                            X[inner_val], seed, device)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\research\revamp\design\am15_staging\run_am15_rule.py", line 85, in _tfm_predictions
+    return np.asarray(pred(Xeval), float), np.asarray(repaired(Xeval), float), state
+                      ~~~~^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 194, in <lambda>
+    return lambda X: M.tfm_predict(m, np.asarray(X, float), task)
+                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 105, in tfm_predict
+    guard()
+    ~~~~~^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py", line 71, in guard
+    raise e
+models.MemGuard: uss=2.52 GB free=3.27 GB

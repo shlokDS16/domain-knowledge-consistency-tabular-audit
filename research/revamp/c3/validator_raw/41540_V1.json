@@ -1,0 +1,9 @@
+[
+  {"column":"Occupation","sign":"none"},
+  {"column":"Marital_Status","sign":"none"},
+  {"column":"Product_Category_1","sign":"none"},
+  {"column":"Product_Category_2","sign":"none"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"Product_Category_3","sign":"none"},
+  {"column":"ctrl_b","sign":"-"}
+]

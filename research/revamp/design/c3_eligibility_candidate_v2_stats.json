@@ -1,0 +1,37 @@
+{
+ "cache_extra_md5": "184a5e7247ca8a7972ac7abe6418762e",
+ "cache_md5": "88c5e12c53a7178df0bce9983b833163",
+ "counts": {
+  "after structural filters": 174,
+  "eligible": 107,
+  "pool after de-duplication": 159,
+  "raw suite datasets (ids)": 230,
+  "removed: development tables (by id)": 11,
+  "removed: same source as a study/development table": 14,
+  "removed: study tables (by id)": 27
+ },
+ "csv_md5": "116706b6d6a8243f95e7299609013532",
+ "eligible_by_task": {
+  "clf": 70,
+  "reg": 37
+ },
+ "eligible_by_task_binary_reg": {
+  "binary": 38,
+  "multiclass": 32,
+  "reg": 37
+ },
+ "eligible_est_raw_bytes_upper": 3170610896,
+ "removal_reason_counts": {
+  "development_table": 11,
+  "duplicate_of": 15,
+  "eligible": 107,
+  "filter": 56,
+  "same_source_as_development_table": 5,
+  "same_source_as_study_table": 9,
+  "study_table": 27
+ },
+ "with_suites": [
+  "AMLB-classification",
+  "AMLB-regression"
+ ]
+}

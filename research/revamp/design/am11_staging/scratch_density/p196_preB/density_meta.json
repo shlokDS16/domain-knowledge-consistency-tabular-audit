@@ -1,0 +1,24 @@
+{
+ "runs": "runs/C02-main",
+ "tables": [
+  "196"
+ ],
+ "arms": [
+  "A1",
+  "A3"
+ ],
+ "units": [
+  "196__s0__A1",
+  "196__s0__A3"
+ ],
+ "n_rows": 18,
+ "selfcheck_mismatches": [],
+ "wall_s": 1.0643866062164307,
+ "timing_s": {
+  "196__s0__load": 0.662346601486206,
+  "196__s0__A1": 0.1900014877319336,
+  "196__s0__A3": 0.19728469848632812
+ },
+ "rule": "dropped point removed; neighbours adjacent",
+ "floors_dir": "runs\\C02-main\\floors"
+}

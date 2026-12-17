@@ -1,0 +1,51 @@
+start 196__s0__tfm_grid
+stop-check d0 arm=A2 feature=weight k=3 d0=0 base_span=5.74
+stop-check d0 arm=A15a feature=weight k=3 d0=0 base_span=5.74
+stop-check d0 arm=A2 feature=weight k=3 d0=0 base_span=15
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__tfm_grid uss=2.56 GB free=0.98 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__tfm_grid
+stop-check d0 arm=A2 feature=weight k=3 d0=0 base_span=5.74
+stop-check d0 arm=A15a feature=weight k=3 d0=0 base_span=5.74
+stop-check d0 arm=A2 feature=weight k=3 d0=0 base_span=15
+stop-check d0 arm=A15a feature=weight k=3 d0=0 base_span=15
+stop-check d0 arm=A2 feature=weight k=3 d0=0 base_span=18.9
+stop-check d0 arm=A15a feature=weight k=3 d0=0 base_span=18.9
+stop-check d0 arm=A2 feature=weight k=3 d0=0 base_span=14.9
+stop-check d0 arm=A15a feature=weight k=3 d0=0 base_span=14.9
+stop-check d0 arm=A2 feature=weight k=3 d0=0 base_span=17.9
+stop-check d0 arm=A15a feature=weight k=3 d0=0 base_span=17.9
+done 196__s0__tfm_grid 2040s
+one_item {'done': 1, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+start 982__s0__tfm_grid
+stop-check d0 arm=A2 feature=trestbps k=2 d0=0.000102 base_span=0.899
+stop-check d0 arm=A15a feature=trestbps k=2 d0=0.000102 base_span=0.899
+stop-check d0 arm=A2 feature=trestbps k=2 d0=0.000236 base_span=0.904
+stop-check d0 arm=A15a feature=trestbps k=2 d0=0.000236 base_span=0.904
+stop-check d0 arm=A2 feature=trestbps k=2 d0=0.000137 base_span=0.975
+stop-check d0 arm=A15a feature=trestbps k=2 d0=0.000137 base_span=0.975
+stop-check d0 arm=A2 feature=trestbps k=2 d0=0.00015 base_span=0.857
+stop-check d0 arm=A15a feature=trestbps k=2 d0=0.00015 base_span=0.857
+stop-check d0 arm=A2 feature=trestbps k=2 d0=0.000174 base_span=0.711
+stop-check d0 arm=A15a feature=trestbps k=2 d0=0.000174 base_span=0.711
+done 982__s0__tfm_grid 766s
+one_item {'done': 1, 'skipped': 3, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+start 1050__s0__tfm_grid
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=0 base_span=0.0921
+stop-check d0 arm=A15a feature=CYCLOMATIC_COMPLEXITY k=1 d0=0 base_span=0.0921
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=0 base_span=0.231
+stop-check d0 arm=A15a feature=CYCLOMATIC_COMPLEXITY k=1 d0=0 base_span=0.231
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=0 base_span=0.199
+ERROR 1050__s0__tfm_grid   f"{float(diff.max()):.3g} (> tolerance x row range; batch d0 {d0:.3g}) on {int(bad.sum())} of {m} rows")
+RuntimeError: STOP RULE (plan s10.20 item 2): shared and unshared deployed values of A2 on feature CYCLOMATIC_COMPLEXITY differ by 9.49e-05 (> tolerance x row range; batch d0 0) on 1 of 5 rows
+
+one_item {'done': 0, 'skipped': 6, 'errors': 1, 'unported': 0, 'blocked': 0, 'memcap': 0}

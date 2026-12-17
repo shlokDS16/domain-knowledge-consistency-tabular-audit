@@ -1,0 +1,1 @@
+{"table": "44984", "device": "cuda", "floor_abs_p99": 0.0002560094349564796, "floor_rel_p99": 5.3256461716282e-07, "above_1e4": false, "tol_10x": 0.001}

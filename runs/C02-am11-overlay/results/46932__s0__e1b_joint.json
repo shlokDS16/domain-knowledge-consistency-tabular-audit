@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "table": "46932",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.025,
+   "fold": 0
+  },
+  {
+   "table": "46932",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.005,
+   "fold": 0
+  },
+  {
+   "table": "46932",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.016666666666666666,
+   "fold": 0
+  },
+  {
+   "table": "46932",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.0805,
+   "fold": 0
+  },
+  {
+   "table": "46932",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.025,
+   "fold": 0
+  },
+  {
+   "table": "46932",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.0,
+   "fold": 0
+  }
+ ],
+ "counts": {
+  "A1": {
+   "diag_pairs": 120,
+   "diag_viol": 3,
+   "grid_pairs": 2000,
+   "grid_viol": 10
+  },
+  "A2": {
+   "diag_pairs": 120,
+   "diag_viol": 2,
+   "grid_pairs": 2000,
+   "grid_viol": 161
+  },
+  "A15a": {
+   "diag_pairs": 120,
+   "diag_viol": 3,
+   "grid_pairs": 2000,
+   "grid_viol": 0
+  }
+ },
+ "device": "cuda",
+ "features": [
+  "ExternalRiskEstimate",
+  "NumTrades60Ever2DerogPubRec",
+  "NumTrades90Ever2DerogPubRec",
+  "MSinceOldestTradeOpen"
+ ],
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 303.6119613647461,
+ "peak_uss_gb": 2.498065948486328,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 305.1322476863861,
+ "unit": "46932__s0__e1b_joint",
+ "table": "46932",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e1b_joint"
+}

@@ -1,0 +1,91 @@
+{
+ "rows": [
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "A51",
+   "metric": "jitter_floor_rel_p99",
+   "value": 3.317751743724638e-05,
+   "fold": -1
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "A52",
+   "metric": "jitter_floor_rel_p99",
+   "value": 9.991073214360118e-06,
+   "fold": -1
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "A53",
+   "metric": "jitter_floor_rel_p99",
+   "value": 1.2206810333995134e-05,
+   "fold": -1
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "A54",
+   "metric": "jitter_floor_rel_p99",
+   "value": 9.565178936277048e-06,
+   "fold": -1
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_rel_p99",
+   "value": 9.565178936277048e-06,
+   "fold": -1
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_abs_p99",
+   "value": 1.2228596385568828e-05,
+   "fold": -1
+  },
+  {
+   "table": "UCI-304",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "jitter_floor_above_1e-4",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "floor_abs_p99": 1.2228596385568828e-05,
+ "floor_rel_p99": 9.565178936277048e-06,
+ "device": "cuda",
+ "features": [
+  "A51",
+  "A52",
+  "A53",
+  "A54"
+ ],
+ "K": 16,
+ "flat_floor_used": null,
+ "exec_s": 466.87004566192627,
+ "peak_uss_gb": 2.4325218200683594,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "min_free_gb": 4.5
+ },
+ "wall_s": 469.16412138938904,
+ "unit": "UCI-304__s0__jitter",
+ "table": "UCI-304",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "jitter"
+}

@@ -1,0 +1,41 @@
+{
+ "rows": [],
+ "labels": [
+  "46950__s0__f0.npz",
+  "46950__s0__f1.npz",
+  "46950__s0__f2.npz",
+  "46950__s0__f3.npz",
+  "46950__s0__f4.npz"
+ ],
+ "label_seconds": [
+  80.89118479995523,
+  74.95810129994061,
+  75.0409260999877,
+  74.87302729999647,
+  75.40765059995465
+ ],
+ "device": "cuda",
+ "n_estimators_resolved": 2,
+ "features": [
+  "net_profit_to_total_assets",
+  "total_liabilities_to_total_assets",
+  "working_capital_to_total_assets",
+  "retained_earnings_to_total_assets"
+ ],
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 381.43460988998413,
+ "peak_uss_gb": 2.5692520141601562,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 383.81234788894653,
+ "unit": "46950__s0__fact_labels_tfm",
+ "table": "46950",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "fact_labels_tfm"
+}

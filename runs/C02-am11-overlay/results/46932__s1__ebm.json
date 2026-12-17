@@ -1,0 +1,514 @@
+{
+ "rows": [
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "ExternalRiskEstimate",
+   "metric": "vpr",
+   "value": 0.018457943925233644,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "ExternalRiskEstimate",
+   "metric": "vpr_mass",
+   "value": 0.003017687413498048,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "ExternalRiskEstimate",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "ExternalRiskEstimate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "vpr",
+   "value": 0.10429447852760736,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "vpr_mass",
+   "value": 0.02815616491831433,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "excl_share",
+   "value": 0.892,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "vpr",
+   "value": 0.33798882681564246,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "vpr_mass",
+   "value": 0.10481858442583139,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "excl_share",
+   "value": 0.943,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "vpr",
+   "value": 0.033368290590142055,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "vpr_mass",
+   "value": 0.0027932787359833816,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.5459068761347635,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0158,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "ExternalRiskEstimate",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "ExternalRiskEstimate",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "ExternalRiskEstimate",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "ExternalRiskEstimate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "excl_share",
+   "value": 0.892,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "excl_share",
+   "value": 0.943,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.5445512801822372,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "ExternalRiskEstimate",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "ExternalRiskEstimate",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "ExternalRiskEstimate",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "ExternalRiskEstimate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "excl_share",
+   "value": 0.892,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades60Ever2DerogPubRec",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "excl_share",
+   "value": 0.943,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "NumTrades90Ever2DerogPubRec",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "MSinceOldestTradeOpen",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.5442280452509407,
+   "fold": -1
+  },
+  {
+   "table": "46932",
+   "seed": 1,
+   "arm": "A9m",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "ExternalRiskEstimate",
+  "NumTrades60Ever2DerogPubRec",
+  "NumTrades90Ever2DerogPubRec",
+  "MSinceOldestTradeOpen"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 67.58257985115051,
+ "peak_uss_gb": 0.13696670532226562,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 68.91724109649658,
+ "unit": "46932__s1__ebm",
+ "table": "46932",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 1,
+ "item": "ebm"
+}

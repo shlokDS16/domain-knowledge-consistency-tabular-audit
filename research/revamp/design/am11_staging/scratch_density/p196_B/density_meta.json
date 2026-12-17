@@ -1,0 +1,25 @@
+{
+ "runs": "runs/C02-main",
+ "tables": [
+  "196"
+ ],
+ "arms": [
+  "A1",
+  "A3"
+ ],
+ "units": [
+  "196__s0__A1",
+  "196__s0__A3"
+ ],
+ "n_rows": 18,
+ "selfcheck_mismatches": [],
+ "wall_s": 1.4577102661132812,
+ "timing_s": {
+  "196__s0__load": 1.0053412914276123,
+  "196__s0__A1": 0.2206134796142578,
+  "196__s0__A3": 0.212310791015625
+ },
+ "rule": "dropped point removed; neighbours adjacent",
+ "rule_B": "only pairs adjacent on the full deduplicated grid with both endpoints kept (D0030)",
+ "floors_dir": "runs\\C02-main\\floors"
+}

@@ -1,0 +1,333 @@
+{
+ "rows": [
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "frames",
+   "metric": "vpr",
+   "value": 0.49638740753483573,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "frames",
+   "metric": "vpr_mass",
+   "value": 0.15501078216373987,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "frames",
+   "metric": "excl_share",
+   "value": 0.091,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "frames",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "bitrate",
+   "metric": "vpr",
+   "value": 0.29517087027631916,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "bitrate",
+   "metric": "vpr_mass",
+   "value": 0.03546469542088024,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "bitrate",
+   "metric": "excl_share",
+   "value": 0.095,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "bitrate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "frames",
+   "metric": "vpr",
+   "value": 0.3309734513274336,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "frames",
+   "metric": "vpr_mass",
+   "value": 0.03418320288132682,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "frames",
+   "metric": "excl_share",
+   "value": 0.08,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "frames",
+   "metric": "flat_share",
+   "value": 0.04,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "bitrate",
+   "metric": "vpr",
+   "value": 0.2116591928251121,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "bitrate",
+   "metric": "vpr_mass",
+   "value": 0.021029739412100484,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "bitrate",
+   "metric": "excl_share",
+   "value": 0.13,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "bitrate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "frames",
+   "metric": "vpr",
+   "value": 0.1901893287435456,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "frames",
+   "metric": "vpr_mass",
+   "value": 0.009370574190003983,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "frames",
+   "metric": "excl_share",
+   "value": 0.08,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "frames",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "bitrate",
+   "metric": "vpr",
+   "value": 0.18565022421524663,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "bitrate",
+   "metric": "vpr_mass",
+   "value": 0.011817430130789204,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "bitrate",
+   "metric": "excl_share",
+   "value": 0.13,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "bitrate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "loss",
+   "value": 1.4174866145649812,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.018803983742048,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.2762786381247806,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0692,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.07058823529411765,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.03725490196078431,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.02100000000000002,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 1.9941769521454074,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.02100000000000002,
+   "fold": -1
+  },
+  {
+   "table": "44974",
+   "seed": 0,
+   "arm": "A8a",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 2.2596159214191607,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "frames",
+  "bitrate"
+ ],
+ "device": "cuda",
+ "curves_file": "44974__s0__tfm_grid.curves.npz",
+ "n_estimators_resolved": 2,
+ "K": 16,
+ "flat_floor_used": 1.05948232971084e-05,
+ "exec_s": 685.4307556152344,
+ "peak_uss_gb": 2.8351058959960938,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 687.0402326583862,
+ "unit": "44974__s0__tfm_grid",
+ "table": "44974",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "tfm_grid"
+}

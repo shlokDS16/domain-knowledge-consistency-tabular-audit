@@ -1,0 +1,328 @@
+{
+ "rows": [
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A6",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A9m",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11a",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A11c",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "v(g)",
+   "metric": "e10_vpr_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "v(g)",
+   "metric": "e10_mass_insupport",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "v(g)",
+   "metric": "e10_vpr_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "A22",
+   "feature": "v(g)",
+   "metric": "e10_mass_counterfactual",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {
+  "A11b": "NamedLimitation('A11b calibrated lattice (pytorch-lattice 0.2.0): 21 non-constant features > 20 (2**d kernel); no ensemble variant in the plan')",
+  "A11d": "OptimizationError('PIRLS optimization has diverged.\\nTry increasing regularization, or specifying an initial value for self.coef_')"
+ },
+ "arms": [
+  "A4",
+  "A6",
+  "A17",
+  "A9",
+  "A9m",
+  "A11a",
+  "A11b",
+  "A11c",
+  "A11d",
+  "A22"
+ ],
+ "features": [
+  "v(g)"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 928.3152675628662,
+ "peak_uss_gb": 0.7737960815429688,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 929.4321622848511,
+ "unit": "1068__s0__e10_cp",
+ "table": "1068",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "e10_cp"
+}

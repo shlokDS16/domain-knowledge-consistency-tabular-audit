@@ -1,0 +1,13 @@
+```json
+[
+  {"column": "date", "sign": "none"},
+  {"column": "period", "sign": "none"},
+  {"column": "nswprice", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "nswdemand", "sign": "none"},
+  {"column": "vicprice", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "vicdemand", "sign": "none"},
+  {"column": "transfer", "sign": "none"}
+]
+```

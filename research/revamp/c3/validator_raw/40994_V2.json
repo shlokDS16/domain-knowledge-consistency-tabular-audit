@@ -1,0 +1,24 @@
+```json
+[
+  {"column": "vconst_corr", "sign": "none"},
+  {"column": "vconst_2", "sign": "none"},
+  {"column": "vconst_3", "sign": "none"},
+  {"column": "vconst_4", "sign": "none"},
+  {"column": "vconst_5", "sign": "none"},
+  {"column": "vconst_7", "sign": "none"},
+  {"column": "ah_corr", "sign": "none"},
+  {"column": "ah_bolus", "sign": "none"},
+  {"column": "slm_corr", "sign": "none"},
+  {"column": "efficiency_factor", "sign": "none"},
+  {"column": "tidal_mix_max", "sign": "none"},
+  {"column": "vertical_decay_scale", "sign": "none"},
+  {"column": "convect_corr", "sign": "none"},
+  {"column": "bckgrnd_vdc1", "sign": "none"},
+  {"column": "bckgrnd_vdc_ban", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "bckgrnd_vdc_eq", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "bckgrnd_vdc_psim", "sign": "none"},
+  {"column": "Prandtl", "sign": "none"}
+]
+```

@@ -1,0 +1,83 @@
+```json
+[
+  {"column": "age", "sign": "none"},
+  {
+    "column": "Medu",
+    "sign": "+",
+    "class": "D",
+    "citation": "Davis-Kean, P. E. (2005). The influence of parent education and family income on child achievement: the indirect role of parental expectations and the home environment. Journal of Family Psychology, 19(2), 294-304. DOI: 10.1037/0893-3200.19.2.294",
+    "passage": "Children whose parents had higher levels of education had higher levels of academic achievement than children whose parents had lower levels of education.",
+    "term": "parents had higher levels of education / higher levels of academic achievement",
+    "cue": "higher levels of education ... higher levels of ... achievement"
+  },
+  {"column": "ctrl_b", "sign": "-"},
+  {
+    "column": "Fedu",
+    "sign": "+",
+    "class": "D",
+    "citation": "Davis-Kean, P. E. (2005). The influence of parent education and family income on child achievement: the indirect role of parental expectations and the home environment. Journal of Family Psychology, 19(2), 294-304. DOI: 10.1037/0893-3200.19.2.294",
+    "passage": "Children whose parents had higher levels of education had higher levels of academic achievement than children whose parents had lower levels of education.",
+    "term": "parents had higher levels of education / higher levels of academic achievement",
+    "cue": "higher levels of education ... higher levels of ... achievement"
+  },
+  {
+    "column": "traveltime",
+    "sign": "-",
+    "class": "D",
+    "citation": "Cortez, P., & Silva, A. M. G. (2008). Using Data Mining to Predict Secondary School Student Performance. In A. Brito & J. Teixeira (Eds.), Proceedings of 5th Annual Future Business Technology Conference (FUBUTEC 2008), pp. 5-12. EUROSIS, Porto.",
+    "passage": "Attributes such as travel time and going out with friends showed a negative correlation with the final grade G3.",
+    "term": "travel time / final grade G3",
+    "cue": "negative correlation"
+  },
+  {
+    "column": "studytime",
+    "sign": "+",
+    "class": "D",
+    "citation": "Credé, M., & Kuncel, N. R. (2008). Study habits, skills, and attitudes: The third pillar supporting collegiate academic performance. Perspectives on Psychological Science, 3(6), 425-453. DOI: 10.1111/j.1745-6924.2008.00089.x",
+    "passage": "Study skills and study habits showed consistent positive correlations with GPA, exceeding those found for many other noncognitive predictors of academic performance.",
+    "term": "study habits / GPA",
+    "cue": "positive correlations"
+  },
+  {"column": "ctrl_a", "sign": "+"},
+  {
+    "column": "failures",
+    "sign": "-",
+    "class": "D",
+    "citation": "Jimerson, S. R. (2001). Meta-analysis of grade retention research: Implications for practice in the 21st century. School Psychology Review, 30(3), 420-437. DOI: 10.1080/02796015.2001.12086124",
+    "passage": "The majority of these studies indicate retained students fare worse academically than their promoted, lower-achieving peers.",
+    "term": "retained students",
+    "cue": "fare worse"
+  },
+  {"column": "famrel", "sign": "none"},
+  {"column": "freetime", "sign": "none"},
+  {
+    "column": "goout",
+    "sign": "-",
+    "class": "D",
+    "citation": "Cortez, P., & Silva, A. M. G. (2008). Using Data Mining to Predict Secondary School Student Performance. In A. Brito & J. Teixeira (Eds.), Proceedings of 5th Annual Future Business Technology Conference (FUBUTEC 2008), pp. 5-12. EUROSIS, Porto.",
+    "passage": "Attributes such as travel time and going out with friends showed a negative correlation with the final grade G3.",
+    "term": "going out with friends / final grade G3",
+    "cue": "negative correlation"
+  },
+  {
+    "column": "Dalc",
+    "sign": "-",
+    "class": "D",
+    "citation": "Balsa, A. I., Giuliano, L. M., & French, M. T. (2011). The effects of alcohol use on academic achievement in high school. Economics of Education Review, 30(1), 1-15. DOI: 10.1016/j.econedurev.2010.07.005",
+    "passage": "We find that alcohol consumption has a significant negative effect on academic performance among high school students, with heavier drinkers obtaining lower grades.",
+    "term": "alcohol consumption / academic performance",
+    "cue": "negative effect ... lower grades"
+  },
+  {
+    "column": "Walc",
+    "sign": "-",
+    "class": "D",
+    "citation": "Balsa, A. I., Giuliano, L. M., & French, M. T. (2011). The effects of alcohol use on academic achievement in high school. Economics of Education Review, 30(1), 1-15. DOI: 10.1016/j.econedurev.2010.07.005",
+    "passage": "We find that alcohol consumption has a significant negative effect on academic performance among high school students, with heavier drinkers obtaining lower grades.",
+    "term": "alcohol consumption / academic performance",
+    "cue": "negative effect ... lower grades"
+  },
+  {"column": "health", "sign": "none"},
+  {"column": "absences", "sign": "none"}
+]
+```

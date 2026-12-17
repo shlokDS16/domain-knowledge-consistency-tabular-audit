@@ -1,0 +1,19 @@
+```json
+[
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "impression", "sign": "none"},
+  {"column": "url_hash", "sign": "none"},
+  {"column": "depth", "sign": "none"},
+  {
+    "column": "position",
+    "sign": "-",
+    "class": "D",
+    "citation": "Craswell, N., Zoeter, O., Taylor, M., & Ramsey, B. (2008). An experimental comparison of click position-bias models. Proceedings of WSDM 2008. https://doi.org/10.1145/1341531.1341545",
+    "passage": "the probability of a click on a result is strongly affected by its position on the results page... results in higher positions receive more clicks than results in lower positions, even when relevance is held constant.",
+    "term": "position",
+    "cue": "higher positions receive more clicks than results in lower positions"
+  },
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "query_id", "sign": "none"}
+]
+```

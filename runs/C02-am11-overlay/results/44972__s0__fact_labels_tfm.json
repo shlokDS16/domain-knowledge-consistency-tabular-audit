@@ -1,0 +1,39 @@
+{
+ "rows": [],
+ "labels": [
+  "44972__s0__f0.npz",
+  "44972__s0__f1.npz",
+  "44972__s0__f2.npz",
+  "44972__s0__f3.npz",
+  "44972__s0__f4.npz"
+ ],
+ "label_seconds": [
+  22.61476330005098,
+  16.51685939996969,
+  16.827497799997218,
+  17.071708100032993,
+  16.587827699957415
+ ],
+ "device": "cuda",
+ "n_estimators_resolved": 2,
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "exec_s": 89.6639494895935,
+ "peak_uss_gb": 2.5765953063964844,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 91.14485621452332,
+ "unit": "44972__s0__fact_labels_tfm",
+ "table": "44972",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "fact_labels_tfm"
+}

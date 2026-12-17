@@ -1,0 +1,375 @@
+{
+ "_schema": "see main_config.json _comment; filled by the data-steward (PRP4 data-S16) after the freeze, 2026-11-19. n_rows = rows of the stored file; n_rows_dedup = rows after the loader's drop_duplicates (the loader caps AFTER deduplication); n_features excludes the target and is counted before the loader's constant/id column drop. pos is the event class chosen from the sign-file orientation (DEVIATIONS_POST_C02 POST-D2).",
+ "table_meta": {
+  "1050": {
+   "oid": 1050,
+   "task": "clf",
+   "target": "c",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 1563,
+   "n_rows_dedup": 1439,
+   "n_features": 37,
+   "pos": true
+  },
+  "1068": {
+   "oid": 1068,
+   "task": "clf",
+   "target": "defects",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 1109,
+   "n_rows_dedup": 954,
+   "n_features": 21,
+   "pos": true,
+   "feature_map": {
+    "V (Halstead volume)": "V"
+   }
+  },
+  "1480": {
+   "oid": 1480,
+   "task": "clf",
+   "target": "Class",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 583,
+   "n_rows_dedup": 570,
+   "n_features": 10,
+   "pos": "1"
+  },
+  "1510": {
+   "oid": 1510,
+   "task": "clf",
+   "target": "Class",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 569,
+   "n_rows_dedup": 569,
+   "n_features": 30,
+   "pos": "2"
+  },
+  "1590": {
+   "oid": 1590,
+   "task": "clf",
+   "target": "class",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 48842,
+   "n_rows_dedup": 48790,
+   "n_features": 14,
+   "pos": ">50K"
+  },
+  "196": {
+   "oid": 196,
+   "task": "reg",
+   "target": "class",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 398,
+   "n_rows_dedup": 398,
+   "n_features": 7
+  },
+  "38": {
+   "oid": 38,
+   "task": "clf",
+   "target": "Class",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 3772,
+   "n_rows_dedup": 3711,
+   "n_features": 29,
+   "pos": "sick"
+  },
+  "42192": {
+   "oid": 42192,
+   "task": "clf",
+   "target": "two_year_recid",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 5278,
+   "n_rows_dedup": 3049,
+   "n_features": 13,
+   "pos": "1"
+  },
+  "44": {
+   "oid": 44,
+   "task": "clf",
+   "target": "class",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 4601,
+   "n_rows_dedup": 4210,
+   "n_features": 57,
+   "pos": "1"
+  },
+  "44956": {
+   "oid": 44956,
+   "task": "reg",
+   "target": "rings",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 4177,
+   "n_rows_dedup": 4177,
+   "n_features": 8
+  },
+  "44960": {
+   "oid": 44960,
+   "task": "reg",
+   "target": "heating_load",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 768,
+   "n_rows_dedup": 768,
+   "n_features": 9
+  },
+  "44962": {
+   "oid": 44962,
+   "task": "reg",
+   "target": "area",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 517,
+   "n_rows_dedup": 513,
+   "n_features": 12
+  },
+  "44970": {
+   "oid": 44970,
+   "task": "reg",
+   "target": "LC50",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 908,
+   "n_rows_dedup": 907,
+   "n_features": 6
+  },
+  "44972": {
+   "oid": 44972,
+   "task": "reg",
+   "target": "quality",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 1599,
+   "n_rows_dedup": 1359,
+   "n_features": 11
+  },
+  "44974": {
+   "oid": 44974,
+   "task": "reg",
+   "target": "utime",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 68784,
+   "n_rows_dedup": 68784,
+   "n_features": 20,
+   "drop_cols": [
+    "id"
+   ]
+  },
+  "44984": {
+   "oid": 44984,
+   "task": "reg",
+   "target": "wage",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 28155,
+   "n_rows_dedup": 26027,
+   "n_features": 6
+  },
+  "44990": {
+   "oid": 44990,
+   "task": "reg",
+   "target": "total",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 10692,
+   "n_rows_dedup": 10334,
+   "n_features": 12,
+   "feature_map": {
+    "bathrooms": "bathroom"
+   }
+  },
+  "44992": {
+   "oid": 44992,
+   "task": "reg",
+   "target": "FPS",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 24624,
+   "n_rows_dedup": 24624,
+   "n_features": 43
+  },
+  "44994": {
+   "oid": 44994,
+   "task": "reg",
+   "target": "Price",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 804,
+   "n_rows_dedup": 804,
+   "n_features": 17
+  },
+  "45012": {
+   "oid": 45012,
+   "task": "reg",
+   "target": "wage_eur",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 19178,
+   "n_rows_dedup": 19178,
+   "n_features": 28
+  },
+  "46919": {
+   "oid": 46919,
+   "task": "clf",
+   "target": "DefaultOnPaymentNextMonth",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 30000,
+   "n_rows_dedup": 29965,
+   "n_features": 23,
+   "pos": "Yes"
+  },
+  "46920": {
+   "oid": 46920,
+   "task": "clf",
+   "target": "satisfaction",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 129880,
+   "n_rows_dedup": 129880,
+   "n_features": 21,
+   "pos": "satisfied",
+   "feature_map": {
+    "departure delay": "DepartureDelayinMinutes",
+    "arrival delay": "ArrivalDelayinMinutes"
+   }
+  },
+  "46922": {
+   "oid": 46922,
+   "task": "clf",
+   "target": "EarlyReadmission",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 71518,
+   "n_rows_dedup": 71518,
+   "n_features": 47,
+   "pos": "Yes"
+  },
+  "46929": {
+   "oid": 46929,
+   "task": "clf",
+   "target": "FinancialDistressNextTwoYears",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 150000,
+   "n_rows_dedup": 149391,
+   "n_features": 10,
+   "pos": "Yes"
+  },
+  "46932": {
+   "oid": 46932,
+   "task": "clf",
+   "target": "RiskPerformance",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 10459,
+   "n_rows_dedup": 9872,
+   "n_features": 23,
+   "pos": "Bad"
+  },
+  "46940": {
+   "oid": 46940,
+   "task": "clf",
+   "target": "Response",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 2240,
+   "n_rows_dedup": 2058,
+   "n_features": 25,
+   "pos": "Yes",
+   "date_cols": [
+    "Dt_Customer"
+   ]
+  },
+  "46950": {
+   "oid": 46950,
+   "task": "clf",
+   "target": "company_bankrupt",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 5910,
+   "n_rows_dedup": 5850,
+   "n_features": 64,
+   "pos": "Yes"
+  },
+  "46956": {
+   "oid": 46956,
+   "task": "clf",
+   "target": "HighEnergySeismicBump",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 2584,
+   "n_rows_dedup": 2578,
+   "n_features": 15,
+   "pos": "Yes"
+  },
+  "46962": {
+   "oid": 46962,
+   "task": "clf",
+   "target": "Bankrupt",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 6819,
+   "n_rows_dedup": 6819,
+   "n_features": 94,
+   "pos": "Yes",
+   "feature_map": {
+    "Debt_ratio_% (name per plan)": "Debt_Ratio_Percent"
+   }
+  },
+  "982": {
+   "oid": 982,
+   "task": "clf",
+   "target": "binaryClass",
+   "cap": 3000,
+   "on_openml": true,
+   "n_rows": 303,
+   "n_rows_dedup": 302,
+   "n_features": 13,
+   "pos": "N"
+  },
+  "UCI-304": {
+   "oid": null,
+   "task": "reg",
+   "target": "A281",
+   "cap": 3000,
+   "on_openml": false,
+   "wide": true,
+   "n_rows": 60021,
+   "n_features": 280,
+   "uci_id": 304,
+   "source_file": "data/raw/uci_304/blogfeedback.zip",
+   "source_sha256": "1ba74e5ad920f7cd037502b2968581cc695146a226a73eff52fe8ad875ed4bcf"
+  }
+ },
+ "capped_tables": [
+  "1590",
+  "38",
+  "42192",
+  "44",
+  "44956",
+  "44974",
+  "44984",
+  "44990",
+  "44992",
+  "45012",
+  "46919",
+  "46920",
+  "46922",
+  "46929",
+  "46932",
+  "46950",
+  "46962",
+  "UCI-304"
+ ]
+}

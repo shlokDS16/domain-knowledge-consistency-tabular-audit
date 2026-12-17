@@ -1,0 +1,783 @@
+{
+ "rows": [
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.22553242402488632,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.0077792964682206825,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.28051657767291693,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.01955478420191263,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.17814998096688237,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 0.02186123525030271,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5653266331658291,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.7813746157658783,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R0",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0156,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.00038066235249333843,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 3.0543299289007038e-06,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5653266331658291,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.8689874978137895,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "R1",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.19382627422828427,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.004311507084178058,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.49348069042592824,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.0553565098873712,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.16711077274457556,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 0.007808795695605365,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5653266331658291,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.733233063257692,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A21",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0074,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.00023929169657812874,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 2.623982190479414e-07,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.14824120603015076,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.00038066235249333843,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 3.608013883179838e-08,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5653266331658291,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.8427361246800746,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A22",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.17683656377123713,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.0023951488153595014,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.20687942381721097,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.008923972448281716,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.14350970688998857,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 0.006133790579249672,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5653266331658291,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.8400966529970764,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A23",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.002,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5653266331658291,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.794047960661618,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A24",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "weight",
+  "displacement",
+  "horsepower"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.00013662833986241885,
+ "exec_s": 128.86975598335266,
+ "peak_uss_gb": 0.21061325073242188,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 130.1152834892273,
+ "unit": "196__s1__fact_students",
+ "table": "196",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 1,
+ "item": "fact_students"
+}

@@ -1,0 +1,398 @@
+{
+ "_comment": "Tier-B list reconciled against plan s1.2 in tier_b_reconciliation (S15). Table list and tier assignment of the C02 main study. Source: plan s10.2 (tier A, 14 tables, classes D and B) and research/revamp/topic/C02_SIGN_FILE.csv (tier B = every other table in the sign file). No data rows here. Dataset column 'oid' / 'target' / 'pos' are filled by the data-steward AFTER the freeze (null = not yet set); nothing here opens a table. (2026-11-19, extra task 8) table_meta and capped_tables moved OUT of this frozen file into the post-freeze file named in table_meta_file (not in the freeze list; the data-steward writes it after the freeze and records its sha256 in DATA_AUDIT and a DEVIATIONS_POST row). Schema of table_meta.json: {\"table_meta\": {\"<table id>\": {\"oid\": int, \"task\": \"reg\"|\"clf\", \"target\": str, \"pos\": class label (clf only), \"cap\": int (optional, default 3000), \"on_openml\": bool (optional)}}, \"capped_tables\": [table ids whose rows were capped at the row cap]}. data_loader and run_main refuse to run a held-out unit if the file is absent or if a table id of the work plan is missing from table_meta.",
+ "freeze_file": "research/revamp/decisions/C02_FREEZE.md",
+ "data_dir": "data/raw/openml",
+ "sign_file": "research/revamp/topic/C02_SIGN_FILE.csv",
+ "tier_a": {
+  "D": [
+   "1068",
+   "1050",
+   "1480",
+   "1510",
+   "44972"
+  ],
+  "B": [
+   "46932",
+   "1590",
+   "42192",
+   "UCI-304",
+   "196",
+   "982",
+   "46929",
+   "46919",
+   "46950"
+  ]
+ },
+ "tier_b_ids": [
+  "38",
+  "44",
+  "44956",
+  "44960",
+  "44962",
+  "44970",
+  "44974",
+  "44984",
+  "44990",
+  "44992",
+  "44994",
+  "45012",
+  "46920",
+  "46922",
+  "46940",
+  "46956",
+  "46962"
+ ],
+ "tier_b_order_seed": 0,
+ "a17_unsupported_tables": [],
+ "tier_b_reconciliation": {
+  "_comment": "S15 reconciliation of the tier-B id list against plan s1.2 (C02_HELDOUT_PLAN.md lines 17-55, 29 table rows plus 2 parity-exception candidates = 31 ids = every id in C02_SIGN_FILE.csv). Tier A = 14 (plan s10.2 lines 256-258), tier B = the 17 remaining ids, all of which have no VERIFIED sign. The plan's 'about 22' (s6 line 196: '22 tables x 490 s') is the pre-sign-file count (25 main tables minus 3 tier-A rows) and is superseded by s10.2; the tier column of s1.2 is stale for rows 3, 4, 5, 10, 21 and 26 (listed B, now VERIFIED -> tier A). No data was opened.",
+  "rows": [
+   {
+    "plan_row": 1,
+    "id": "46932",
+    "name": "heloc",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 2,
+    "id": "46962",
+    "name": "taiwanese_bankruptcy_prediction",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 3,
+    "id": "46950",
+    "name": "polish_companies_bankruptcy",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 4,
+    "id": "1068",
+    "name": "pc1",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE",
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 5,
+    "id": "1050",
+    "name": "pc3",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE",
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 6,
+    "id": "1480",
+    "name": "ilpd",
+    "tier_in_plan_1_2": "A",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 7,
+    "id": "1510",
+    "name": "wdbc",
+    "tier_in_plan_1_2": "A",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE",
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 8,
+    "id": "46922",
+    "name": "Diabetes130US",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 9,
+    "id": "46940",
+    "name": "Marketing_Campaign",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 10,
+    "id": "44972",
+    "name": "red_wine",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 11,
+    "id": "44994",
+    "name": "cars",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 12,
+    "id": "44960",
+    "name": "energy_efficiency",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "CONFLICT"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (CONFLICT): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 13,
+    "id": "44970",
+    "name": "QSAR_fish_toxicity",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 14,
+    "id": "44956",
+    "name": "abalone",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 15,
+    "id": "44962",
+    "name": "forest_fires",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 16,
+    "id": "44984",
+    "name": "cps88wages",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 17,
+    "id": "44990",
+    "name": "brazilian_houses",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 18,
+    "id": "45012",
+    "name": "fifa",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 19,
+    "id": "44974",
+    "name": "video_transcoding",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 20,
+    "id": "44992",
+    "name": "fps_benchmark",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 21,
+    "id": "1590",
+    "name": "adult",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE",
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 22,
+    "id": "46920",
+    "name": "customer_satisfaction_in_airline",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 23,
+    "id": "46956",
+    "name": "seismic-bumps",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 24,
+    "id": "44",
+    "name": "spambase",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "UNVERIFIED-MISSING-SOURCE"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (UNVERIFIED-MISSING-SOURCE): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 25,
+    "id": "38",
+    "name": "sick",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "B",
+    "sign_file_verdicts": [
+     "CONFLICT"
+    ],
+    "reason": "no VERIFIED sign in C02_SIGN_FILE.csv (CONFLICT): tier-B material only (plan s10.2 line 259)"
+   },
+   {
+    "plan_row": 26,
+    "id": "42192",
+    "name": "compas-two-years",
+    "tier_in_plan_1_2": "B",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 27,
+    "id": "UCI-304",
+    "name": "BlogFeedback",
+    "tier_in_plan_1_2": "A",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 28,
+    "id": "196",
+    "name": "autoMpg",
+    "tier_in_plan_1_2": "A",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": 29,
+    "id": "982",
+    "name": "heart-c",
+    "tier_in_plan_1_2": "A",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "has a VERIFIED sign in C02_SIGN_FILE.csv (plan s10.2 line 256-258)"
+   },
+   {
+    "plan_row": "1.2 parity-exception candidates",
+    "id": "46929",
+    "name": "GiveMeSomeCredit",
+    "tier_in_plan_1_2": "not counted",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "VERIFIED sign; parity rule lifted by RULING P3-01 (plan s10.2 line 262, s10.14)"
+   },
+   {
+    "plan_row": "1.2 parity-exception candidates",
+    "id": "46919",
+    "name": "credit_card_clients_default",
+    "tier_in_plan_1_2": "not counted",
+    "final_tier": "A",
+    "sign_file_verdicts": [
+     "VERIFIED"
+    ],
+    "reason": "VERIFIED sign; parity rule lifted by RULING P3-01 (plan s10.2 line 262, s10.14)"
+   }
+  ]
+ },
+ "table_meta_file": "analysis/revamp/main/table_meta.json"
+}

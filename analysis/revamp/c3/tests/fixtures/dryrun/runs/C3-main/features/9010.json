@@ -1,0 +1,1 @@
+{"features":[{"class":"D","column":0,"cut":null,"index":0,"name":"x0","sign":1},{"class":"B","column":1,"cut":null,"index":1,"name":"x1","sign":-1},{"class":"B","column":2,"cut":null,"index":3,"name":"x2","sign":1}],"id":9010,"minority_share":null,"task":"reg"}

@@ -1,0 +1,115 @@
+{
+ "rows": [
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17u",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "vpr",
+   "value": 0.13505566057550936,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17u",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "vpr_mass",
+   "value": 0.06645538433334416,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17u",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "excl_share",
+   "value": 0.49,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17u",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.28083363120919735,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "excl_share",
+   "value": 0.49,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17",
+   "feature": "CYCLOMATIC_COMPLEXITY",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1050",
+   "seed": 1,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.28242562463970317,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "CYCLOMATIC_COMPLEXITY"
+ ],
+ "curves_file": "1050__s1__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 662.5996510982513,
+ "peak_uss_gb": 0.19843673706054688,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 663.9305365085602,
+ "unit": "1050__s1__gbdt_cat",
+ "table": "1050",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 1,
+ "item": "gbdt_cat"
+}

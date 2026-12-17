@@ -1,0 +1,108 @@
+{
+ "rows": [
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.06247311827956989,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 0.0016856200561356915,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.15075,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.005454914719292807,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A1_marg",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.6227860438527977,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "device": "cuda",
+ "curves_file": "44972__s1__e1_marg_tfm.curves.npz",
+ "n_estimators_resolved": 2,
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "exec_s": 70.36609864234924,
+ "peak_uss_gb": 2.5255279541015625,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 73.04087018966675,
+ "unit": "44972__s1__e1_marg_tfm",
+ "table": "44972",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 1,
+ "item": "e1_marg_tfm"
+}

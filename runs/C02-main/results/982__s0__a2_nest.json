@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "loss_s2",
+   "value": 0.31650811770808074,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "loss_s2",
+   "value": 0.3134902809394089,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "median_abs_diff_share",
+   "value": 0.0017502343371318396,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2-nest",
+   "feature": "",
+   "metric": "rel_loss_diff",
+   "value": -0.00953478473324729,
+   "fold": -1
+  }
+ ],
+ "s2": {
+  "n_rows": 100,
+  "n_folds": 5,
+  "k": 2,
+  "median_abs_diff_share": 0.0017502343371318396,
+  "mean_abs_diff_share": 0.004686297229046016,
+  "max_abs_diff_share": 0.04338068300103615,
+  "output_range": 1.0,
+  "loss_additive": 0.31650811770808074,
+  "loss_nested": 0.3134902809394089,
+  "loss_base": 0.3121032062348658,
+  "rel_loss_diff": -0.00953478473324729,
+  "abs_rel_loss_diff": 0.00953478473324729
+ },
+ "device": "cuda",
+ "n_estimators_resolved": 2,
+ "features": [
+  "trestbps",
+  "chol"
+ ],
+ "K": 16,
+ "flat_floor_used": 6.347477436065665e-05,
+ "exec_s": 77.50033330917358,
+ "peak_uss_gb": 2.5824012756347656,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 78.76881432533264,
+ "unit": "982__s0__a2_nest",
+ "table": "982",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "a2_nest"
+}

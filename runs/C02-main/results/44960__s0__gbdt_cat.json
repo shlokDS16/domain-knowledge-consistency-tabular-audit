@@ -1,0 +1,115 @@
+{
+ "rows": [
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "glazing_area",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "glazing_area",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "glazing_area",
+   "metric": "excl_share",
+   "value": 0.9036458333333334,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "glazing_area",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.4083389897975,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "glazing_area",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "glazing_area",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "glazing_area",
+   "metric": "excl_share",
+   "value": 0.9036458333333334,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "glazing_area",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44960",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.5044792228792682,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "glazing_area"
+ ],
+ "curves_file": "44960__s0__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 6.834096265961875e-05,
+ "exec_s": 900.0795195102692,
+ "peak_uss_gb": 0.19469070434570312,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 901.3964195251465,
+ "unit": "44960__s0__gbdt_cat",
+ "table": "44960",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_cat"
+}

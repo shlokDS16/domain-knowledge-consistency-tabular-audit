@@ -1,0 +1,102 @@
+--- analysis/revamp/main/engine.py
++++ research/revamp/design/am11_staging/engine.py
+@@ -13,7 +13,28 @@
+ 
+ 
+ # ---------------------------------------------------------------- in-support grid (ported from p07_run.knn_grid; plan s3 line 133)
++def train_medians(Xtr):
++    """AM-11 (plan s5 line 185, OI-036): per-column median of the TRAINING rows, NaN ignored; an all-NaN column gets 0.0. Used only to fill NaN
++    where a distance or a median-imputed model (A10, A19) needs finite numbers; TFMs and GBDTs never see a filled matrix."""
++    import warnings
++    with warnings.catch_warnings():
++        warnings.simplefilter("ignore", RuntimeWarning)   # all-NaN column
++        med = np.nanmedian(np.asarray(Xtr, float), axis=0)
++    return np.where(np.isnan(med), 0.0, med)
++
++
++def fill_nan(X, med):
++    """X with NaN replaced by the training medians `med`; X itself (same object, same bytes) when it holds no NaN."""
++    return np.where(np.isnan(X), med, X) if np.isnan(X).any() else X
++
++
+ def knn_neighbors(Xtr, Xq, col, catmask, k=N_NEIGHBOURS, chunk=25):
++    # AM-11 (2026-11-24, OI-036): training-fold median imputation for the DISTANCE only (plan s5 line 185). The constrained column is not in
++    # the distance (keep[col] = False below) and categorical codes are never NaN (data_loader: .cat.codes), so only the other numeric
++    # columns change. A table with no NaN takes the unchanged path (same objects, same bytes). The caller still reads Xtr[nb, col] raw.
++    if np.isnan(Xtr).any() or np.isnan(Xq).any():
++        med = train_medians(Xtr)
++        Xtr, Xq = fill_nan(Xtr, med), fill_nan(Xq, med)
+     mu, sd = Xtr.mean(0), Xtr.std(0)
+     sd = np.where(sd == 0, 1, sd)
+     A, B = (Xtr - mu) / sd, (Xq - mu) / sd
+@@ -345,7 +366,7 @@
+ 
+ def run_repair_suite(table, task, seed, folds, X, y, cat, feats, fit_fn, base_arm, rep_arms, probe=200, fit_cal_fn=None, e1_repaired=True,
+                      tol=E1_TOLERANCE, a16_alphas=A16_ALPHAS, ngrid=NGRID, grid_lo=0.05, grid_hi=0.95, flat_floor=None, curve_sink=None,
+-                     max_dom_pairs=MAX_DOMINANCE_PAIRS, dominance=True, a16_only=False, skip_e1_k2=(), a15_tag=0, stop_rule=True):
++                     max_dom_pairs=MAX_DOMINANCE_PAIRS, dominance=True, a16_only=False, skip_e1_k2=(), a15_tag=0, stop_rule=True, grid_fn=None):
+     """Per fold: fit the base once, then evaluate base and repaired arms on the same probe rows.
+ 
+     feats: list of (name, column index, sign) in sign-file order, capped at MAX_CONSTRAINED_FEATURES by the caller or here.
+@@ -434,7 +455,7 @@
+             Xe = Xp[:nr]
+             for name, c, s in feats:
+                 if c not in xg_cache:
+-                    xg_cache[c] = knn_grid(Xtr, Xp, c, cat, ngrid=ngrid, lo=grid_lo, hi=grid_hi)
++                    xg_cache[c] = (grid_fn or knn_grid)(Xtr, Xp, c, cat, ngrid=ngrid, lo=grid_lo, hi=grid_hi)   # AM-11 (sensitivity i): grid_fn=None -> unchanged
+                 xg = xg_cache[c][:nr]
+                 if not (arm == base_arm or e1_repaired or arm in repaired):
+                     continue
+--- analysis/revamp/main/models.py
++++ research/revamp/design/am11_staging/models.py
+@@ -349,6 +349,9 @@
+ def fit_linear_signed(task, Xtr, ytr, mono, alpha=1e-3):
+     """A10: ridge / L2 logistic with sign-constrained coefficients (bounds on standardized coefficients). Copied from p07_run."""
+     from scipy.optimize import lsq_linear, minimize
++    from engine import fill_nan, train_medians
++    med = train_medians(Xtr)   # AM-11 (2026-11-24, OI-036; plan s5 line 185): training-fold median imputation; no-op on a NaN-free X
++    Xtr = fill_nan(Xtr, med)
+     mu, sd = Xtr.mean(0), Xtr.std(0)
+     sd[sd == 0] = 1
+     Z = (Xtr - mu) / sd
+@@ -365,7 +368,7 @@
+         A = np.vstack([Z, np.sqrt(alpha * len(Z)) * np.eye(d)])
+         b = np.concatenate([ytr - ym, np.zeros(d)])
+         w = lsq_linear(A, b, bounds=(lb, ub)).x
+-        return lambda X: ((X - mu) / sd) @ w + ym
++        return lambda X: ((fill_nan(np.asarray(X, float), med) - mu) / sd) @ w + ym
+ 
+     def obj(th):
+         w, b0 = th[:d], th[d]
+@@ -375,7 +378,7 @@
+         return l, np.concatenate([Z.T @ g / len(Z) + alpha * w, [g.mean()]])
+     r = minimize(obj, np.zeros(d + 1), jac=True, method="L-BFGS-B", bounds=list(zip(np.append(lb, -np.inf), np.append(ub, np.inf))))
+     w, b0 = r.x[:d], r.x[d]
+-    return lambda X: 1 / (1 + np.exp(-(((X - mu) / sd) @ w + b0)))
++    return lambda X: 1 / (1 + np.exp(-(((fill_nan(np.asarray(X, float), med) - mu) / sd) @ w + b0)))
+ 
+ 
+ def fit_constant(task, ytr):
+@@ -386,6 +389,9 @@
+ 
+ def fit_knn(task, Xtr, ytr, cfg):
+     from sklearn.neighbors import KNeighborsClassifier, KNeighborsRegressor
++    from engine import fill_nan, train_medians
++    med = train_medians(Xtr)   # AM-11 (2026-11-24, OI-036; plan s5 line 185): training-fold median imputation; no-op on a NaN-free X
++    Xtr = fill_nan(Xtr, med)
+     mu, sd = Xtr.mean(0), Xtr.std(0)
+     sd = np.where(sd == 0, 1, sd)
+     k = int(max(1, min(cfg.get("k", 5), len(Xtr) - 1)))
+@@ -393,10 +399,10 @@
+     m = (KNeighborsClassifier if task == "clf" else KNeighborsRegressor)(**kw).fit((Xtr - mu) / sd, ytr)
+     if task == "clf":
+         def pr(X):
+-            q = m.predict_proba((X - mu) / sd)
++            q = m.predict_proba((fill_nan(np.asarray(X, float), med) - mu) / sd)
+             return q[:, list(m.classes_).index(1)] if 1 in m.classes_ else np.zeros(len(X))
+         return pr
+-    return lambda X: m.predict((X - mu) / sd)
++    return lambda X: m.predict((fill_nan(np.asarray(X, float), med) - mu) / sd)
+ 
+ 
+ def knn_space(K, n):

@@ -1,0 +1,4 @@
+# C02 freeze amendment AM15F3 (2026-12-08 15:54 IST, PRP4-S31): AM-15 fix 3: NaN-safe inner-fit guard (_same_rows); no computed quantity changed [adds to hash control: research/revamp/design/am15_staging/run_am15_rule.py, research/revamp/design/am15_staging/tests/test_am15_rule.py]
+# Lists only the files AM15F3 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+f7065d9aa021587b79a8ac4efe732908  research/revamp/design/am15_staging/run_am15_rule.py
+c44c0ed1bdd08c6e4c1a31a80bebf6db  research/revamp/design/am15_staging/tests/test_am15_rule.py

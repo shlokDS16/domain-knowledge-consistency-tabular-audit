@@ -1,0 +1,206 @@
+{
+ "rows": [
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "capital-gain",
+   "metric": "vpr",
+   "value": 0.05179282868525897,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "capital-gain",
+   "metric": "vpr_mass",
+   "value": 0.002258412233847492,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "capital-gain",
+   "metric": "excl_share",
+   "value": 0.954,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "capital-gain",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "hours-per-week",
+   "metric": "vpr",
+   "value": 0.11226944667201283,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "hours-per-week",
+   "metric": "vpr_mass",
+   "value": 0.009249248396398032,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "hours-per-week",
+   "metric": "excl_share",
+   "value": 0.006,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "hours-per-week",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.3250986176183285,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0208,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "capital-gain",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "capital-gain",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "capital-gain",
+   "metric": "excl_share",
+   "value": 0.954,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "capital-gain",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "hours-per-week",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "hours-per-week",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "hours-per-week",
+   "metric": "excl_share",
+   "value": 0.006,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "hours-per-week",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.3282699208851923,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 2,
+   "arm": "A17",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "capital-gain",
+  "hours-per-week"
+ ],
+ "curves_file": "1590__s2__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 895.3024604320526,
+ "peak_uss_gb": 0.19677352905273438,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 896.9042296409607,
+ "unit": "1590__s2__gbdt_cat",
+ "table": "1590",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 2,
+ "item": "gbdt_cat"
+}

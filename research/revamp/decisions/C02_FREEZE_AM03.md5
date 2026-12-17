@@ -1,0 +1,9 @@
+# C02 freeze amendment AM03 (2026-11-19 21:05 IST, PRP4-S18): A11b calibrated lattice (cap 20) and A11e calibrated linear, OI-035; gate fixes F1-F3 (GATE_AM03_S18.md) [adds to hash control: analysis/revamp/main/env/lattice312_freeze.txt, analysis/revamp/main/lattice_bridge.py, analysis/revamp/main/lattice_worker.py, analysis/revamp/main/tests/test_lattice_bridge.py]
+# Lists only the files AM03 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+31fd52043cfa324fe3cb9f189665f1b4  analysis/revamp/main/env/lattice312_freeze.txt
+82594475d4c67762c2a8c9ef562852dc  analysis/revamp/main/executors.py
+ecf440baae9c18b3fec4e68578fcad9e  analysis/revamp/main/lattice_bridge.py
+452d47d804b9ccc972891f8998d5bce9  analysis/revamp/main/lattice_worker.py
+6c3b9133d42ab63d85991e136c91a545  analysis/revamp/main/roster.py
+f77f5f90cba775a805335fb602143727  analysis/revamp/main/tests/test_executors.py
+483bbcc0ab80ad2d9afb86c282429954  analysis/revamp/main/tests/test_lattice_bridge.py

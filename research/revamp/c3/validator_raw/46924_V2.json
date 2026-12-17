@@ -1,0 +1,12 @@
+```json
+[
+  {"column": "Customer_care_calls", "sign": "none"},
+  {"column": "Customer_rating", "sign": "none"},
+  {"column": "Cost_of_the_Product", "sign": "none"},
+  {"column": "Prior_purchases", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "Discount_offered", "sign": "none"},
+  {"column": "Weight_in_gms", "sign": "none"}
+]
+```

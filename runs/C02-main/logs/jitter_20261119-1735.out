@@ -1,0 +1,913 @@
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=2.47 GB free=3.98 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.35 GB free=4.49 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.30 GB free=1.55 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.30 GB free=1.54 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.30 GB free=2.04 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.24 GB free=1.01 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.22 GB free=1.17 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.35 GB free=1.06 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=1.38 GB free=1.01 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 196__s0__jitter uss=2.38 GB free=4.50 GB
+free_ram {'done': 0, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+start 196__s0__jitter
+done 196__s0__jitter 22s
+one_item {'done': 1, 'skipped': 0, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+start 982__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 982__s0__jitter uss=2.45 GB free=4.32 GB
+free_ram {'done': 0, 'skipped': 1, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+start 982__s0__jitter
+done 982__s0__jitter 20s
+one_item {'done': 1, 'skipped': 1, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+start 1050__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 1050__s0__jitter uss=2.34 GB free=4.24 GB
+free_ram {'done': 0, 'skipped': 2, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+start 1050__s0__jitter
+done 1050__s0__jitter 29s
+one_item {'done': 1, 'skipped': 2, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+start 1068__s0__jitter
+done 1068__s0__jitter 25s
+one_item {'done': 1, 'skipped': 3, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+start 1480__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 1480__s0__jitter uss=2.36 GB free=4.50 GB
+free_ram {'done': 0, 'skipped': 4, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+start 1480__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 1480__s0__jitter uss=2.42 GB free=4.48 GB
+free_ram {'done': 0, 'skipped': 4, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+start 1480__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: 1480__s0__jitter uss=2.40 GB free=4.49 GB
+free_ram {'done': 0, 'skipped': 4, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+start 1480__s0__jitter
+done 1480__s0__jitter 48s
+one_item {'done': 1, 'skipped': 4, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+start 1510__s0__jitter
+done 1510__s0__jitter 19s
+one_item {'done': 1, 'skipped': 5, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+start 1590__s0__jitter
+done 1590__s0__jitter 76s
+one_item {'done': 1, 'skipped': 6, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+start 42192__s0__jitter
+done 42192__s0__jitter 139s
+one_item {'done': 1, 'skipped': 7, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+start 44972__s0__jitter
+done 44972__s0__jitter 43s
+one_item {'done': 1, 'skipped': 8, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+start 46919__s0__jitter
+done 46919__s0__jitter 43s
+one_item {'done': 1, 'skipped': 9, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+start 46929__s0__jitter
+done 46929__s0__jitter 132s
+one_item {'done': 1, 'skipped': 10, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+start 46932__s0__jitter
+done 46932__s0__jitter 150s
+one_item {'done': 1, 'skipped': 11, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+start 46950__s0__jitter
+done 46950__s0__jitter 198s
+one_item {'done': 1, 'skipped': 12, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.45 GB free=4.24 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.26 GB free=2.98 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.30 GB free=2.17 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.27 GB free=2.25 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.33 GB free=2.58 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.25 GB free=2.97 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.33 GB free=2.89 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.41 GB free=2.43 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.30 GB free=2.33 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.19 GB free=1.85 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.05 GB free=2.36 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.25 GB free=2.83 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.23 GB free=3.06 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.16 GB free=3.55 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.10 GB free=3.57 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.18 GB free=4.29 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.25 GB free=1.38 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.27 GB free=1.61 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.22 GB free=2.22 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.05 GB free=2.49 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.13 GB free=2.49 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.20 GB free=2.25 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.13 GB free=2.16 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.23 GB free=2.30 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.25 GB free=2.07 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.25 GB free=0.59 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.25 GB free=0.60 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.22 GB free=0.73 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.33 GB free=3.21 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.22 GB free=2.88 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.33 GB free=1.48 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.22 GB free=2.90 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.25 GB free=3.25 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.46 GB free=4.02 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.36 GB free=3.38 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=1.23 GB free=3.08 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.42 GB free=3.54 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.37 GB free=4.40 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.50 GB free=4.19 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.49 GB free=4.35 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.52 GB free=4.43 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.49 GB free=3.28 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.60 GB free=3.55 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.38 GB free=4.06 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.44 GB free=4.30 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__jitter
+skip (done) 982__s0__jitter
+skip (done) 1050__s0__jitter
+skip (done) 1068__s0__jitter
+skip (done) 1480__s0__jitter
+skip (done) 1510__s0__jitter
+skip (done) 1590__s0__jitter
+skip (done) 42192__s0__jitter
+skip (done) 44972__s0__jitter
+skip (done) 46919__s0__jitter
+skip (done) 46929__s0__jitter
+skip (done) 46932__s0__jitter
+skip (done) 46950__s0__jitter
+start UCI-304__s0__jitter
+free-RAM guard: exit cleanly, relaunch resumes: UCI-304__s0__jitter uss=2.47 GB free=3.22 GB
+free_ram {'done': 0, 'skipped': 13, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}

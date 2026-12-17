@@ -1,0 +1,24 @@
+```json
+[
+  {"column": "climbRate", "sign": "none"},
+  {"column": "Sgz", "sign": "none"},
+  {"column": "p", "sign": "none"},
+  {"column": "q", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "curRoll", "sign": "none"},
+  {"column": "absRoll", "sign": "none"},
+  {"column": "diffClb", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "diffRollRate", "sign": "none"},
+  {"column": "diffDiffClb", "sign": "none"},
+  {"column": "SaTime1", "sign": "none"},
+  {"column": "SaTime2", "sign": "none"},
+  {"column": "SaTime3", "sign": "none"},
+  {"column": "SaTime4", "sign": "none"},
+  {"column": "diffSaTime1", "sign": "none"},
+  {"column": "diffSaTime2", "sign": "none"},
+  {"column": "diffSaTime3", "sign": "none"},
+  {"column": "diffSaTime4", "sign": "none"},
+  {"column": "Sa", "sign": "none"}
+]
+```

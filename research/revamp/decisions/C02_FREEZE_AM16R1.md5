@@ -1,0 +1,5 @@
+# C02 freeze amendment AM16R1 (2026-12-09 12:13 IST, PRP4-S32): AM-16 pre-run fix 1 after freeze audit FAIL (signed H1 reference, allowlist UCI-304, tests); no AM-16 quantity computed [adds to hash control: analysis/revamp/main/analyze_am16.py, analysis/revamp/main/tests/test_am16.py, research/revamp/design/AM16_ANALYSIS_PLAN.md]
+# Lists only the files AM16R1 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+572aba0d4a6140c981168d724c6853bc  analysis/revamp/main/analyze_am16.py
+f9ac95f48f8979031f8f6b26c7891dd3  analysis/revamp/main/tests/test_am16.py
+d48390c8ee4f56a2a1327f7969d8660b  research/revamp/design/AM16_ANALYSIS_PLAN.md

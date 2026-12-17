@@ -1,0 +1,99 @@
+{
+ "rows": [
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.10833333333333334,
+   "fold": 0
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A1",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.1275,
+   "fold": 0
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.075,
+   "fold": 0
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A2",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.082,
+   "fold": 0
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_diag_vpr",
+   "value": 0.008333333333333333,
+   "fold": 0
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A15a",
+   "feature": "",
+   "metric": "e1b_grid_rate",
+   "value": 0.0695,
+   "fold": 0
+  }
+ ],
+ "counts": {
+  "A1": {
+   "diag_pairs": 120,
+   "diag_viol": 13,
+   "grid_pairs": 2000,
+   "grid_viol": 255
+  },
+  "A2": {
+   "diag_pairs": 120,
+   "diag_viol": 9,
+   "grid_pairs": 2000,
+   "grid_viol": 164
+  },
+  "A15a": {
+   "diag_pairs": 120,
+   "diag_viol": 1,
+   "grid_pairs": 2000,
+   "grid_viol": 139
+  }
+ },
+ "device": "cuda",
+ "features": [
+  "trestbps",
+  "chol"
+ ],
+ "K": 16,
+ "flat_floor_used": 6.347477436065665e-05,
+ "exec_s": 84.81248760223389,
+ "peak_uss_gb": 2.3544235229492188,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 86.71835589408875,
+ "unit": "982__s0__e1b_joint",
+ "table": "982",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e1b_joint"
+}

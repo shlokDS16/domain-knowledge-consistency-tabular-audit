@@ -1,0 +1,115 @@
+{
+ "rows": [
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "education",
+   "metric": "vpr",
+   "value": 0.02433906840117499,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "education",
+   "metric": "vpr_mass",
+   "value": 0.0013883100059908587,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "education",
+   "metric": "excl_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "education",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 366.84047955343885,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "education",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "education",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "education",
+   "metric": "excl_share",
+   "value": 0.003,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "education",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44984",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 367.6154308243503,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "education"
+ ],
+ "curves_file": "44984__s0__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0002560094349564796,
+ "exec_s": 213.3349461555481,
+ "peak_uss_gb": 0.18361663818359375,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 214.7113025188446,
+ "unit": "44984__s0__gbdt_cat",
+ "table": "44984",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_cat"
+}

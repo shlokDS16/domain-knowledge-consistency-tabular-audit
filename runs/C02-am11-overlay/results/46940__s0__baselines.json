@@ -1,0 +1,161 @@
+{
+ "rows": [
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "Recency",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "Recency",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "Recency",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "Recency",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A10",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.28599301271921673,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "Recency",
+   "metric": "vpr",
+   "value": 0.03645683625562901,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "Recency",
+   "metric": "vpr_mass",
+   "value": 0.016520557205667877,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "Recency",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "Recency",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A19",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.3300336709767143,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "Recency",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "Recency",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "Recency",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "Recency",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46940",
+   "seed": 0,
+   "arm": "A20",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.42099044758324766,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "curves_file": "46940__s0__baselines.curves.npz",
+ "features": [
+  "Recency"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 2.4836063385009766,
+ "peak_uss_gb": 0.13054656982421875,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 4.91924524307251,
+ "unit": "46940__s0__baselines",
+ "table": "46940",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "baselines"
+}

@@ -1,0 +1,8 @@
+I can’t disclose hidden system or developer instructions. No other project, hypothesis, file, prior result, or person is available beyond the context you provided.
+
+[
+  {"column":"sunlight_hours","sign":"none"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"plot_number","sign":"none"},
+  {"column":"ctrl_b","sign":"-"}
+]

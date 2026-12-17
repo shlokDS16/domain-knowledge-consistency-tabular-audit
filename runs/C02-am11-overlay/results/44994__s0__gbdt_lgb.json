@@ -1,0 +1,422 @@
+{
+ "rows": [
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Mileage",
+   "metric": "vpr",
+   "value": 0.4115138592750533,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Mileage",
+   "metric": "vpr_mass",
+   "value": 0.054304759881743304,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Mileage",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Mileage",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Cylinder",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Cylinder",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Cylinder",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "Cylinder",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Mileage",
+   "metric": "vpr",
+   "value": 0.06428571428571428,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Mileage",
+   "metric": "vpr_mass",
+   "value": 0.00028693680476155926,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Mileage",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Mileage",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Cylinder",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Cylinder",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Cylinder",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "Cylinder",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Mileage",
+   "metric": "vpr",
+   "value": 0.016666666666666666,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Mileage",
+   "metric": "vpr_mass",
+   "value": 7.678390943416272e-05,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Mileage",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Mileage",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Cylinder",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Cylinder",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Cylinder",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "Cylinder",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "",
+   "metric": "loss",
+   "value": 2322.001438308308,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "",
+   "metric": "loss",
+   "value": 2190.676924158294,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "",
+   "metric": "loss",
+   "value": 2167.7862007040208,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A3",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.1068,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.020656136087484813,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.013365735115431349,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.13059701492537312,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A5",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 2158.1399572339074,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "",
+   "metric": "outside_share",
+   "value": 0.13059701492537312,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A8b",
+   "feature": "",
+   "metric": "loss_inside",
+   "value": 2141.036857670397,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Mileage",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Mileage",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Mileage",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Mileage",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Cylinder",
+   "metric": "vpr",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Cylinder",
+   "metric": "vpr_mass",
+   "value": NaN,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Cylinder",
+   "metric": "excl_share",
+   "value": 1.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "Cylinder",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "",
+   "metric": "loss",
+   "value": 2150.2304702479178,
+   "fold": -1
+  },
+  {
+   "table": "44994",
+   "seed": 0,
+   "arm": "A4",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "Mileage",
+  "Cylinder"
+ ],
+ "curves_file": "44994__s0__gbdt_lgb.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.11280552549314958,
+ "exec_s": 96.13710117340088,
+ "peak_uss_gb": 0.17024612426757812,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 97.4672601222992,
+ "unit": "44994__s0__gbdt_lgb",
+ "table": "44994",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_lgb"
+}

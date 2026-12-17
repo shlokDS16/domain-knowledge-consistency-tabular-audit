@@ -1,0 +1,352 @@
+{
+ "rows": [
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "area",
+   "metric": "vpr",
+   "value": 0.30824524312896406,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "area",
+   "metric": "vpr_mass",
+   "value": 0.03436030605878421,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "area",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "area",
+   "metric": "flat_share",
+   "value": 0.017,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "rooms",
+   "metric": "vpr",
+   "value": 0.2603550295857988,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "rooms",
+   "metric": "vpr_mass",
+   "value": 0.10886371287436081,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "rooms",
+   "metric": "excl_share",
+   "value": 0.936,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "rooms",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "bathroom",
+   "metric": "vpr",
+   "value": 0.2532795156407669,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "bathroom",
+   "metric": "vpr_mass",
+   "value": 0.07453366299616211,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "bathroom",
+   "metric": "excl_share",
+   "value": 0.82,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "bathroom",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "parking_spaces",
+   "metric": "vpr",
+   "value": 0.2954017649790989,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "parking_spaces",
+   "metric": "vpr_mass",
+   "value": 0.08860807812951584,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "parking_spaces",
+   "metric": "excl_share",
+   "value": 0.671,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "parking_spaces",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "loss",
+   "value": 4506.011814747722,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17u",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.1182,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "area",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "area",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "area",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "area",
+   "metric": "flat_share",
+   "value": 0.149,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "rooms",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "rooms",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "rooms",
+   "metric": "excl_share",
+   "value": 0.936,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "rooms",
+   "metric": "flat_share",
+   "value": 0.027,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "bathroom",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "bathroom",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "bathroom",
+   "metric": "excl_share",
+   "value": 0.82,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "bathroom",
+   "metric": "flat_share",
+   "value": 0.014,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "parking_spaces",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "parking_spaces",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "parking_spaces",
+   "metric": "excl_share",
+   "value": 0.671,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "parking_spaces",
+   "metric": "flat_share",
+   "value": 0.164,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "loss",
+   "value": 2652.3200598843096,
+   "fold": -1
+  },
+  {
+   "table": "44990",
+   "seed": 0,
+   "arm": "A17",
+   "feature": "",
+   "metric": "e1b_rate",
+   "value": 0.0,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "area",
+  "rooms",
+  "bathroom",
+  "parking_spaces"
+ ],
+ "curves_file": "44990__s0__gbdt_cat.curves.npz",
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0033376990950273466,
+ "exec_s": 1213.769095659256,
+ "peak_uss_gb": 0.21906661987304688,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 1215.0456366539001,
+ "unit": "44990__s0__gbdt_cat",
+ "table": "44990",
+ "tier": "B",
+ "source_class": "",
+ "seed": 0,
+ "item": "gbdt_cat"
+}

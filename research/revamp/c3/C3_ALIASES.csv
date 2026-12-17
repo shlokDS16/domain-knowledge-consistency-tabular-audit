@@ -1,0 +1,1795 @@
+id,column,alias,rule
+15,Clump_Thickness,clump_thickness,A1
+15,Clump_Thickness,clump thickness,A2
+15,Cell_Size_Uniformity,cell_size_uniformity,A1
+15,Cell_Size_Uniformity,cell size uniformity,A2
+15,Cell_Shape_Uniformity,cell_shape_uniformity,A1
+15,Cell_Shape_Uniformity,cell shape uniformity,A2
+15,Marginal_Adhesion,marginal_adhesion,A1
+15,Marginal_Adhesion,marginal adhesion,A2
+15,Single_Epi_Cell_Size,single_epi_cell_size,A1
+15,Single_Epi_Cell_Size,single epi cell size,A2
+15,Bare_Nuclei,bare_nuclei,A1
+15,Bare_Nuclei,bare nuclei,A2
+15,Bland_Chromatin,bland_chromatin,A1
+15,Bland_Chromatin,bland chromatin,A2
+15,Normal_Nucleoli,normal_nucleoli,A1
+15,Normal_Nucleoli,normal nucleoli,A2
+15,Mitoses,mitoses,A1
+29,A2,a2,A1
+29,A2,a 2,A3
+29,A3,a3,A1
+29,A3,a 3,A3
+29,A8,a8,A1
+29,A8,a 8,A3
+29,A11,a11,A1
+29,A11,a 11,A3
+29,A14,a14,A1
+29,A14,a 14,A3
+29,A15,a15,A1
+29,A15,a 15,A3
+151,date,date,A1
+151,date,date between 7 may 1996 to 5 december,A4
+151,period,period,A1
+151,period,time of the measurement,A4
+151,nswprice,nswprice,A1
+151,nswprice,new south wales electricity price,A4
+151,nswdemand,nswdemand,A1
+151,nswdemand,new south wales electricity demand,A4
+151,vicprice,vicprice,A1
+151,vicprice,victoria electricity price,A4
+151,vicdemand,vicdemand,A1
+151,vicdemand,victoria electricity demand,A4
+151,transfer,transfer,A1
+151,transfer,scheduled electricity transfer between both states,A4
+201,f1,f1,A1
+201,f1,f 1,A3
+201,f2,f2,A1
+201,f2,f 2,A3
+201,f3,f3,A1
+201,f3,f 3,A3
+201,f4,f4,A1
+201,f4,f 4,A3
+201,f5,f5,A1
+201,f5,f 5,A3
+201,f6,f6,A1
+201,f6,f 6,A3
+201,f7,f7,A1
+201,f7,f 7,A3
+201,f8,f8,A1
+201,f8,f 8,A3
+201,f9,f9,A1
+201,f9,f 9,A3
+201,f10,f10,A1
+201,f10,f 10,A3
+201,f11,f11,A1
+201,f11,f 11,A3
+201,f12,f12,A1
+201,f12,f 12,A3
+201,f13,f13,A1
+201,f13,f 13,A3
+201,f14,f14,A1
+201,f14,f 14,A3
+201,f15,f15,A1
+201,f15,f 15,A3
+201,f16,f16,A1
+201,f16,f 16,A3
+201,f17,f17,A1
+201,f17,f 17,A3
+201,f18,f18,A1
+201,f18,f 18,A3
+201,f19,f19,A1
+201,f19,f 19,A3
+201,f20,f20,A1
+201,f20,f 20,A3
+201,f21,f21,A1
+201,f21,f 21,A3
+201,f22,f22,A1
+201,f22,f 22,A3
+201,f23,f23,A1
+201,f23,f 23,A3
+201,f24,f24,A1
+201,f24,f 24,A3
+201,f25,f25,A1
+201,f25,f 25,A3
+201,f26,f26,A1
+201,f26,f 26,A3
+201,f27,f27,A1
+201,f27,f 27,A3
+201,f28,f28,A1
+201,f28,f 28,A3
+201,f29,f29,A1
+201,f29,f 29,A3
+201,f30,f30,A1
+201,f30,f 30,A3
+201,f31,f31,A1
+201,f31,f 31,A3
+201,f32,f32,A1
+201,f32,f 32,A3
+201,f33,f33,A1
+201,f33,f 33,A3
+201,f34,f34,A1
+201,f34,f 34,A3
+201,f35,f35,A1
+201,f35,f 35,A3
+201,f36,f36,A1
+201,f36,f 36,A3
+201,f37,f37,A1
+201,f37,f 37,A3
+201,f38,f38,A1
+201,f38,f 38,A3
+201,f39,f39,A1
+201,f39,f 39,A3
+201,f40,f40,A1
+201,f40,f 40,A3
+201,f41,f41,A1
+201,f41,f 41,A3
+201,f42,f42,A1
+201,f42,f 42,A3
+201,f43,f43,A1
+201,f43,f 43,A3
+201,f44,f44,A1
+201,f44,f 44,A3
+201,f45,f45,A1
+201,f45,f 45,A3
+201,f46,f46,A1
+201,f46,f 46,A3
+201,f47,f47,A1
+201,f47,f 47,A3
+201,f48,f48,A1
+201,f48,f 48,A3
+216,climbRate,climbrate,A1
+216,climbRate,climb rate,A3
+216,Sgz,sgz,A1
+216,curRoll,curroll,A1
+216,curRoll,cur roll,A3
+216,absRoll,absroll,A1
+216,absRoll,abs roll,A3
+216,diffClb,diffclb,A1
+216,diffClb,diff clb,A3
+216,diffRollRate,diffrollrate,A1
+216,diffRollRate,diff roll rate,A3
+216,diffDiffClb,diffdiffclb,A1
+216,diffDiffClb,diff diff clb,A3
+216,SaTime1,satime1,A1
+216,SaTime1,sa time 1,A3
+216,SaTime2,satime2,A1
+216,SaTime2,sa time 2,A3
+216,SaTime3,satime3,A1
+216,SaTime3,sa time 3,A3
+216,SaTime4,satime4,A1
+216,SaTime4,sa time 4,A3
+216,diffSaTime1,diffsatime1,A1
+216,diffSaTime1,diff sa time 1,A3
+216,diffSaTime2,diffsatime2,A1
+216,diffSaTime2,diff sa time 2,A3
+216,diffSaTime3,diffsatime3,A1
+216,diffSaTime3,diff sa time 3,A3
+216,diffSaTime4,diffsatime4,A1
+216,diffSaTime4,diff sa time 4,A3
+216,Sa,sa,A1
+550,col_1,col_1,A1
+550,col_1,col 1,A2
+550,col_2,col_2,A1
+550,col_2,col 2,A2
+550,col_3,col_3,A1
+550,col_3,col 3,A2
+574,P1,p1,A1
+574,P1,p 1,A3
+574,P5p1,p5p1,A1
+574,P5p1,p 5 p 1,A3
+574,P6p2,p6p2,A1
+574,P6p2,p 6 p 2,A3
+574,P11p4,p11p4,A1
+574,P11p4,p 11 p 4,A3
+574,P14p9,p14p9,A1
+574,P14p9,p 14 p 9,A3
+574,P15p1,p15p1,A1
+574,P15p1,p 15 p 1,A3
+574,P15p3,p15p3,A1
+574,P15p3,p 15 p 3,A3
+574,P16p2,p16p2,A1
+574,P16p2,p 16 p 2,A3
+574,P18p2,p18p2,A1
+574,P18p2,p 18 p 2,A3
+574,P27p4,p27p4,A1
+574,P27p4,p 27 p 4,A3
+574,H2p2,h2p2,A1
+574,H2p2,h 2 p 2,A3
+574,H8p2,h8p2,A1
+574,H8p2,h 8 p 2,A3
+574,H10p1,h10p1,A1
+574,H10p1,h 10 p 1,A3
+574,H13p1,h13p1,A1
+574,H13p1,h 13 p 1,A3
+574,H18pA,h18pa,A1
+574,H18pA,h 18 p a,A3
+574,H40p4,h40p4,A1
+574,H40p4,h 40 p 4,A3
+1169,Flight,flight,A1
+1169,Time,time,A1
+1169,Length,length,A1
+1462,V1,v1,A1
+1462,V1,v 1,A3
+1462,V2,v2,A1
+1462,V2,v 2,A3
+1462,V3,v3,A1
+1462,V3,v 3,A3
+1462,V4,v4,A1
+1462,V4,v 4,A3
+4549,NCD_0,ncd_0,A1
+4549,NCD_0,ncd 0,A2
+4549,NCD_1,ncd_1,A1
+4549,NCD_1,ncd 1,A2
+4549,NCD_2,ncd_2,A1
+4549,NCD_2,ncd 2,A2
+4549,NCD_3,ncd_3,A1
+4549,NCD_3,ncd 3,A2
+4549,NCD_4,ncd_4,A1
+4549,NCD_4,ncd 4,A2
+4549,NCD_5,ncd_5,A1
+4549,NCD_5,ncd 5,A2
+4549,NCD_6,ncd_6,A1
+4549,NCD_6,ncd 6,A2
+4549,AI_0,ai_0,A1
+4549,AI_0,ai 0,A2
+4549,AI_1,ai_1,A1
+4549,AI_1,ai 1,A2
+4549,AI_2,ai_2,A1
+4549,AI_2,ai 2,A2
+4549,AI_3,ai_3,A1
+4549,AI_3,ai 3,A2
+4549,AI_4,ai_4,A1
+4549,AI_4,ai 4,A2
+4549,AI_5,ai_5,A1
+4549,AI_5,ai 5,A2
+4549,AI_6,ai_6,A1
+4549,AI_6,ai 6,A2
+4549,ASNA_0,asna_0,A1
+4549,ASNA_0,asna 0,A2
+4549,ASNA_1,asna_1,A1
+4549,ASNA_1,asna 1,A2
+4549,ASNA_2,asna_2,A1
+4549,ASNA_2,asna 2,A2
+4549,ASNA_3,asna_3,A1
+4549,ASNA_3,asna 3,A2
+4549,ASNA_4,asna_4,A1
+4549,ASNA_4,asna 4,A2
+4549,ASNA_5,asna_5,A1
+4549,ASNA_5,asna 5,A2
+4549,ASNA_6,asna_6,A1
+4549,ASNA_6,asna 6,A2
+4549,BL_0,bl_0,A1
+4549,BL_0,bl 0,A2
+4549,BL_1,bl_1,A1
+4549,BL_1,bl 1,A2
+4549,BL_2,bl_2,A1
+4549,BL_2,bl 2,A2
+4549,BL_3,bl_3,A1
+4549,BL_3,bl 3,A2
+4549,BL_4,bl_4,A1
+4549,BL_4,bl 4,A2
+4549,BL_5,bl_5,A1
+4549,BL_5,bl 5,A2
+4549,BL_6,bl_6,A1
+4549,BL_6,bl 6,A2
+4549,NAC_0,nac_0,A1
+4549,NAC_0,nac 0,A2
+4549,NAC_1,nac_1,A1
+4549,NAC_1,nac 1,A2
+4549,NAC_2,nac_2,A1
+4549,NAC_2,nac 2,A2
+4549,NAC_3,nac_3,A1
+4549,NAC_3,nac 3,A2
+4549,NAC_4,nac_4,A1
+4549,NAC_4,nac 4,A2
+4549,NAC_5,nac_5,A1
+4549,NAC_5,nac 5,A2
+4549,NAC_6,nac_6,A1
+4549,NAC_6,nac 6,A2
+4549,ASNAC_0,asnac_0,A1
+4549,ASNAC_0,asnac 0,A2
+4549,ASNAC_1,asnac_1,A1
+4549,ASNAC_1,asnac 1,A2
+4549,ASNAC_2,asnac_2,A1
+4549,ASNAC_2,asnac 2,A2
+4549,ASNAC_3,asnac_3,A1
+4549,ASNAC_3,asnac 3,A2
+4549,ASNAC_4,asnac_4,A1
+4549,ASNAC_4,asnac 4,A2
+4549,ASNAC_5,asnac_5,A1
+4549,ASNAC_5,asnac 5,A2
+4549,ASNAC_6,asnac_6,A1
+4549,ASNAC_6,asnac 6,A2
+4549,CS_0,cs_0,A1
+4549,CS_0,cs 0,A2
+4549,CS_1,cs_1,A1
+4549,CS_1,cs 1,A2
+4549,CS_2,cs_2,A1
+4549,CS_2,cs 2,A2
+4549,CS_3,cs_3,A1
+4549,CS_3,cs 3,A2
+4549,CS_4,cs_4,A1
+4549,CS_4,cs 4,A2
+4549,CS_5,cs_5,A1
+4549,CS_5,cs 5,A2
+4549,CS_6,cs_6,A1
+4549,CS_6,cs 6,A2
+4549,AT_0,at_0,A1
+4549,AT_0,at 0,A2
+4549,AT_1,at_1,A1
+4549,AT_1,at 1,A2
+4549,AT_2,at_2,A1
+4549,AT_2,at 2,A2
+4549,AT_3,at_3,A1
+4549,AT_3,at 3,A2
+4549,AT_4,at_4,A1
+4549,AT_4,at 4,A2
+4549,AT_5,at_5,A1
+4549,AT_5,at 5,A2
+4549,AT_6,at_6,A1
+4549,AT_6,at 6,A2
+4549,NA_0,na_0,A1
+4549,NA_0,na 0,A2
+4549,NA_1,na_1,A1
+4549,NA_1,na 1,A2
+4549,NA_2,na_2,A1
+4549,NA_2,na 2,A2
+4549,NA_3,na_3,A1
+4549,NA_3,na 3,A2
+4549,NA_4,na_4,A1
+4549,NA_4,na 4,A2
+4549,NA_5,na_5,A1
+4549,NA_5,na 5,A2
+4549,NA_6,na_6,A1
+4549,NA_6,na 6,A2
+4549,ADL_0,adl_0,A1
+4549,ADL_0,adl 0,A2
+4549,ADL_1,adl_1,A1
+4549,ADL_1,adl 1,A2
+4549,ADL_2,adl_2,A1
+4549,ADL_2,adl 2,A2
+4549,ADL_3,adl_3,A1
+4549,ADL_3,adl 3,A2
+4549,ADL_4,adl_4,A1
+4549,ADL_4,adl 4,A2
+4549,ADL_5,adl_5,A1
+4549,ADL_5,adl 5,A2
+4549,ADL_6,adl_6,A1
+4549,ADL_6,adl 6,A2
+4549,NAD_0,nad_0,A1
+4549,NAD_0,nad 0,A2
+4549,NAD_1,nad_1,A1
+4549,NAD_1,nad 1,A2
+4549,NAD_2,nad_2,A1
+4549,NAD_2,nad 2,A2
+4549,NAD_3,nad_3,A1
+4549,NAD_3,nad 3,A2
+4549,NAD_4,nad_4,A1
+4549,NAD_4,nad 4,A2
+4549,NAD_5,nad_5,A1
+4549,NAD_5,nad 5,A2
+4549,NAD_6,nad_6,A1
+4549,NAD_6,nad 6,A2
+6332,job_number,job_number,A1
+6332,job_number,job number,A2
+6332,job_number,nominal,A4
+6332,unit_number,unit_number,A1
+6332,unit_number,unit number,A2
+6332,unit_number,nominal,A4
+6332,proof_cut,proof_cut,A1
+6332,proof_cut,proof cut,A2
+6332,proof_cut,numeric,A4
+6332,viscosity,viscosity,A1
+6332,viscosity,numeric,A4
+6332,ink_temperature,ink_temperature,A1
+6332,ink_temperature,ink temperature,A2
+6332,ink_temperature,numeric,A4
+6332,humifity,humifity,A1
+6332,humifity,numeric,A4
+6332,roughness,roughness,A1
+6332,roughness,numeric,A4
+6332,blade_pressure,blade_pressure,A1
+6332,blade_pressure,blade pressure,A2
+6332,blade_pressure,numeric,A4
+6332,varnish_pct,varnish_pct,A1
+6332,varnish_pct,varnish pct,A2
+6332,varnish_pct,numeric,A4
+6332,press_speed,press_speed,A1
+6332,press_speed,press speed,A2
+6332,press_speed,numeric,A4
+6332,ink_pct,ink_pct,A1
+6332,ink_pct,ink pct,A2
+6332,ink_pct,numeric,A4
+6332,solvent_pct,solvent_pct,A1
+6332,solvent_pct,solvent pct,A2
+6332,solvent_pct,numeric,A4
+6332,ESA_Voltage,esa_voltage,A1
+6332,ESA_Voltage,esa voltage,A2
+6332,ESA_Voltage,numeric,A4
+6332,ESA_Amperage,esa_amperage,A1
+6332,ESA_Amperage,esa amperage,A2
+6332,ESA_Amperage,numeric,A4
+6332,wax,wax,A1
+6332,wax,numeric,A4
+6332,hardener,hardener,A1
+6332,hardener,numeric,A4
+6332,roller_durometer,roller_durometer,A1
+6332,roller_durometer,roller durometer,A2
+6332,roller_durometer,numeric,A4
+6332,anode_space_ratio,anode_space_ratio,A1
+6332,anode_space_ratio,anode space ratio,A2
+6332,anode_space_ratio,numeric,A4
+23381,V4,v4,A1
+23381,V4,v 4,A3
+23517,attribute_0,attribute_0,A1
+23517,attribute_0,attribute 0,A2
+23517,attribute_1,attribute_1,A1
+23517,attribute_1,attribute 1,A2
+23517,attribute_2,attribute_2,A1
+23517,attribute_2,attribute 2,A2
+23517,attribute_3,attribute_3,A1
+23517,attribute_3,attribute 3,A2
+23517,attribute_4,attribute_4,A1
+23517,attribute_4,attribute 4,A2
+23517,attribute_5,attribute_5,A1
+23517,attribute_5,attribute 5,A2
+23517,attribute_6,attribute_6,A1
+23517,attribute_6,attribute 6,A2
+23517,attribute_7,attribute_7,A1
+23517,attribute_7,attribute 7,A2
+23517,attribute_8,attribute_8,A1
+23517,attribute_8,attribute 8,A2
+23517,attribute_9,attribute_9,A1
+23517,attribute_9,attribute 9,A2
+23517,attribute_10,attribute_10,A1
+23517,attribute_10,attribute 10,A2
+23517,attribute_11,attribute_11,A1
+23517,attribute_11,attribute 11,A2
+23517,attribute_12,attribute_12,A1
+23517,attribute_12,attribute 12,A2
+23517,attribute_13,attribute_13,A1
+23517,attribute_13,attribute 13,A2
+23517,attribute_14,attribute_14,A1
+23517,attribute_14,attribute 14,A2
+23517,attribute_15,attribute_15,A1
+23517,attribute_15,attribute 15,A2
+23517,attribute_16,attribute_16,A1
+23517,attribute_16,attribute 16,A2
+23517,attribute_17,attribute_17,A1
+23517,attribute_17,attribute 17,A2
+23517,attribute_18,attribute_18,A1
+23517,attribute_18,attribute 18,A2
+23517,attribute_19,attribute_19,A1
+23517,attribute_19,attribute 19,A2
+23517,attribute_20,attribute_20,A1
+23517,attribute_20,attribute 20,A2
+40900,V1,v1,A1
+40900,V1,v 1,A3
+40900,V2,v2,A1
+40900,V2,v 2,A3
+40900,V3,v3,A1
+40900,V3,v 3,A3
+40900,V4,v4,A1
+40900,V4,v 4,A3
+40900,V5,v5,A1
+40900,V5,v 5,A3
+40900,V6,v6,A1
+40900,V6,v 6,A3
+40900,V7,v7,A1
+40900,V7,v 7,A3
+40900,V8,v8,A1
+40900,V8,v 8,A3
+40900,V9,v9,A1
+40900,V9,v 9,A3
+40900,V10,v10,A1
+40900,V10,v 10,A3
+40900,V11,v11,A1
+40900,V11,v 11,A3
+40900,V12,v12,A1
+40900,V12,v 12,A3
+40900,V13,v13,A1
+40900,V13,v 13,A3
+40900,V14,v14,A1
+40900,V14,v 14,A3
+40900,V15,v15,A1
+40900,V15,v 15,A3
+40900,V16,v16,A1
+40900,V16,v 16,A3
+40900,V17,v17,A1
+40900,V17,v 17,A3
+40900,V18,v18,A1
+40900,V18,v 18,A3
+40900,V19,v19,A1
+40900,V19,v 19,A3
+40900,V20,v20,A1
+40900,V20,v 20,A3
+40900,V21,v21,A1
+40900,V21,v 21,A3
+40900,V22,v22,A1
+40900,V22,v 22,A3
+40900,V23,v23,A1
+40900,V23,v 23,A3
+40900,V24,v24,A1
+40900,V24,v 24,A3
+40900,V25,v25,A1
+40900,V25,v 25,A3
+40900,V26,v26,A1
+40900,V26,v 26,A3
+40900,V27,v27,A1
+40900,V27,v 27,A3
+40900,V28,v28,A1
+40900,V28,v 28,A3
+40900,V29,v29,A1
+40900,V29,v 29,A3
+40900,V30,v30,A1
+40900,V30,v 30,A3
+40900,V31,v31,A1
+40900,V31,v 31,A3
+40900,V32,v32,A1
+40900,V32,v 32,A3
+40900,V33,v33,A1
+40900,V33,v 33,A3
+40900,V34,v34,A1
+40900,V34,v 34,A3
+40900,V35,v35,A1
+40900,V35,v 35,A3
+40900,V36,v36,A1
+40900,V36,v 36,A3
+40994,vconst_corr,vconst_corr,A1
+40994,vconst_corr,vconst corr,A2
+40994,vconst_2,vconst_2,A1
+40994,vconst_2,vconst 2,A2
+40994,vconst_3,vconst_3,A1
+40994,vconst_3,vconst 3,A2
+40994,vconst_4,vconst_4,A1
+40994,vconst_4,vconst 4,A2
+40994,vconst_5,vconst_5,A1
+40994,vconst_5,vconst 5,A2
+40994,vconst_7,vconst_7,A1
+40994,vconst_7,vconst 7,A2
+40994,ah_corr,ah_corr,A1
+40994,ah_corr,ah corr,A2
+40994,ah_bolus,ah_bolus,A1
+40994,ah_bolus,ah bolus,A2
+40994,slm_corr,slm_corr,A1
+40994,slm_corr,slm corr,A2
+40994,efficiency_factor,efficiency_factor,A1
+40994,efficiency_factor,efficiency factor,A2
+40994,tidal_mix_max,tidal_mix_max,A1
+40994,tidal_mix_max,tidal mix max,A2
+40994,vertical_decay_scale,vertical_decay_scale,A1
+40994,vertical_decay_scale,vertical decay scale,A2
+40994,convect_corr,convect_corr,A1
+40994,convect_corr,convect corr,A2
+40994,bckgrnd_vdc1,bckgrnd_vdc1,A1
+40994,bckgrnd_vdc1,bckgrnd vdc1,A2
+40994,bckgrnd_vdc1,bckgrnd vdc 1,A3
+40994,bckgrnd_vdc_ban,bckgrnd_vdc_ban,A1
+40994,bckgrnd_vdc_ban,bckgrnd vdc ban,A2
+40994,bckgrnd_vdc_eq,bckgrnd_vdc_eq,A1
+40994,bckgrnd_vdc_eq,bckgrnd vdc eq,A2
+40994,bckgrnd_vdc_psim,bckgrnd_vdc_psim,A1
+40994,bckgrnd_vdc_psim,bckgrnd vdc psim,A2
+40994,Prandtl,prandtl,A1
+41146,V1,v1,A1
+41146,V1,v 1,A3
+41146,V2,v2,A1
+41146,V2,v 2,A3
+41146,V3,v3,A1
+41146,V3,v 3,A3
+41146,V4,v4,A1
+41146,V4,v 4,A3
+41146,V5,v5,A1
+41146,V5,v 5,A3
+41146,V6,v6,A1
+41146,V6,v 6,A3
+41146,V7,v7,A1
+41146,V7,v 7,A3
+41146,V8,v8,A1
+41146,V8,v 8,A3
+41146,V9,v9,A1
+41146,V9,v 9,A3
+41146,V10,v10,A1
+41146,V10,v 10,A3
+41146,V11,v11,A1
+41146,V11,v 11,A3
+41146,V12,v12,A1
+41146,V12,v 12,A3
+41146,V13,v13,A1
+41146,V13,v 13,A3
+41146,V14,v14,A1
+41146,V14,v 14,A3
+41146,V15,v15,A1
+41146,V15,v 15,A3
+41146,V16,v16,A1
+41146,V16,v 16,A3
+41146,V17,v17,A1
+41146,V17,v 17,A3
+41146,V18,v18,A1
+41146,V18,v 18,A3
+41146,V19,v19,A1
+41146,V19,v 19,A3
+41146,V20,v20,A1
+41146,V20,v 20,A3
+41147,V1,v1,A1
+41147,V1,v 1,A3
+41147,V2,v2,A1
+41147,V2,v 2,A3
+41147,V3,v3,A1
+41147,V3,v 3,A3
+41147,V4,v4,A1
+41147,V4,v 4,A3
+41147,V5,v5,A1
+41147,V5,v 5,A3
+41147,V6,v6,A1
+41147,V6,v 6,A3
+41147,V7,v7,A1
+41147,V7,v 7,A3
+41147,V8,v8,A1
+41147,V8,v 8,A3
+41147,V9,v9,A1
+41147,V9,v 9,A3
+41147,V10,v10,A1
+41147,V10,v 10,A3
+41147,V11,v11,A1
+41147,V11,v 11,A3
+41147,V12,v12,A1
+41147,V12,v 12,A3
+41147,V13,v13,A1
+41147,V13,v 13,A3
+41147,V40,v40,A1
+41147,V40,v 40,A3
+41147,V42,v42,A1
+41147,V42,v 42,A3
+41147,V43,v43,A1
+41147,V43,v 43,A3
+41147,V50,v50,A1
+41147,V50,v 50,A3
+41147,V51,v51,A1
+41147,V51,v 51,A3
+41147,V52,v52,A1
+41147,V52,v 52,A3
+41147,V53,v53,A1
+41147,V53,v 53,A3
+41147,V59,v59,A1
+41147,V59,v 59,A3
+41147,V64,v64,A1
+41147,V64,v 64,A3
+41147,V67,v67,A1
+41147,V67,v 67,A3
+41147,V69,v69,A1
+41147,V69,v 69,A3
+41147,V72,v72,A1
+41147,V72,v 72,A3
+41147,V75,v75,A1
+41147,V75,v 75,A3
+41150,ParticleID_0,particleid_0,A1
+41150,ParticleID_0,particleid 0,A2
+41150,ParticleID_0,particle id 0,A3
+41150,ParticleID_1,particleid_1,A1
+41150,ParticleID_1,particleid 1,A2
+41150,ParticleID_1,particle id 1,A3
+41150,ParticleID_2,particleid_2,A1
+41150,ParticleID_2,particleid 2,A2
+41150,ParticleID_2,particle id 2,A3
+41150,ParticleID_3,particleid_3,A1
+41150,ParticleID_3,particleid 3,A2
+41150,ParticleID_3,particle id 3,A3
+41150,ParticleID_4,particleid_4,A1
+41150,ParticleID_4,particleid 4,A2
+41150,ParticleID_4,particle id 4,A3
+41150,ParticleID_5,particleid_5,A1
+41150,ParticleID_5,particleid 5,A2
+41150,ParticleID_5,particle id 5,A3
+41150,ParticleID_6,particleid_6,A1
+41150,ParticleID_6,particleid 6,A2
+41150,ParticleID_6,particle id 6,A3
+41150,ParticleID_7,particleid_7,A1
+41150,ParticleID_7,particleid 7,A2
+41150,ParticleID_7,particle id 7,A3
+41150,ParticleID_8,particleid_8,A1
+41150,ParticleID_8,particleid 8,A2
+41150,ParticleID_8,particle id 8,A3
+41150,ParticleID_9,particleid_9,A1
+41150,ParticleID_9,particleid 9,A2
+41150,ParticleID_9,particle id 9,A3
+41150,ParticleID_10,particleid_10,A1
+41150,ParticleID_10,particleid 10,A2
+41150,ParticleID_10,particle id 10,A3
+41150,ParticleID_11,particleid_11,A1
+41150,ParticleID_11,particleid 11,A2
+41150,ParticleID_11,particle id 11,A3
+41150,ParticleID_12,particleid_12,A1
+41150,ParticleID_12,particleid 12,A2
+41150,ParticleID_12,particle id 12,A3
+41150,ParticleID_13,particleid_13,A1
+41150,ParticleID_13,particleid 13,A2
+41150,ParticleID_13,particle id 13,A3
+41150,ParticleID_14,particleid_14,A1
+41150,ParticleID_14,particleid 14,A2
+41150,ParticleID_14,particle id 14,A3
+41150,ParticleID_15,particleid_15,A1
+41150,ParticleID_15,particleid 15,A2
+41150,ParticleID_15,particle id 15,A3
+41150,ParticleID_16,particleid_16,A1
+41150,ParticleID_16,particleid 16,A2
+41150,ParticleID_16,particle id 16,A3
+41150,ParticleID_17,particleid_17,A1
+41150,ParticleID_17,particleid 17,A2
+41150,ParticleID_17,particle id 17,A3
+41150,ParticleID_18,particleid_18,A1
+41150,ParticleID_18,particleid 18,A2
+41150,ParticleID_18,particle id 18,A3
+41150,ParticleID_19,particleid_19,A1
+41150,ParticleID_19,particleid 19,A2
+41150,ParticleID_19,particle id 19,A3
+41150,ParticleID_20,particleid_20,A1
+41150,ParticleID_20,particleid 20,A2
+41150,ParticleID_20,particle id 20,A3
+41150,ParticleID_21,particleid_21,A1
+41150,ParticleID_21,particleid 21,A2
+41150,ParticleID_21,particle id 21,A3
+41150,ParticleID_22,particleid_22,A1
+41150,ParticleID_22,particleid 22,A2
+41150,ParticleID_22,particle id 22,A3
+41150,ParticleID_23,particleid_23,A1
+41150,ParticleID_23,particleid 23,A2
+41150,ParticleID_23,particle id 23,A3
+41150,ParticleID_24,particleid_24,A1
+41150,ParticleID_24,particleid 24,A2
+41150,ParticleID_24,particle id 24,A3
+41150,ParticleID_25,particleid_25,A1
+41150,ParticleID_25,particleid 25,A2
+41150,ParticleID_25,particle id 25,A3
+41150,ParticleID_26,particleid_26,A1
+41150,ParticleID_26,particleid 26,A2
+41150,ParticleID_26,particle id 26,A3
+41150,ParticleID_27,particleid_27,A1
+41150,ParticleID_27,particleid 27,A2
+41150,ParticleID_27,particle id 27,A3
+41150,ParticleID_28,particleid_28,A1
+41150,ParticleID_28,particleid 28,A2
+41150,ParticleID_28,particle id 28,A3
+41150,ParticleID_29,particleid_29,A1
+41150,ParticleID_29,particleid 29,A2
+41150,ParticleID_29,particle id 29,A3
+41150,ParticleID_30,particleid_30,A1
+41150,ParticleID_30,particleid 30,A2
+41150,ParticleID_30,particle id 30,A3
+41150,ParticleID_31,particleid_31,A1
+41150,ParticleID_31,particleid 31,A2
+41150,ParticleID_31,particle id 31,A3
+41150,ParticleID_32,particleid_32,A1
+41150,ParticleID_32,particleid 32,A2
+41150,ParticleID_32,particle id 32,A3
+41150,ParticleID_33,particleid_33,A1
+41150,ParticleID_33,particleid 33,A2
+41150,ParticleID_33,particle id 33,A3
+41150,ParticleID_34,particleid_34,A1
+41150,ParticleID_34,particleid 34,A2
+41150,ParticleID_34,particle id 34,A3
+41150,ParticleID_35,particleid_35,A1
+41150,ParticleID_35,particleid 35,A2
+41150,ParticleID_35,particle id 35,A3
+41150,ParticleID_36,particleid_36,A1
+41150,ParticleID_36,particleid 36,A2
+41150,ParticleID_36,particle id 36,A3
+41150,ParticleID_37,particleid_37,A1
+41150,ParticleID_37,particleid 37,A2
+41150,ParticleID_37,particle id 37,A3
+41150,ParticleID_38,particleid_38,A1
+41150,ParticleID_38,particleid 38,A2
+41150,ParticleID_38,particle id 38,A3
+41150,ParticleID_39,particleid_39,A1
+41150,ParticleID_39,particleid 39,A2
+41150,ParticleID_39,particle id 39,A3
+41150,ParticleID_40,particleid_40,A1
+41150,ParticleID_40,particleid 40,A2
+41150,ParticleID_40,particle id 40,A3
+41150,ParticleID_41,particleid_41,A1
+41150,ParticleID_41,particleid 41,A2
+41150,ParticleID_41,particle id 41,A3
+41150,ParticleID_42,particleid_42,A1
+41150,ParticleID_42,particleid 42,A2
+41150,ParticleID_42,particle id 42,A3
+41150,ParticleID_43,particleid_43,A1
+41150,ParticleID_43,particleid 43,A2
+41150,ParticleID_43,particle id 43,A3
+41150,ParticleID_44,particleid_44,A1
+41150,ParticleID_44,particleid 44,A2
+41150,ParticleID_44,particle id 44,A3
+41150,ParticleID_45,particleid_45,A1
+41150,ParticleID_45,particleid 45,A2
+41150,ParticleID_45,particle id 45,A3
+41150,ParticleID_46,particleid_46,A1
+41150,ParticleID_46,particleid 46,A2
+41150,ParticleID_46,particle id 46,A3
+41150,ParticleID_47,particleid_47,A1
+41150,ParticleID_47,particleid 47,A2
+41150,ParticleID_47,particle id 47,A3
+41150,ParticleID_48,particleid_48,A1
+41150,ParticleID_48,particleid 48,A2
+41150,ParticleID_48,particle id 48,A3
+41150,ParticleID_49,particleid_49,A1
+41150,ParticleID_49,particleid 49,A2
+41150,ParticleID_49,particle id 49,A3
+41156,V1,v1,A1
+41156,V1,v 1,A3
+41156,V2,v2,A1
+41156,V2,v 2,A3
+41156,V3,v3,A1
+41156,V3,v 3,A3
+41156,V4,v4,A1
+41156,V4,v 4,A3
+41156,V5,v5,A1
+41156,V5,v 5,A3
+41156,V6,v6,A1
+41156,V6,v 6,A3
+41156,V7,v7,A1
+41156,V7,v 7,A3
+41156,V8,v8,A1
+41156,V8,v 8,A3
+41156,V9,v9,A1
+41156,V9,v 9,A3
+41156,V10,v10,A1
+41156,V10,v 10,A3
+41156,V11,v11,A1
+41156,V11,v 11,A3
+41156,V12,v12,A1
+41156,V12,v 12,A3
+41156,V13,v13,A1
+41156,V13,v 13,A3
+41156,V14,v14,A1
+41156,V14,v 14,A3
+41156,V15,v15,A1
+41156,V15,v 15,A3
+41156,V16,v16,A1
+41156,V16,v 16,A3
+41156,V17,v17,A1
+41156,V17,v 17,A3
+41156,V18,v18,A1
+41156,V18,v 18,A3
+41156,V19,v19,A1
+41156,V19,v 19,A3
+41156,V20,v20,A1
+41156,V20,v 20,A3
+41156,V21,v21,A1
+41156,V21,v 21,A3
+41156,V22,v22,A1
+41156,V22,v 22,A3
+41156,V23,v23,A1
+41156,V23,v 23,A3
+41156,V24,v24,A1
+41156,V24,v 24,A3
+41156,V25,v25,A1
+41156,V25,v 25,A3
+41156,V26,v26,A1
+41156,V26,v 26,A3
+41156,V27,v27,A1
+41156,V27,v 27,A3
+41156,V28,v28,A1
+41156,V28,v 28,A3
+41156,V29,v29,A1
+41156,V29,v 29,A3
+41156,V30,v30,A1
+41156,V30,v 30,A3
+41156,V31,v31,A1
+41156,V31,v 31,A3
+41156,V32,v32,A1
+41156,V32,v 32,A3
+41156,V33,v33,A1
+41156,V33,v 33,A3
+41156,V34,v34,A1
+41156,V34,v 34,A3
+41156,V35,v35,A1
+41156,V35,v 35,A3
+41156,V36,v36,A1
+41156,V36,v 36,A3
+41156,V37,v37,A1
+41156,V37,v 37,A3
+41156,V38,v38,A1
+41156,V38,v 38,A3
+41156,V39,v39,A1
+41156,V39,v 39,A3
+41156,V40,v40,A1
+41156,V40,v 40,A3
+41156,V41,v41,A1
+41156,V41,v 41,A3
+41156,V42,v42,A1
+41156,V42,v 42,A3
+41156,V43,v43,A1
+41156,V43,v 43,A3
+41156,V44,v44,A1
+41156,V44,v 44,A3
+41156,V45,v45,A1
+41156,V45,v 45,A3
+41156,V46,v46,A1
+41156,V46,v 46,A3
+41156,V47,v47,A1
+41156,V47,v 47,A3
+41156,V48,v48,A1
+41156,V48,v 48,A3
+41162,PurchDate,purchdate,A1
+41162,PurchDate,purch date,A3
+41162,VehYear,vehyear,A1
+41162,VehYear,veh year,A3
+41162,VehicleAge,vehicleage,A1
+41162,VehicleAge,vehicle age,A3
+41162,VehOdo,vehodo,A1
+41162,VehOdo,veh odo,A3
+41162,MMRAcquisitionAuctionAveragePrice,mmracquisitionauctionaverageprice,A1
+41162,MMRAcquisitionAuctionAveragePrice,mmracquisition auction average price,A3
+41162,MMRAcquisitionAuctionCleanPrice,mmracquisitionauctioncleanprice,A1
+41162,MMRAcquisitionAuctionCleanPrice,mmracquisition auction clean price,A3
+41162,MMRAcquisitionRetailAveragePrice,mmracquisitionretailaverageprice,A1
+41162,MMRAcquisitionRetailAveragePrice,mmracquisition retail average price,A3
+41162,MMRAcquisitonRetailCleanPrice,mmracquisitonretailcleanprice,A1
+41162,MMRAcquisitonRetailCleanPrice,mmracquisiton retail clean price,A3
+41162,MMRCurrentAuctionAveragePrice,mmrcurrentauctionaverageprice,A1
+41162,MMRCurrentAuctionAveragePrice,mmrcurrent auction average price,A3
+41162,MMRCurrentAuctionCleanPrice,mmrcurrentauctioncleanprice,A1
+41162,MMRCurrentAuctionCleanPrice,mmrcurrent auction clean price,A3
+41162,MMRCurrentRetailAveragePrice,mmrcurrentretailaverageprice,A1
+41162,MMRCurrentRetailAveragePrice,mmrcurrent retail average price,A3
+41162,MMRCurrentRetailCleanPrice,mmrcurrentretailcleanprice,A1
+41162,MMRCurrentRetailCleanPrice,mmrcurrent retail clean price,A3
+41162,VehBCost,vehbcost,A1
+41162,VehBCost,veh bcost,A3
+41162,WarrantyCost,warrantycost,A1
+41162,WarrantyCost,warranty cost,A3
+41540,Occupation,occupation,A1
+41540,Marital_Status,marital_status,A1
+41540,Marital_Status,marital status,A2
+41540,Product_Category_1,product_category_1,A1
+41540,Product_Category_1,product category 1,A2
+41540,Product_Category_2,product_category_2,A1
+41540,Product_Category_2,product category 2,A2
+41540,Product_Category_3,product_category_3,A1
+41540,Product_Category_3,product category 3,A2
+42705,3,030-05318-5_10,A4
+42705,10,10,A1
+42705,11,11,A1
+42705,12,12,A1
+42705,13,13,A1
+42705,14,14,A1
+42705,15,15,A1
+42705,16,16,A1
+42705,17,17,A1
+42705,18,18,A1
+42705,19,19,A1
+42705,20,20,A1
+42705,20,02-2016,A4
+42705,21,21,A1
+42705,22,22,A1
+42705,23,23,A1
+42705,24,24,A1
+42705,25,25,A1
+42705,26,26,A1
+42705,27,27,A1
+42705,28,28,A1
+42705,29,29,A1
+42705,30,30,A1
+42705,31,31,A1
+42705,32,32,A1
+42705,33,33,A1
+42705,34,34,A1
+42705,35,35,A1
+42705,36,36,A1
+42705,37,37,A1
+42705,38,38,A1
+42705,39,39,A1
+42705,40,40,A1
+42705,41,41,A1
+42705,42,42,A1
+42705,43,43,A1
+42705,44,44,A1
+42705,45,45,A1
+42705,46,46,A1
+42705,47,47,A1
+42705,48,48,A1
+42705,49,49,A1
+42705,50,50,A1
+42705,51,51,A1
+42705,52,52,A1
+42705,53,53,A1
+42705,54,54,A1
+42705,55,55,A1
+42705,56,56,A1
+42705,57,57,A1
+42705,58,58,A1
+42705,59,59,A1
+42705,60,60,A1
+42705,61,61,A1
+42705,62,62,A1
+42705,63,63,A1
+42705,64,64,A1
+42705,65,65,A1
+42705,66,66,A1
+42705,67,67,A1
+42705,68,68,A1
+42705,69,69,A1
+42705,70,70,A1
+42705,71,71,A1
+42705,72,72,A1
+42705,73,73,A1
+42705,74,74,A1
+42705,75,75,A1
+42705,76,76,A1
+42705,77,77,A1
+42705,78,78,A1
+42705,79,79,A1
+42705,80,80,A1
+42705,81,81,A1
+42705,82,82,A1
+42705,83,83,A1
+42705,84,84,A1
+42705,85,85,A1
+42705,86,86,A1
+42705,87,87,A1
+42705,88,88,A1
+42705,89,89,A1
+42705,90,90,A1
+42705,91,91,A1
+42705,92,92,A1
+42705,93,93,A1
+42705,94,94,A1
+42705,95,95,A1
+42705,96,96,A1
+42705,97,97,A1
+42705,98,98,A1
+42705,99,99,A1
+42705,100,100,A1
+42724,timedelta,timedelta,A1
+42724,timedelta,days between the article publication and the dataset,A4
+42724,n_tokens_title,n_tokens_title,A1
+42724,n_tokens_title,n tokens title,A2
+42724,n_tokens_title,number of words in the title,A4
+42724,n_tokens_content,n_tokens_content,A1
+42724,n_tokens_content,n tokens content,A2
+42724,n_tokens_content,number of words in the content,A4
+42724,n_unique_tokens,n_unique_tokens,A1
+42724,n_unique_tokens,n unique tokens,A2
+42724,n_unique_tokens,rate of unique words in the content,A4
+42724,n_non_stop_words,n_non_stop_words,A1
+42724,n_non_stop_words,n non stop words,A2
+42724,n_non_stop_words,rate of non-stop words in the content,A4
+42724,n_non_stop_unique_tokens,n_non_stop_unique_tokens,A1
+42724,n_non_stop_unique_tokens,n non stop unique tokens,A2
+42724,n_non_stop_unique_tokens,rate of unique non-stop words in the content,A4
+42724,num_hrefs,num_hrefs,A1
+42724,num_hrefs,num hrefs,A2
+42724,num_hrefs,number of links,A4
+42724,num_self_hrefs,num_self_hrefs,A1
+42724,num_self_hrefs,num self hrefs,A2
+42724,num_self_hrefs,number of links to other articles published by,A4
+42724,num_imgs,num_imgs,A1
+42724,num_imgs,num imgs,A2
+42724,num_imgs,number of images,A4
+42724,num_videos,num_videos,A1
+42724,num_videos,num videos,A2
+42724,num_videos,number of videos,A4
+42724,average_token_length,average_token_length,A1
+42724,average_token_length,average token length,A2
+42724,average_token_length,average length of the words in the content,A4
+42724,num_keywords,num_keywords,A1
+42724,num_keywords,num keywords,A2
+42724,num_keywords,number of keywords in the metadata,A4
+42724,data_channel_is_lifestyle,data_channel_is_lifestyle,A1
+42724,data_channel_is_lifestyle,data channel is lifestyle,A2
+42724,data_channel_is_lifestyle,is data channel 'lifestyle'?,A4
+42724,data_channel_is_entertainment,data_channel_is_entertainment,A1
+42724,data_channel_is_entertainment,data channel is entertainment,A2
+42724,data_channel_is_entertainment,is data channel 'entertainment'?,A4
+42724,data_channel_is_bus,data_channel_is_bus,A1
+42724,data_channel_is_bus,data channel is bus,A2
+42724,data_channel_is_bus,is data channel 'business'?,A4
+42724,data_channel_is_socmed,data_channel_is_socmed,A1
+42724,data_channel_is_socmed,data channel is socmed,A2
+42724,data_channel_is_socmed,is data channel 'social media'?,A4
+42724,data_channel_is_tech,data_channel_is_tech,A1
+42724,data_channel_is_tech,data channel is tech,A2
+42724,data_channel_is_tech,is data channel 'tech'?,A4
+42724,data_channel_is_world,data_channel_is_world,A1
+42724,data_channel_is_world,data channel is world,A2
+42724,data_channel_is_world,is data channel 'world'?,A4
+42724,kw_min_min,kw_min_min,A1
+42724,kw_min_min,kw min min,A2
+42724,kw_min_min,worst keyword,A4
+42724,kw_max_min,kw_max_min,A1
+42724,kw_max_min,kw max min,A2
+42724,kw_max_min,worst keyword,A4
+42724,kw_avg_min,kw_avg_min,A1
+42724,kw_avg_min,kw avg min,A2
+42724,kw_avg_min,worst keyword,A4
+42724,kw_min_max,kw_min_max,A1
+42724,kw_min_max,kw min max,A2
+42724,kw_min_max,best keyword,A4
+42724,kw_max_max,kw_max_max,A1
+42724,kw_max_max,kw max max,A2
+42724,kw_max_max,best keyword,A4
+42724,kw_avg_max,kw_avg_max,A1
+42724,kw_avg_max,kw avg max,A2
+42724,kw_avg_max,best keyword,A4
+42724,kw_min_avg,kw_min_avg,A1
+42724,kw_min_avg,kw min avg,A2
+42724,kw_min_avg,avg,A4
+42724,kw_max_avg,kw_max_avg,A1
+42724,kw_max_avg,kw max avg,A2
+42724,kw_max_avg,avg,A4
+42724,kw_avg_avg,kw_avg_avg,A1
+42724,kw_avg_avg,kw avg avg,A2
+42724,kw_avg_avg,avg,A4
+42724,self_reference_min_shares,self_reference_min_shares,A1
+42724,self_reference_min_shares,self reference min shares,A2
+42724,self_reference_min_shares,min,A4
+42724,self_reference_max_shares,self_reference_max_shares,A1
+42724,self_reference_max_shares,self reference max shares,A2
+42724,self_reference_max_shares,max,A4
+42724,self_reference_avg_sharess,self_reference_avg_sharess,A1
+42724,self_reference_avg_sharess,self reference avg sharess,A2
+42724,self_reference_avg_sharess,avg,A4
+42724,weekday_is_monday,weekday_is_monday,A1
+42724,weekday_is_monday,weekday is monday,A2
+42724,weekday_is_monday,was the article published on a monday?,A4
+42724,weekday_is_tuesday,weekday_is_tuesday,A1
+42724,weekday_is_tuesday,weekday is tuesday,A2
+42724,weekday_is_tuesday,was the article published on a tuesday?,A4
+42724,weekday_is_wednesday,weekday_is_wednesday,A1
+42724,weekday_is_wednesday,weekday is wednesday,A2
+42724,weekday_is_wednesday,was the article published on a wednesday?,A4
+42724,weekday_is_thursday,weekday_is_thursday,A1
+42724,weekday_is_thursday,weekday is thursday,A2
+42724,weekday_is_thursday,was the article published on a thursday?,A4
+42724,weekday_is_friday,weekday_is_friday,A1
+42724,weekday_is_friday,weekday is friday,A2
+42724,weekday_is_friday,was the article published on a friday?,A4
+42724,weekday_is_saturday,weekday_is_saturday,A1
+42724,weekday_is_saturday,weekday is saturday,A2
+42724,weekday_is_saturday,was the article published on a saturday?,A4
+42724,weekday_is_sunday,weekday_is_sunday,A1
+42724,weekday_is_sunday,weekday is sunday,A2
+42724,weekday_is_sunday,was the article published on a sunday?,A4
+42724,is_weekend,is_weekend,A1
+42724,is_weekend,is weekend,A2
+42724,is_weekend,was the article published on the weekend?,A4
+42724,LDA_00,lda_00,A1
+42724,LDA_00,lda 00,A2
+42724,LDA_00,closeness to lda topic 0,A4
+42724,LDA_01,lda_01,A1
+42724,LDA_01,lda 01,A2
+42724,LDA_01,closeness to lda topic 1,A4
+42724,LDA_02,lda_02,A1
+42724,LDA_02,lda 02,A2
+42724,LDA_02,closeness to lda topic 2,A4
+42724,LDA_03,lda_03,A1
+42724,LDA_03,lda 03,A2
+42724,LDA_03,closeness to lda topic 3,A4
+42724,LDA_04,lda_04,A1
+42724,LDA_04,lda 04,A2
+42724,LDA_04,closeness to lda topic 4,A4
+42724,global_subjectivity,global_subjectivity,A1
+42724,global_subjectivity,global subjectivity,A2
+42724,global_subjectivity,text subjectivity,A4
+42724,global_sentiment_polarity,global_sentiment_polarity,A1
+42724,global_sentiment_polarity,global sentiment polarity,A2
+42724,global_sentiment_polarity,text sentiment polarity,A4
+42724,global_rate_positive_words,global_rate_positive_words,A1
+42724,global_rate_positive_words,global rate positive words,A2
+42724,global_rate_positive_words,rate of positive words in the content,A4
+42724,global_rate_negative_words,global_rate_negative_words,A1
+42724,global_rate_negative_words,global rate negative words,A2
+42724,global_rate_negative_words,rate of negative words in the content,A4
+42724,rate_positive_words,rate_positive_words,A1
+42724,rate_positive_words,rate positive words,A2
+42724,rate_positive_words,rate of positive words in the content,A4
+42724,rate_positive_words,rate of positive words among non-neutral tokens,A4
+42724,rate_negative_words,rate_negative_words,A1
+42724,rate_negative_words,rate negative words,A2
+42724,rate_negative_words,rate of negative words in the content,A4
+42724,rate_negative_words,rate of negative words among non-neutral tokens,A4
+42724,avg_positive_polarity,avg_positive_polarity,A1
+42724,avg_positive_polarity,avg positive polarity,A2
+42724,avg_positive_polarity,avg,A4
+42724,min_positive_polarity,min_positive_polarity,A1
+42724,min_positive_polarity,min positive polarity,A2
+42724,min_positive_polarity,min,A4
+42724,max_positive_polarity,max_positive_polarity,A1
+42724,max_positive_polarity,max positive polarity,A2
+42724,max_positive_polarity,max,A4
+42724,avg_negative_polarity,avg_negative_polarity,A1
+42724,avg_negative_polarity,avg negative polarity,A2
+42724,avg_negative_polarity,avg,A4
+42724,min_negative_polarity,min_negative_polarity,A1
+42724,min_negative_polarity,min negative polarity,A2
+42724,min_negative_polarity,min,A4
+42724,max_negative_polarity,max_negative_polarity,A1
+42724,max_negative_polarity,max negative polarity,A2
+42724,max_negative_polarity,max,A4
+42724,title_subjectivity,title_subjectivity,A1
+42724,title_subjectivity,title subjectivity,A2
+42724,title_subjectivity,absolute subjectivity level,A4
+42724,title_sentiment_polarity,title_sentiment_polarity,A1
+42724,title_sentiment_polarity,title sentiment polarity,A2
+42724,title_sentiment_polarity,title polarity,A4
+42724,title_sentiment_polarity,absolute polarity level,A4
+42724,abs_title_subjectivity,abs_title_subjectivity,A1
+42724,abs_title_subjectivity,abs title subjectivity,A2
+42724,abs_title_subjectivity,absolute subjectivity level,A4
+42724,abs_title_sentiment_polarity,abs_title_sentiment_polarity,A1
+42724,abs_title_sentiment_polarity,abs title sentiment polarity,A2
+42724,abs_title_sentiment_polarity,absolute polarity level,A4
+42728,Month,month,A1
+42728,DayofMonth,dayofmonth,A1
+42728,DayofMonth,dayof month,A3
+42728,DayOfWeek,dayofweek,A1
+42728,DayOfWeek,day of week,A3
+42728,CRSDepTime,crsdeptime,A1
+42728,CRSDepTime,crsdep time,A3
+42728,CRSArrTime,crsarrtime,A1
+42728,CRSArrTime,crsarr time,A3
+42728,Distance,distance,A1
+42729,passenger_count,passenger_count,A1
+42729,passenger_count,passenger count,A2
+42729,tolls_amount,tolls_amount,A1
+42729,tolls_amount,tolls amount,A2
+42729,total_amount,total_amount,A1
+42729,total_amount,total amount,A2
+42729,lpep_pickup_datetime_day,lpep_pickup_datetime_day,A1
+42729,lpep_pickup_datetime_day,lpep pickup datetime day,A2
+42729,lpep_pickup_datetime_hour,lpep_pickup_datetime_hour,A1
+42729,lpep_pickup_datetime_hour,lpep pickup datetime hour,A2
+42729,lpep_pickup_datetime_minute,lpep_pickup_datetime_minute,A1
+42729,lpep_pickup_datetime_minute,lpep pickup datetime minute,A2
+42729,lpep_dropoff_datetime_day,lpep_dropoff_datetime_day,A1
+42729,lpep_dropoff_datetime_day,lpep dropoff datetime day,A2
+42729,lpep_dropoff_datetime_hour,lpep_dropoff_datetime_hour,A1
+42729,lpep_dropoff_datetime_hour,lpep dropoff datetime hour,A2
+42729,lpep_dropoff_datetime_minute,lpep_dropoff_datetime_minute,A1
+42729,lpep_dropoff_datetime_minute,lpep dropoff datetime minute,A2
+42732,Hour,hour,A1
+42733,impression,impression,A1
+42733,url_hash,url_hash,A1
+42733,url_hash,url hash,A2
+42733,depth,depth,A1
+42733,position,position,A1
+42733,query_id,query_id,A1
+42733,query_id,query id,A2
+42742,ps_ind_01,ps_ind_01,A1
+42742,ps_ind_01,ps ind 01,A2
+42742,ps_ind_03,ps_ind_03,A1
+42742,ps_ind_03,ps ind 03,A2
+42742,ps_ind_14,ps_ind_14,A1
+42742,ps_ind_14,ps ind 14,A2
+42742,ps_ind_15,ps_ind_15,A1
+42742,ps_ind_15,ps ind 15,A2
+42742,ps_reg_01,ps_reg_01,A1
+42742,ps_reg_01,ps reg 01,A2
+42742,ps_reg_02,ps_reg_02,A1
+42742,ps_reg_02,ps reg 02,A2
+42742,ps_reg_03,ps_reg_03,A1
+42742,ps_reg_03,ps reg 03,A2
+42742,ps_car_11,ps_car_11,A1
+42742,ps_car_11,ps car 11,A2
+42742,ps_car_12,ps_car_12,A1
+42742,ps_car_12,ps car 12,A2
+42742,ps_car_13,ps_car_13,A1
+42742,ps_car_13,ps car 13,A2
+42742,ps_car_14,ps_car_14,A1
+42742,ps_car_14,ps car 14,A2
+42742,ps_car_15,ps_car_15,A1
+42742,ps_car_15,ps car 15,A2
+42742,ps_calc_01,ps_calc_01,A1
+42742,ps_calc_01,ps calc 01,A2
+42742,ps_calc_02,ps_calc_02,A1
+42742,ps_calc_02,ps calc 02,A2
+42742,ps_calc_03,ps_calc_03,A1
+42742,ps_calc_03,ps calc 03,A2
+42742,ps_calc_04,ps_calc_04,A1
+42742,ps_calc_04,ps calc 04,A2
+42742,ps_calc_05,ps_calc_05,A1
+42742,ps_calc_05,ps calc 05,A2
+42742,ps_calc_06,ps_calc_06,A1
+42742,ps_calc_06,ps calc 06,A2
+42742,ps_calc_07,ps_calc_07,A1
+42742,ps_calc_07,ps calc 07,A2
+42742,ps_calc_08,ps_calc_08,A1
+42742,ps_calc_08,ps calc 08,A2
+42742,ps_calc_09,ps_calc_09,A1
+42742,ps_calc_09,ps calc 09,A2
+42742,ps_calc_10,ps_calc_10,A1
+42742,ps_calc_10,ps calc 10,A2
+42742,ps_calc_11,ps_calc_11,A1
+42742,ps_calc_11,ps calc 11,A2
+42742,ps_calc_12,ps_calc_12,A1
+42742,ps_calc_12,ps calc 12,A2
+42742,ps_calc_13,ps_calc_13,A1
+42742,ps_calc_13,ps calc 13,A2
+42742,ps_calc_14,ps_calc_14,A1
+42742,ps_calc_14,ps calc 14,A2
+42769,lepton_pT,lepton_pt,A1
+42769,lepton_pT,lepton pt,A2
+42769,lepton_pT,lepton p t,A3
+42769,lepton_eta,lepton_eta,A1
+42769,lepton_eta,lepton eta,A2
+42769,lepton_phi,lepton_phi,A1
+42769,lepton_phi,lepton phi,A2
+42769,missing_energy_magnitude,missing_energy_magnitude,A1
+42769,missing_energy_magnitude,missing energy magnitude,A2
+42769,missing_energy_phi,missing_energy_phi,A1
+42769,missing_energy_phi,missing energy phi,A2
+42769,jet_1_pt,jet_1_pt,A1
+42769,jet_1_pt,jet 1 pt,A2
+42769,jet_1_eta,jet_1_eta,A1
+42769,jet_1_eta,jet 1 eta,A2
+42769,jet_1_phi,jet_1_phi,A1
+42769,jet_1_phi,jet 1 phi,A2
+42769,jet_1_b-tag,jet_1_b-tag,A1
+42769,jet_1_b-tag,jet 1 b tag,A2
+42769,jet_2_pt,jet_2_pt,A1
+42769,jet_2_pt,jet 2 pt,A2
+42769,jet_2_eta,jet_2_eta,A1
+42769,jet_2_eta,jet 2 eta,A2
+42769,jet_2_phi,jet_2_phi,A1
+42769,jet_2_phi,jet 2 phi,A2
+42769,jet_2_b-tag,jet_2_b-tag,A1
+42769,jet_2_b-tag,jet 2 b tag,A2
+42769,jet_3_pt,jet_3_pt,A1
+42769,jet_3_pt,jet 3 pt,A2
+42769,jet_3_eta,jet_3_eta,A1
+42769,jet_3_eta,jet 3 eta,A2
+42769,jet_3_phi,jet_3_phi,A1
+42769,jet_3_phi,jet 3 phi,A2
+42769,jet_3_b-tag,jet_3_b-tag,A1
+42769,jet_3_b-tag,jet 3 b tag,A2
+42769,jet_4_pt,jet_4_pt,A1
+42769,jet_4_pt,jet 4 pt,A2
+42769,jet_4_eta,jet_4_eta,A1
+42769,jet_4_eta,jet 4 eta,A2
+42769,jet_4_phi,jet_4_phi,A1
+42769,jet_4_phi,jet 4 phi,A2
+42769,jet_4_b-tag,jet_4_b-tag,A1
+42769,jet_4_b-tag,jet 4 b tag,A2
+42769,m_jj,m_jj,A1
+42769,m_jj,m jj,A2
+42769,m_jjj,m_jjj,A1
+42769,m_jjj,m jjj,A2
+42769,m_lv,m_lv,A1
+42769,m_lv,m lv,A2
+42769,m_jlv,m_jlv,A1
+42769,m_jlv,m jlv,A2
+42769,m_bb,m_bb,A1
+42769,m_bb,m bb,A2
+42769,m_wbb,m_wbb,A1
+42769,m_wbb,m wbb,A2
+42769,m_wwbb,m_wwbb,A1
+42769,m_wwbb,m wwbb,A2
+44966,evolution,evolution,A1
+44966,evolution,1 = decay,A4
+44966,area_largest,area_largest,A1
+44966,area_largest,area largest,A2
+44967,age,age,A1
+44967,age,numeric: from 15 to 22,A4
+44967,Medu,medu,A1
+44967,Fedu,fedu,A1
+44967,traveltime,traveltime,A1
+44967,studytime,studytime,A1
+44967,failures,failures,A1
+44967,failures,numeric: n if 1<=n<3,A4
+44967,famrel,famrel,A1
+44967,freetime,freetime,A1
+44967,goout,goout,A1
+44967,Dalc,dalc,A1
+44967,Walc,walc,A1
+44967,health,health,A1
+44967,absences,absences,A1
+44967,absences,numeric,A4
+44987,counts_for_sons_first_occupation,counts_for_sons_first_occupation,A1
+44987,counts_for_sons_first_occupation,counts for sons first occupation,A2
+46910,age,age,A1
+46910,balance,balance,A1
+46910,campaign,campaign,A1
+46910,pdays,pdays,A1
+46910,previous,previous,A1
+46911,credit_score,credit_score,A1
+46911,credit_score,credit score,A2
+46911,age,age,A1
+46911,tenure,tenure,A1
+46911,balance,balance,A1
+46911,products_number,products_number,A1
+46911,products_number,products number,A2
+46911,estimated_salary,estimated_salary,A1
+46911,estimated_salary,estimated salary,A2
+46913,MonthsSinceLastDonation,monthssincelastdonation,A1
+46913,MonthsSinceLastDonation,months since last donation,A3
+46913,NumberOfDonations,numberofdonations,A1
+46913,NumberOfDonations,number of donations,A3
+46913,TotalBloodDonated,totalblooddonated,A1
+46913,TotalBloodDonated,total blood donated,A3
+46913,MonthsSinceFirstDonation,monthssincefirstdonation,A1
+46913,MonthsSinceFirstDonation,months since first donation,A3
+46915,account_length,account_length,A1
+46915,account_length,account length,A2
+46915,number_vmail_messages,number_vmail_messages,A1
+46915,number_vmail_messages,number vmail messages,A2
+46915,total_day_minutes,total_day_minutes,A1
+46915,total_day_minutes,total day minutes,A2
+46915,total_day_calls,total_day_calls,A1
+46915,total_day_calls,total day calls,A2
+46915,total_day_charge,total_day_charge,A1
+46915,total_day_charge,total day charge,A2
+46915,total_eve_minutes,total_eve_minutes,A1
+46915,total_eve_minutes,total eve minutes,A2
+46915,total_eve_calls,total_eve_calls,A1
+46915,total_eve_calls,total eve calls,A2
+46915,total_eve_charge,total_eve_charge,A1
+46915,total_eve_charge,total eve charge,A2
+46915,total_night_minutes,total_night_minutes,A1
+46915,total_night_minutes,total night minutes,A2
+46915,total_night_calls,total_night_calls,A1
+46915,total_night_calls,total night calls,A2
+46915,total_night_charge,total_night_charge,A1
+46915,total_night_charge,total night charge,A2
+46915,total_intl_minutes,total_intl_minutes,A1
+46915,total_intl_minutes,total intl minutes,A2
+46915,total_intl_calls,total_intl_calls,A1
+46915,total_intl_calls,total intl calls,A2
+46915,total_intl_charge,total_intl_charge,A1
+46915,total_intl_charge,total intl charge,A2
+46915,number_customer_service_calls,number_customer_service_calls,A1
+46915,number_customer_service_calls,number customer service calls,A2
+46916,numberOfHouses,numberofhouses,A1
+46916,numberOfHouses,number of houses,A3
+46916,avgSizeHousehold,avgsizehousehold,A1
+46916,avgSizeHousehold,avg size household,A3
+46916,protestant,protestant,A1
+46916,otherReligion,otherreligion,A1
+46916,otherReligion,other religion,A3
+46916,noReligion,noreligion,A1
+46916,noReligion,no religion,A3
+46916,married,married,A1
+46916,livingTogether,livingtogether,A1
+46916,livingTogether,living together,A3
+46916,otherRelation,otherrelation,A1
+46916,otherRelation,other relation,A3
+46916,singles,singles,A1
+46916,householdWithoutChildren,householdwithoutchildren,A1
+46916,householdWithoutChildren,household without children,A3
+46916,householdWithChildren,householdwithchildren,A1
+46916,householdWithChildren,household with children,A3
+46916,highLevelEducation,highleveleducation,A1
+46916,highLevelEducation,high level education,A3
+46916,mediumLevelEducation,mediumleveleducation,A1
+46916,mediumLevelEducation,medium level education,A3
+46916,lowerLevelEducation,lowerleveleducation,A1
+46916,lowerLevelEducation,lower level education,A3
+46916,highStatus,highstatus,A1
+46916,highStatus,high status,A3
+46916,entrepreneur,entrepreneur,A1
+46916,farmer,farmer,A1
+46916,middleManagement,middlemanagement,A1
+46916,middleManagement,middle management,A3
+46916,skilledLabourers,skilledlabourers,A1
+46916,skilledLabourers,skilled labourers,A3
+46916,unskilledLabourers,unskilledlabourers,A1
+46916,unskilledLabourers,unskilled labourers,A3
+46916,socialClassA,socialclassa,A1
+46916,socialClassA,social class a,A3
+46916,socialClassB1,socialclassb1,A1
+46916,socialClassB1,social class b 1,A3
+46916,socialClassB2,socialclassb2,A1
+46916,socialClassB2,social class b 2,A3
+46916,socialClassC,socialclassc,A1
+46916,socialClassC,social class c,A3
+46916,socialClassD,socialclassd,A1
+46916,socialClassD,social class d,A3
+46916,rentedHouse,rentedhouse,A1
+46916,rentedHouse,rented house,A3
+46916,homeOwners,homeowners,A1
+46916,homeOwners,home owners,A3
+46916,oneCar,onecar,A1
+46916,oneCar,one car,A3
+46916,twoCars,twocars,A1
+46916,twoCars,two cars,A3
+46916,noCar,nocar,A1
+46916,noCar,no car,A3
+46916,nationalHealthService,nationalhealthservice,A1
+46916,nationalHealthService,national health service,A3
+46916,privateHealthInsurance,privatehealthinsurance,A1
+46916,privateHealthInsurance,private health insurance,A3
+46916,incomeLessThan30k,incomelessthan30k,A1
+46916,incomeLessThan30k,income less than 30 k,A3
+46916,income30To45k,income30to45k,A1
+46916,income30To45k,income 30 to 45 k,A3
+46916,income45To75k,income45to75k,A1
+46916,income45To75k,income 45 to 75 k,A3
+46916,income75To122k,income75to122k,A1
+46916,income75To122k,income 75 to 122 k,A3
+46916,incomeAbove123k,incomeabove123k,A1
+46916,incomeAbove123k,income above 123 k,A3
+46916,averageIncome,averageincome,A1
+46916,averageIncome,average income,A3
+46916,purchasingPowerClass,purchasingpowerclass,A1
+46916,purchasingPowerClass,purchasing power class,A3
+46916,contributionThirdPartyInsuranceFirms,contributionthirdpartyinsurancefirms,A1
+46916,contributionThirdPartyInsuranceFirms,contribution third party insurance firms,A3
+46916,contributionThirdPartyInsuranceAgriculture,contributionthirdpartyinsuranceagriculture,A1
+46916,contributionThirdPartyInsuranceAgriculture,contribution third party insurance agriculture,A3
+46916,contributionCarPolicies,contributioncarpolicies,A1
+46916,contributionCarPolicies,contribution car policies,A3
+46916,contributionDeliveryVanPolicies,contributiondeliveryvanpolicies,A1
+46916,contributionDeliveryVanPolicies,contribution delivery van policies,A3
+46916,contributionMotorcycleScooterPolicies,contributionmotorcyclescooterpolicies,A1
+46916,contributionMotorcycleScooterPolicies,contribution motorcycle scooter policies,A3
+46916,contributionLorryPolicies,contributionlorrypolicies,A1
+46916,contributionLorryPolicies,contribution lorry policies,A3
+46916,contributionTrailerPolicies,contributiontrailerpolicies,A1
+46916,contributionTrailerPolicies,contribution trailer policies,A3
+46916,contributionTractorPolicies,contributiontractorpolicies,A1
+46916,contributionTractorPolicies,contribution tractor policies,A3
+46916,contributionAgriculturalMachinesPolicies,contributionagriculturalmachinespolicies,A1
+46916,contributionAgriculturalMachinesPolicies,contribution agricultural machines policies,A3
+46916,contributionMopedPolicies,contributionmopedpolicies,A1
+46916,contributionMopedPolicies,contribution moped policies,A3
+46916,contributionLifeInsurances,contributionlifeinsurances,A1
+46916,contributionLifeInsurances,contribution life insurances,A3
+46916,contributionPrivateAccidentInsurancePolicies,contributionprivateaccidentinsurancepolicies,A1
+46916,contributionPrivateAccidentInsurancePolicies,contribution private accident insurance policies,A3
+46916,contributionFamilyAccidentsInsurancePolicies,contributionfamilyaccidentsinsurancepolicies,A1
+46916,contributionFamilyAccidentsInsurancePolicies,contribution family accidents insurance policies,A3
+46916,contributionDisabilityInsurancePolicies,contributiondisabilityinsurancepolicies,A1
+46916,contributionDisabilityInsurancePolicies,contribution disability insurance policies,A3
+46916,contributionFirePolicies,contributionfirepolicies,A1
+46916,contributionFirePolicies,contribution fire policies,A3
+46916,contributionSurfboardPolicies,contributionsurfboardpolicies,A1
+46916,contributionSurfboardPolicies,contribution surfboard policies,A3
+46916,contributionBoatPolicies,contributionboatpolicies,A1
+46916,contributionBoatPolicies,contribution boat policies,A3
+46916,contributionBicyclePolicies,contributionbicyclepolicies,A1
+46916,contributionBicyclePolicies,contribution bicycle policies,A3
+46916,contributionPropertyInsurancePolicies,contributionpropertyinsurancepolicies,A1
+46916,contributionPropertyInsurancePolicies,contribution property insurance policies,A3
+46916,contributionSocialSecurityInsurancePolicies,contributionsocialsecurityinsurancepolicies,A1
+46916,contributionSocialSecurityInsurancePolicies,contribution social security insurance policies,A3
+46916,numberOfPrivateThirdPartyInsurance,numberofprivatethirdpartyinsurance,A1
+46916,numberOfPrivateThirdPartyInsurance,number of private third party insurance,A3
+46916,numberOfThirdPartyInsuranceFirms,numberofthirdpartyinsurancefirms,A1
+46916,numberOfThirdPartyInsuranceFirms,number of third party insurance firms,A3
+46916,numberOfThirdPartyInsuranceAgriculture,numberofthirdpartyinsuranceagriculture,A1
+46916,numberOfThirdPartyInsuranceAgriculture,number of third party insurance agriculture,A3
+46916,numberOfCarPolicies,numberofcarpolicies,A1
+46916,numberOfCarPolicies,number of car policies,A3
+46916,numberOfDeliveryVanPolicies,numberofdeliveryvanpolicies,A1
+46916,numberOfDeliveryVanPolicies,number of delivery van policies,A3
+46916,numberOfMotorcycleScooterPolicies,numberofmotorcyclescooterpolicies,A1
+46916,numberOfMotorcycleScooterPolicies,number of motorcycle scooter policies,A3
+46916,numberOfLorryPolicies,numberoflorrypolicies,A1
+46916,numberOfLorryPolicies,number of lorry policies,A3
+46916,numberOfTrailerPolicies,numberoftrailerpolicies,A1
+46916,numberOfTrailerPolicies,number of trailer policies,A3
+46916,numberOfTractorPolicies,numberoftractorpolicies,A1
+46916,numberOfTractorPolicies,number of tractor policies,A3
+46916,numberOfAgriculturalMachinesPolicies,numberofagriculturalmachinespolicies,A1
+46916,numberOfAgriculturalMachinesPolicies,number of agricultural machines policies,A3
+46916,numberOfMopedPolicies,numberofmopedpolicies,A1
+46916,numberOfMopedPolicies,number of moped policies,A3
+46916,numberOfLifeInsurances,numberoflifeinsurances,A1
+46916,numberOfLifeInsurances,number of life insurances,A3
+46916,numberOfPrivateAccidentInsurancePolicies,numberofprivateaccidentinsurancepolicies,A1
+46916,numberOfPrivateAccidentInsurancePolicies,number of private accident insurance policies,A3
+46916,numberOfFamilyAccidentsInsurancePolicies,numberoffamilyaccidentsinsurancepolicies,A1
+46916,numberOfFamilyAccidentsInsurancePolicies,number of family accidents insurance policies,A3
+46916,numberOfDisabilityInsurancePolicies,numberofdisabilityinsurancepolicies,A1
+46916,numberOfDisabilityInsurancePolicies,number of disability insurance policies,A3
+46916,numberOfFirePolicies,numberoffirepolicies,A1
+46916,numberOfFirePolicies,number of fire policies,A3
+46916,numberOfSurfboardPolicies,numberofsurfboardpolicies,A1
+46916,numberOfSurfboardPolicies,number of surfboard policies,A3
+46916,numberOfBoatPolicies,numberofboatpolicies,A1
+46916,numberOfBoatPolicies,number of boat policies,A3
+46916,numberOfBicyclePolicies,numberofbicyclepolicies,A1
+46916,numberOfBicyclePolicies,number of bicycle policies,A3
+46916,numberOfPropertyInsurancePolicies,numberofpropertyinsurancepolicies,A1
+46916,numberOfPropertyInsurancePolicies,number of property insurance policies,A3
+46916,numberOfSocialSecurityInsurancePolicies,numberofsocialsecurityinsurancepolicies,A1
+46916,numberOfSocialSecurityInsurancePolicies,number of social security insurance policies,A3
+46924,Customer_care_calls,customer_care_calls,A1
+46924,Customer_care_calls,customer care calls,A2
+46924,Customer_rating,customer_rating,A1
+46924,Customer_rating,customer rating,A2
+46924,Cost_of_the_Product,cost_of_the_product,A1
+46924,Cost_of_the_Product,cost of the product,A2
+46924,Prior_purchases,prior_purchases,A1
+46924,Prior_purchases,prior purchases,A2
+46924,Discount_offered,discount_offered,A1
+46924,Discount_offered,discount offered,A2
+46924,Weight_in_gms,weight_in_gms,A1
+46924,Weight_in_gms,weight in gms,A2
+46927,months_as_member,months_as_member,A1
+46927,months_as_member,months as member,A2
+46927,weight,weight,A1
+46927,days_before,days_before,A1
+46927,days_before,days before,A2
+46930,s12,s12,A1
+46930,s12,s 12,A3
+46930,s13,s13,A1
+46930,s13,s 13,A3
+46930,s14,s14,A1
+46930,s14,s 14,A3
+46930,s15,s15,A1
+46930,s15,s 15,A3
+46930,s16,s16,A1
+46930,s16,s 16,A3
+46930,s21,s21,A1
+46930,s21,s 21,A3
+46930,s23,s23,A1
+46930,s23,s 23,A3
+46930,s24,s24,A1
+46930,s24,s 24,A3
+46930,s25,s25,A1
+46930,s25,s 25,A3
+46930,s26,s26,A1
+46930,s26,s 26,A3
+46930,s31,s31,A1
+46930,s31,s 31,A3
+46930,s32,s32,A1
+46930,s32,s 32,A3
+46930,s34,s34,A1
+46930,s34,s 34,A3
+46930,s35,s35,A1
+46930,s35,s 35,A3
+46930,s36,s36,A1
+46930,s36,s 36,A3
+46930,s41,s41,A1
+46930,s41,s 41,A3
+46930,s42,s42,A1
+46930,s42,s 42,A3
+46930,s43,s43,A1
+46930,s43,s 43,A3
+46930,s45,s45,A1
+46930,s45,s 45,A3
+46930,s46,s46,A1
+46930,s46,s 46,A3
+46930,s51,s51,A1
+46930,s51,s 51,A3
+46930,s52,s52,A1
+46930,s52,s 52,A3
+46930,s53,s53,A1
+46930,s53,s 53,A3
+46930,s54,s54,A1
+46930,s54,s 54,A3
+46930,s56,s56,A1
+46930,s56,s 56,A3
+46930,s61,s61,A1
+46930,s61,s 61,A3
+46930,s62,s62,A1
+46930,s62,s 62,A3
+46930,s63,s63,A1
+46930,s63,s 63,A3
+46930,s64,s64,A1
+46930,s64,s 64,A3
+46930,s65,s65,A1
+46930,s65,s 65,A3
+46935,city_development_index,city_development_index,A1
+46935,city_development_index,city development index,A2
+46935,training_hours,training_hours,A1
+46935,training_hours,training hours,A2
+46937,temperature,temperature,A1
+46937,time,time,A1
+46938,month,month,A1
+46938,credit_amount,credit_amount,A1
+46938,credit_amount,credit amount,A2
+46938,credit_term,credit_term,A1
+46938,credit_term,credit term,A2
+46938,age,age,A1
+46938,income,income,A1
+46947,Administrative,administrative,A1
+46947,Administrative_Duration,administrative_duration,A1
+46947,Administrative_Duration,administrative duration,A2
+46947,Informational,informational,A1
+46947,Informational_Duration,informational_duration,A1
+46947,Informational_Duration,informational duration,A2
+46947,ProductRelated,productrelated,A1
+46947,ProductRelated,product related,A3
+46947,ProductRelated_Duration,productrelated_duration,A1
+46947,ProductRelated_Duration,productrelated duration,A2
+46947,ProductRelated_Duration,product related duration,A3
+46947,BounceRates,bouncerates,A1
+46947,BounceRates,bounce rates,A3
+46947,ExitRates,exitrates,A1
+46947,ExitRates,exit rates,A3
+46947,PageValues,pagevalues,A1
+46947,PageValues,page values,A3
+46947,SpecialDay,specialday,A1
+46947,SpecialDay,special day,A3
+46952,Laplace_Leading_Eigenvalue,laplace_leading_eigenvalue,A1
+46952,Laplace_Leading_Eigenvalue,laplace leading eigenvalue,A2
+46952,Weighted_Balaban_Index_Barysz_Matrix,weighted_balaban_index_barysz_matrix,A1
+46952,Weighted_Balaban_Index_Barysz_Matrix,weighted balaban index barysz matrix,A2
+46952,Num_Heavy_Atoms,num_heavy_atoms,A1
+46952,Num_Heavy_Atoms,num heavy atoms,A2
+46952,Freq_NN_At_Dist1,freq_nn_at_dist1,A1
+46952,Freq_NN_At_Dist1,freq nn at dist1,A2
+46952,Freq_NN_At_Dist1,freq nn at dist 1,A3
+46952,Freq_CN_At_Dist4,freq_cn_at_dist4,A1
+46952,Freq_CN_At_Dist4,freq cn at dist4,A2
+46952,Freq_CN_At_Dist4,freq cn at dist 4,A3
+46952,Num_ssssC_Atoms,num_ssssc_atoms,A1
+46952,Num_ssssC_Atoms,num ssssc atoms,A2
+46952,Num_ssssC_Atoms,num ssss c atoms,A3
+46952,Num_Substituted_BenzeneC,num_substituted_benzenec,A1
+46952,Num_Substituted_BenzeneC,num substituted benzenec,A2
+46952,Num_Substituted_BenzeneC,num substituted benzene c,A3
+46952,Percentage_C_Atoms,percentage_c_atoms,A1
+46952,Percentage_C_Atoms,percentage c atoms,A2
+46952,Num_Terminal_PrimaryC,num_terminal_primaryc,A1
+46952,Num_Terminal_PrimaryC,num terminal primaryc,A2
+46952,Num_Terminal_PrimaryC,num terminal primary c,A3
+46952,Num_Oxygen_Atoms,num_oxygen_atoms,A1
+46952,Num_Oxygen_Atoms,num oxygen atoms,A2
+46952,Freq_CN_At_Dist3,freq_cn_at_dist3,A1
+46952,Freq_CN_At_Dist3,freq cn at dist3,A2
+46952,Freq_CN_At_Dist3,freq cn at dist 3,A3
+46952,Sum_dssC_EStates,sum_dssc_estates,A1
+46952,Sum_dssC_EStates,sum dssc estates,A2
+46952,Sum_dssC_EStates,sum dss c estates,A3
+46952,Weighted_HyperWiener_Index_Burden_Matrix,weighted_hyperwiener_index_burden_matrix,A1
+46952,Weighted_HyperWiener_Index_Burden_Matrix,weighted hyperwiener index burden matrix,A2
+46952,Weighted_HyperWiener_Index_Burden_Matrix,weighted hyper wiener index burden matrix,A3
+46952,Lopping_Centric_Index,lopping_centric_index,A1
+46952,Lopping_Centric_Index,lopping centric index,A2
+46952,Laplace_Spectral_Moment6,laplace_spectral_moment6,A1
+46952,Laplace_Spectral_Moment6,laplace spectral moment6,A2
+46952,Laplace_Spectral_Moment6,laplace spectral moment 6,A3
+46952,Freq_CO_At_Dist3,freq_co_at_dist3,A1
+46952,Freq_CO_At_Dist3,freq co at dist3,A2
+46952,Freq_CO_At_Dist3,freq co at dist 3,A3
+46952,Mean_Sanderson_Electronegativity,mean_sanderson_electronegativity,A1
+46952,Mean_Sanderson_Electronegativity,mean sanderson electronegativity,A2
+46952,Mean_Ionization_Potential,mean_ionization_potential,A1
+46952,Mean_Ionization_Potential,mean ionization potential,A2
+46952,Num_N_Hydrazine,num_n_hydrazine,A1
+46952,Num_N_Hydrazine,num n hydrazine,A2
+46952,Num_Aromatic_Nitro_Groups,num_aromatic_nitro_groups,A1
+46952,Num_Aromatic_Nitro_Groups,num aromatic nitro groups,A2
+46952,Num_CRX3,num_crx3,A1
+46952,Num_CRX3,num crx3,A2
+46952,Num_CRX3,num crx 3,A3
+46952,Weighted_Normalized_SpectralPositiveSum_Burden_Matrix,weighted_normalized_spectralpositivesum_burden_matrix,A1
+46952,Weighted_Normalized_SpectralPositiveSum_Burden_Matrix,weighted normalized spectralpositivesum burden matrix,A2
+46952,Weighted_Normalized_SpectralPositiveSum_Burden_Matrix,weighted normalized spectral positive sum burden matrix,A3
+46952,Num_Circuits,num_circuits,A1
+46952,Num_Circuits,num circuits,A2
+46952,Adjacency_LeadingEigenvalue,adjacency_leadingeigenvalue,A1
+46952,Adjacency_LeadingEigenvalue,adjacency leadingeigenvalue,A2
+46952,Adjacency_LeadingEigenvalue,adjacency leading eigenvalue,A3
+46952,Intrinsic_State_Pseudoconnectivity,intrinsic_state_pseudoconnectivity,A1
+46952,Intrinsic_State_Pseudoconnectivity,intrinsic state pseudoconnectivity,A2
+46952,Sum_dO_EStates,sum_do_estates,A1
+46952,Sum_dO_EStates,sum do estates,A2
+46952,Sum_dO_EStates,sum d o estates,A3
+46952,Laplace_MoharIndex2,laplace_moharindex2,A1
+46952,Laplace_MoharIndex2,laplace moharindex2,A2
+46952,Laplace_MoharIndex2,laplace mohar index 2,A3
+46952,Num_RingTertiaryC,num_ringtertiaryc,A1
+46952,Num_RingTertiaryC,num ringtertiaryc,A2
+46952,Num_RingTertiaryC,num ring tertiary c,A3
+46952,Freq_CN_At_Dist2,freq_cn_at_dist2,A1
+46952,Freq_CN_At_Dist2,freq cn at dist2,A2
+46952,Freq_CN_At_Dist2,freq cn at dist 2,A3
+46952,Num_HBond_Donors_Atoms,num_hbond_donors_atoms,A1
+46952,Num_HBond_Donors_Atoms,num hbond donors atoms,A2
+46952,Weighted_LeadingEigenvalue_Burden_Matrix,weighted_leadingeigenvalue_burden_matrix,A1
+46952,Weighted_LeadingEigenvalue_Burden_Matrix,weighted leadingeigenvalue burden matrix,A2
+46952,Weighted_LeadingEigenvalue_Burden_Matrix,weighted leading eigenvalue burden matrix,A3
+46952,Intrinsic_State_Pseudoconnectivity_SAvg,intrinsic_state_pseudoconnectivity_savg,A1
+46952,Intrinsic_State_Pseudoconnectivity_SAvg,intrinsic state pseudoconnectivity savg,A2
+46952,Num_Nitrogen_Atoms,num_nitrogen_atoms,A1
+46952,Num_Nitrogen_Atoms,num nitrogen atoms,A2
+46952,Weighted_SpectralMoment6_Burden_Matrix,weighted_spectralmoment6_burden_matrix,A1
+46952,Weighted_SpectralMoment6_Burden_Matrix,weighted spectralmoment6 burden matrix,A2
+46952,Weighted_SpectralMoment6_Burden_Matrix,weighted spectral moment 6 burden matrix,A3
+46952,Num_Esters,num_esters,A1
+46952,Num_Esters,num esters,A2
+46952,Num_Halogen_Atoms,num_halogen_atoms,A1
+46952,Num_Halogen_Atoms,num halogen atoms,A2

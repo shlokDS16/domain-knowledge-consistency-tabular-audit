@@ -1,0 +1,19 @@
+{
+ "figure": "paper/c02_kbs/figures/repair_tradeoff.pdf",
+ "script": "analysis/revamp/figures/fig_repair_tradeoff.py",
+ "script_md5": "651819c019061428d1dece29aa09a877",
+ "inputs": {
+  "runs/C02-am11-overlay/secondary.json": "75f43439f1ccb1a6dfef0fe89af9ae3f",
+  "runs/C02-am13-e4/e4_multiples.csv": "0a1220b161a4b15292a770beb19605f2",
+  "runs/C02-am14-e4-gpu/e4_multiples_gpu.csv": "f916f10fe452e44634b6d5e61e657ce7"
+ },
+ "stratum": "B>=128",
+ "outputs": {
+  "pdf": "74653a88292a7518c6b2cdd1db5f1774",
+  "png": "40e33aa178a051946f1c1d3a24ab3cb5"
+ },
+ "values": {
+  "values_per_table.csv": "884926dbf5a4c7109440543c4c19a40a",
+  "values_per_arm.csv": "e1d0eeacccfd26e9d837194c415542fb"
+ }
+}

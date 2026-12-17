@@ -1,0 +1,27 @@
+{
+ "rows": [],
+ "note": "A2-nest is defined for tables with exactly k = 2 constrained features (S2)",
+ "device": "cuda",
+ "features": [
+  "A51",
+  "A52",
+  "A53",
+  "A54"
+ ],
+ "K": 16,
+ "flat_floor_used": 1.2228596385568828e-05,
+ "exec_s": 5.0067901611328125e-06,
+ "peak_uss_gb": 0.0,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 2.3077471256256104,
+ "unit": "UCI-304__s0__a2_nest",
+ "table": "UCI-304",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "a2_nest"
+}

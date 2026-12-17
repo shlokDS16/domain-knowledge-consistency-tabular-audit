@@ -1,0 +1,184 @@
+{
+ "graph": "CONF_PLAN_v4 6.5.2: H1-H3 1/4 each, 1/3 to each other primary and to H4b; H4b 1/4, 1 to H4a; H4a 0, 1/2 to H4c, 1/6 to each of H1-H3; H4c 0, 1/3 to each of H1-H3",
+ "min_level_over_720_orders": {
+  "H1": {
+   "min_weight": 0.25,
+   "min_level": 0.0125
+  },
+  "H2": {
+   "min_weight": 0.25,
+   "min_level": 0.0125
+  },
+  "H3": {
+   "min_weight": 0.25,
+   "min_level": 0.0125
+  },
+  "H4b": {
+   "min_weight": 0.25,
+   "min_level": 0.0125
+  },
+  "H4a": {
+   "min_weight": 0.25,
+   "min_level": 0.0125
+  },
+  "H4c": {
+   "min_weight": 0.125,
+   "min_level": 0.00625
+  }
+ },
+ "h4a_weight_needed_for_h4c_level_ge_2pow_minus7": 0.3333333333333333,
+ "attainability": {
+  "6": {
+   "min_p_one_sided": 0.015625,
+   "reaches_0_0125": false,
+   "reaches_0_00625": false
+  },
+  "7": {
+   "min_p_one_sided": 0.0078125,
+   "reaches_0_0125": true,
+   "reaches_0_00625": false
+  },
+  "8": {
+   "min_p_one_sided": 0.00390625,
+   "reaches_0_0125": true,
+   "reaches_0_00625": true
+  },
+  "12": {
+   "min_p_one_sided": 0.000244140625,
+   "reaches_0_0125": true,
+   "reaches_0_00625": true
+  },
+  "16": {
+   "min_p_one_sided": 1.52587890625e-05,
+   "reaches_0_0125": true,
+   "reaches_0_00625": true
+  },
+  "20": {
+   "min_p_one_sided": 9.5367431640625e-07,
+   "reaches_0_0125": true,
+   "reaches_0_00625": true
+  }
+ },
+ "fwer_cells_n": 94,
+ "fwer_draws_per_cell": 40000,
+ "fwer_max_cell": {
+  "true_nulls": [
+   "H2",
+   "H3",
+   "H4c"
+  ],
+  "dependence": "independent",
+  "fwer": 0.051925
+ },
+ "fwer_max_cell_repeat": {
+  "draws": 400000,
+  "fwer": 0.04915,
+  "se": 0.0003418123662918005
+ },
+ "fwer_global_null_independent": 0.050975,
+ "fwer_global_null_independent_400k": 0.0489125,
+ "fwer_global_null_exact_independent": 0.049070288085937275,
+ "fwer_top10": [
+  {
+   "true_nulls": [
+    "H2",
+    "H3",
+    "H4c"
+   ],
+   "dependence": "independent",
+   "fwer": 0.051925
+  },
+  {
+   "true_nulls": [
+    "H4c"
+   ],
+   "dependence": "independent",
+   "fwer": 0.051775
+  },
+  {
+   "true_nulls": [
+    "H4a",
+    "H4b"
+   ],
+   "dependence": "comonotone",
+   "fwer": 0.05165
+  },
+  {
+   "true_nulls": [
+    "H4a"
+   ],
+   "dependence": "comonotone",
+   "fwer": 0.05135
+  },
+  {
+   "true_nulls": [
+    "H1",
+    "H2"
+   ],
+   "dependence": "independent",
+   "fwer": 0.051275
+  },
+  {
+   "true_nulls": [
+    "H1",
+    "H2",
+    "H3",
+    "H4a",
+    "H4b",
+    "H4c"
+   ],
+   "dependence": "independent",
+   "fwer": 0.050975
+  },
+  {
+   "true_nulls": [
+    "H3",
+    "H4c"
+   ],
+   "dependence": "independent",
+   "fwer": 0.0509
+  },
+  {
+   "true_nulls": [
+    "H2",
+    "H3",
+    "H4a",
+    "H4b",
+    "H4c"
+   ],
+   "dependence": "independent",
+   "fwer": 0.0509
+  },
+  {
+   "true_nulls": [
+    "H2"
+   ],
+   "dependence": "comonotone",
+   "fwer": 0.050775
+  },
+  {
+   "true_nulls": [
+    "H1",
+    "H4a",
+    "H4b",
+    "H4c"
+   ],
+   "dependence": "independent",
+   "fwer": 0.05075
+  }
+ ],
+ "mc_se_per_cell_at_0_05": 0.0010897247358851684,
+ "self_test": [
+  "children not rejectable without H4b",
+  "H4c not rejectable without H4a",
+  "H4a at 0.0125 after H4b alone (whole weight)",
+  "H4c at 0.00625 after H4b, H4a alone",
+  "initial level 0.0125",
+  "H4b at 0.05 after H1-H3",
+  "return: H3 last after H1, H2, H4b, H4a rejected holds level 0.0350",
+  "v3 graph, same case: H3 holds level 0.0295",
+  "parking: H3 last with H4a unrejected holds level 0.0250",
+  "v3 graph, same case: H3 holds level 0.0250"
+ ],
+ "note": "false nulls p = 1e-12; true nulls uniform (independent) or all equal (comonotone); nested p4a >= p4b when both nulls are true; H4c p uniform when its null is true (boundary of the intersection-union null)"
+}

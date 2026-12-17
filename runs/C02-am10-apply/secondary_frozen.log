@@ -1,0 +1,38 @@
+# C02 main study: secondary and exploratory quantities
+
+Script analysis/revamp/main/analyze_secondary.py. Every item is exploratory or secondary (estimation only; no Holm slot, no verdict word). Plan references are lines of research/revamp/topic/C02_HELDOUT_PLAN.md. Exact Hodges-Lehmann intervals; F8 missing-arm drops are listed beside each item. Tier B is the 15 evaluable tables (DV-TB2: 44, 44992 excluded from the design, not missing-arm drops).
+
+Provenance (AM-10): run runs/C02-main; E7 file runs\C02-main\results\SIM__s0__e7_sim.json; AM-11 (D0029): only the requested seeds are averaged.
+
+## Tier B exploratory estimates (15 evaluable tables, seed 0)
+Label: exploratory. Plan: C02_HELDOUT_PLAN.md s5 line 182; s10.5 line 295; s10.20 item 5 (line 380); DV-TB2.
+Note: Signs of tier B are not verified. VPR is the engine's own per-arm value (A1 and A3 flat sets are not recomputed on a common floor, unlike tier A). No p-value, no verdict word. Excluded by DV-TB2: 44, 44992.
+
+- H1-analogue VPR(A1), count above 0.05:
+  HL 0.2594 [0.0989, 0.4078] (exact coverage 95.1%), m=14, above 0.05 on 10, above/below 0: 10/4; dropped (F8): 38
+- VPR(A3):
+  HL 0.1659 [0.1004, 0.2267] (exact coverage 95.1%), m=14, above 0.05 on 11, above/below 0: 11/3; dropped (F8): 38
+- H1c-analogue VPR(A1)-VPR(A3):
+  HL 0.0972 [-0.0402, 0.2229] (exact coverage 95.1%), m=14, above/below 0: 9/4
+- H2b-analogue log(L_A2 / min(L_A4, L_A6, L_A17)):
+  HL -0.0328 [-0.2011, 0.0617] (exact coverage 95.1%), m=14, above/below 0: 3/11; dropped (F8): 46920
+- E2 price Pi of A2 against A1:
+  HL 0.0219 [-0.0012, 0.2127] (exact coverage 95.1%), m=14, above/below 0: 8/6; dropped (F8): 46920
+
+## H2a: A5 (LightGBM + grid PAVA) against A4 (native LightGBM), log loss ratio
+Label: exploratory. Plan: C02_HELDOUT_PLAN.md s4 line 163, s2 / s10.1.
+Note: No Holm slot since the OI-022 merge. Conditions are the plan's arithmetic checks, not a verdict.
+
+- d = mean over seeds of log(L_A5 / L_A4), one-sided exact p of d < 0 (unadjusted):
+  HL 0.0121 [0.0022, 0.0431] (exact coverage 95.8%), m=12, exact p=1 (unadjusted), above/below 0: 12/0, seed SD 0.0140; cond_hl_lt_0_and_p_lt_0.05=False, cond_hl_gt_0.01_and_lo_gt_0=True; dropped (F8): 196, 46950
+- E1 table VPR of A5 (seed 0):
+  HL 0.0492 [0.0116, 0.0952] (exact coverage 95.1%), m=14, above/below 0: 10/0
+- E1 table VPR of A4 (seed 0):
+  HL 0.0000 [0.0000, 0.0000] (exact coverage 95.1%), m=14, above/below 0: 0/0
+
+## Distillation factorial: HDI, S, D1, gain, constraint prices
+Label: exploratory. Plan: C02_HELDOUT_PLAN.md s3 line 144; s4 lines 167 and 172; s10.1; s10.8 (line 316).
+Note: HDI is estimation only (K2, s10.1): no p-value and no Holm slot. R0 and R1 are hold-out tuned (s10.8), not A3 and A4. Table value = mean over 3 seeds (seed 0 for the ablation).
+
+- HDI: I = [log L(A22) - log L(A21)] - [log L(R1) - log L(R0)] (T1,T0,R1,R0), no p-value (estimation only):
+  HL 0.0036 [-0.0040, 0.0236] (exact coverage 95.2%), m=13, above/below 0: 8/5, seed SD 0.0162; cond_hl_g

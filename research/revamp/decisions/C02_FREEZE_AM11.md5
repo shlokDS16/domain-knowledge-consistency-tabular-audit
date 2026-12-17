@@ -1,0 +1,26 @@
+# C02 freeze amendment AM11 (2026-12-01 01:58 IST, PRP4-S24): AM-11 (OI-036 D0025, OI-037 D0026, D0027-D0029): training-fold median imputation for the neighbour distance, A10, A19; marginal-grid and density sensitivities; table_vpr seed filter [adds to hash control: analysis/revamp/main/am11_analyze_changed_keys.json, analysis/revamp/main/am11_copy_floors.py, analysis/revamp/main/am11_density_pass.py, analysis/revamp/main/am11_overlay.py, analysis/revamp/main/am11_sens.py, analysis/revamp/main/am11_units.py, analysis/revamp/main/dump_analysis.py, analysis/revamp/main/tests/am11_paths.py, analysis/revamp/main/tests/fixtures/pre_am11.md5.json, analysis/revamp/main/tests/fixtures/pre_am11/analyze_main.py, analysis/revamp/main/tests/fixtures/pre_am11/engine.py, analysis/revamp/main/tests/fixtures/pre_am11/executors.py, analysis/revamp/main/tests/fixtures/pre_am11/models.py, analysis/revamp/main/tests/fixtures/pre_am11/roster.py, analysis/revamp/main/tests/make_frozen_reference.py, analysis/revamp/main/tests/test_am11_analyze_fix.py, analysis/revamp/main/tests/test_am11_knn_nan.py, analysis/revamp/main/tests/test_am11_s22_marg_density.py, analysis/revamp/main/tests/test_am11_sens_overlay.py]
+# Lists only the files AM11 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+f262e60e3912df5035f213cc6ac74a0c  analysis/revamp/main/am11_analyze_changed_keys.json
+ad6d7b8e2efe3ea98753f46ce9ae9c2d  analysis/revamp/main/am11_copy_floors.py
+3651f1a3429145a567cf932613f15bd7  analysis/revamp/main/am11_density_pass.py
+dd814f007390468b14510678ec64af21  analysis/revamp/main/am11_overlay.py
+80df3cef6fe8ad5178dc813341c3665f  analysis/revamp/main/am11_sens.py
+157ca334f0a6e5045d0742b0a8c8ea71  analysis/revamp/main/am11_units.py
+dea3c65293552a4288e1d6fd135dc18a  analysis/revamp/main/analyze_main.py
+58cf3f6ca237b35a2f848cd2a837069e  analysis/revamp/main/dump_analysis.py
+5d0b69ee806ff18343b3a8f7e9712086  analysis/revamp/main/engine.py
+feeb5df180ebee6a1969448fecafc907  analysis/revamp/main/executors.py
+6c7bc70c2af585083665d1253cad2223  analysis/revamp/main/models.py
+7c3fcc59dc063952ca5ed8d28dfddc6b  analysis/revamp/main/roster.py
+eee83d05eb1abf49a3d2dd50f5e8de1c  analysis/revamp/main/tests/am11_paths.py
+e1a7ab81843169b690d325c7adab9e33  analysis/revamp/main/tests/fixtures/pre_am11.md5.json
+90cb030ed0e891f3c2d1522e4ff4601b  analysis/revamp/main/tests/fixtures/pre_am11/analyze_main.py
+0274fb787abe6daea7264503ef1f9656  analysis/revamp/main/tests/fixtures/pre_am11/engine.py
+82594475d4c67762c2a8c9ef562852dc  analysis/revamp/main/tests/fixtures/pre_am11/executors.py
+35b7159e9a73db26093e31c18445552b  analysis/revamp/main/tests/fixtures/pre_am11/models.py
+1ce42fa09e9ba86ecc88d4b35ba9e5da  analysis/revamp/main/tests/fixtures/pre_am11/roster.py
+904e0b601c9cf25f3c06fafbedd153df  analysis/revamp/main/tests/make_frozen_reference.py
+141555303fd64ac0bb260639cbc1676d  analysis/revamp/main/tests/test_am11_analyze_fix.py
+7e2aace2afdc7b7e69d798e4863921b0  analysis/revamp/main/tests/test_am11_knn_nan.py
+cea9928767c698c041ebba3f1a8f9451  analysis/revamp/main/tests/test_am11_s22_marg_density.py
+b6be5072bcfd0201daf745b052a33f02  analysis/revamp/main/tests/test_am11_sens_overlay.py

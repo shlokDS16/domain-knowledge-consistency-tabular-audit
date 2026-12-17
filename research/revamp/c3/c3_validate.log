@@ -1,0 +1,166 @@
+2026-12-10T19:30:52Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-10T19:30:52Z canary pre_lock V1 attempt 1: passed=True tokens=[] flags=0 parsed=True controls_ok=True
+2026-12-10T19:31:17Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-10T19:31:17Z canary pre_lock V2 attempt 1: passed=True tokens=[] flags=0 parsed=True controls_ok=True
+2026-12-11T01:19:51Z protocol lock written: research/revamp/c3/C3_PROTOCOL_LOCK.sha256 digest 83c486ba466e084258f34e91ff07e5387fd81e92594665e68710500e294b0efa
+2026-12-11T01:21:16Z canary post_lock V1: started
+2026-12-11T01:21:23Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:21:23Z canary post_lock V1 attempt 1: passed=True tokens=[] flags=0 parsed=True controls_ok=True
+2026-12-11T01:21:25Z canary post_lock V2: started
+2026-12-11T01:21:41Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:21:41Z canary post_lock V2 attempt 1: passed=True tokens=[] flags=0 parsed=True controls_ok=True
+2026-12-11T01:21:57Z resume: 0 tables complete, 0 interrupted units moved
+2026-12-11T01:22:04Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:22:10Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:22:10Z table 3: complete
+2026-12-11T01:22:18Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:23:46Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:23:46Z table 15: complete
+2026-12-11T01:23:53Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:24:09Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:24:09Z table 29: complete
+2026-12-11T01:24:14Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:24:19Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:24:20Z table 50: complete
+2026-12-11T01:24:26Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:24:57Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:24:58Z table 151: complete
+2026-12-11T01:25:11Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:25:23Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:25:23Z table 201: complete
+2026-12-11T01:25:32Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:25:48Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:25:48Z table 216: complete
+2026-12-11T01:25:54Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:26:00Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:26:00Z table 546: complete
+2026-12-11T01:26:06Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:26:21Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:26:21Z table 550: complete
+2026-12-11T01:26:32Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:26:44Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:26:44Z table 574: complete
+2026-12-11T01:26:52Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:27:03Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:27:03Z table 1169: complete
+2026-12-11T01:27:10Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:27:24Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:27:24Z table 1462: complete
+2026-12-11T01:27:30Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:27:41Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:27:41Z table 4534: complete
+2026-12-11T01:28:07Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:28:31Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:28:31Z table 4549: complete
+2026-12-11T01:28:41Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:29:03Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:29:03Z table 6332: complete
+2026-12-11T01:29:10Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:29:27Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:29:27Z table 23381: complete
+2026-12-11T01:29:37Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:29:46Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:29:47Z table 23517: complete
+2026-12-11T01:30:01Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:30:19Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:30:19Z table 40900: complete
+2026-12-11T01:30:30Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:30:44Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:30:45Z table 40994: complete
+2026-12-11T01:30:56Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:31:04Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:31:04Z table 41146: complete
+2026-12-11T01:31:16Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:31:35Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:31:35Z table 41147: complete
+2026-12-11T01:31:53Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:32:07Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:32:07Z table 41150: complete
+2026-12-11T01:32:21Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:32:33Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:32:33Z table 41156: complete
+2026-12-11T01:32:42Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:33:09Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:33:09Z table 41162: complete
+2026-12-11T01:33:16Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:33:25Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:33:26Z table 41540: complete
+2026-12-11T01:33:50Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:34:05Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:34:05Z table 42705: complete
+2026-12-11T01:34:25Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:34:50Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:34:50Z table 42724: complete
+2026-12-11T01:34:56Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:35:18Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:35:18Z table 42728: complete
+2026-12-11T01:35:31Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:36:53Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:36:53Z table 42729: complete
+2026-12-11T01:37:00Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:37:07Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:37:07Z table 42732: complete
+2026-12-11T01:37:14Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:37:41Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:47:42Z table 42733: complete
+2026-12-11T01:47:55Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:48:07Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:48:07Z table 42742: complete
+2026-12-11T01:48:19Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:48:35Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:48:36Z table 42769: complete
+2026-12-11T01:48:42Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:48:53Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:48:54Z table 44966: complete
+2026-12-11T01:49:03Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T01:51:11Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:11:19Z table 44967: complete
+2026-12-11T02:11:25Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:11:33Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:11:33Z table 44987: complete
+2026-12-11T02:11:39Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:11:44Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:11:44Z table 46905: complete
+2026-12-11T02:11:51Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:12:28Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:12:28Z table 46910: complete
+2026-12-11T02:12:35Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:12:56Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:12:56Z table 46911: complete
+2026-12-11T02:13:04Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:13:44Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:13:44Z table 46913: complete
+2026-12-11T02:13:53Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:14:30Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:14:30Z table 46915: complete
+2026-12-11T02:14:56Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:15:31Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:15:31Z table 46916: complete
+2026-12-11T02:15:41Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:15:59Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:16:00Z table 46924: complete
+2026-12-11T02:16:06Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:16:39Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:16:39Z table 46927: complete
+2026-12-11T02:16:51Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:17:04Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:17:04Z table 46930: complete
+2026-12-11T02:17:11Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:17:25Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:17:25Z table 46935: complete
+2026-12-11T02:17:32Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:17:40Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:17:40Z table 46937: complete
+2026-12-11T02:17:48Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:18:11Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:18:12Z table 46938: complete
+2026-12-11T02:18:20Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:20:26Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:20:27Z table 46947: complete
+2026-12-11T02:20:42Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:21:42Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:21:42Z table 46952: complete
+2026-12-11T02:21:48Z V1 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:21:53Z V2 attempt 1: rc=0 transport_failure=False
+2026-12-11T02:21:53Z table 46969: complete
+2026-12-11T02:21:53Z validation complete

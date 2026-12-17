@@ -1,0 +1,115 @@
+{
+ "rows": [
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T0n",
+   "feature": "v(g)",
+   "metric": "vpr",
+   "value": 0.35731459219530237,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T0n",
+   "feature": "v(g)",
+   "metric": "vpr_mass",
+   "value": 0.09765777441904655,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T0n",
+   "feature": "v(g)",
+   "metric": "excl_share",
+   "value": 0.4350104821802935,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T0n",
+   "feature": "v(g)",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T0n",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.20090953719211183,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T1n",
+   "feature": "v(g)",
+   "metric": "vpr",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T1n",
+   "feature": "v(g)",
+   "metric": "vpr_mass",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T1n",
+   "feature": "v(g)",
+   "metric": "excl_share",
+   "value": 0.4350104821802935,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T1n",
+   "feature": "v(g)",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1068",
+   "seed": 0,
+   "arm": "T1n",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.20209142826485574,
+   "fold": -1
+  }
+ ],
+ "arm_errors": {},
+ "features": [
+  "v(g)"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 14.24005651473999,
+ "peak_uss_gb": 0.16619873046875,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 15.38651418685913,
+ "unit": "1068__s0__e9_ablation",
+ "table": "1068",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "e9_ablation"
+}

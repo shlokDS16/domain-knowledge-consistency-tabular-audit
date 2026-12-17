@@ -1,0 +1,1 @@
+{"table": "UCI-304", "device": "cuda", "floor_abs_p99": 1.2228596385568828e-05, "floor_rel_p99": 9.565178936277048e-06, "above_1e4": false, "tol_10x": 0.001}

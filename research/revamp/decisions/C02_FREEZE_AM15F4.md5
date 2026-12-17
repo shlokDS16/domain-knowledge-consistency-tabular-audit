@@ -1,0 +1,4 @@
+# C02 freeze amendment AM15F4 (2026-12-08 16:05 IST, PRP4-S31): AM-15 fix 4 (post-result): part A table aggregation now follows the frozen table_vpr NaN rule (plan: reuse H1 aggregation exactly); as-run m=11 dropped 42192 and 46929; STAT_SIGNOFF_AM15A_S31 rejected the run [adds to hash control: research/revamp/design/am15_staging/am15_flips.py, research/revamp/design/am15_staging/tests/test_am15_flips.py]
+# Lists only the files AM15F4 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+1d9f8a76373b151df64d9efe22301a13  research/revamp/design/am15_staging/am15_flips.py
+0f9c7509775845cfad73551ed8b3d987  research/revamp/design/am15_staging/tests/test_am15_flips.py

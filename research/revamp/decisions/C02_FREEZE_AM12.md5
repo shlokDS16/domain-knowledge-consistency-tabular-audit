@@ -1,0 +1,4 @@
+# C02 freeze amendment AM12 (2026-12-03 15:02 IST, PRP4-S25): AM-12: read-only report of the plan's E1 sensitivities (i) marginal grid and (ii) density rule for H1 (A1) and H1c (A1 vs A3), with matched-table-set primary and attribution (STAT_AM12_READING_S25 R1-R5 + Addendum S25b); no Holm slot; no verdict word chosen for H1c (OQ-S25-01) [adds to hash control: analysis/revamp/main/report_e1_sens.py, analysis/revamp/main/tests/test_report_e1_sens.py]
+# Lists only the files AM12 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+80534676241f75244b4a67d6988e186e  analysis/revamp/main/report_e1_sens.py
+8c806bef8f10b115ea030e02a7298a70  analysis/revamp/main/tests/test_report_e1_sens.py

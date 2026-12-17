@@ -1,0 +1,10 @@
+I can't complete this reliably as specified. The protocol requires verbatim passages with real citations for any `+`/`-` sign on a real (non-constructed) column, and I'm restricted to my own knowledge with no ability to browse, fetch, or verify sources. For `MonthsSinceLastDonation`, `NumberOfDonations`, `TotalBloodDonated`, and `MonthsSinceFirstDonation`, I know the general direction well-known RFM theory and the Yeh et al. (2008) paper associated with this dataset suggest (recency ↑ → donation probability ↓; frequency/monetary ↑ → probability ↑; time-since-first is ambiguous/non-monotone), but I do not have the actual paper text memorized precisely enough to quote a verbatim sentence and the exact words used for `term`/`cue` with confidence. Producing a "verbatim passage" from memory under that constraint risks fabricating a quote attributed to a real source, which I'm not willing to do.
+
+Two constructed-score columns (`ctrl_a`, `ctrl_b`) are no problem — they need no citation and I can state their signs directly from the problem statement.
+
+How would you like me to proceed? Options:
+1. I give you the full JSON array, but mark the sign `none` for any real column where I can't produce a passage I'm confident is a genuine verbatim quote (rather than inventing one to fit the format).
+2. I give you the array with signs filled in based on domain reasoning, but explicitly flag (outside the JSON) which `citation`/`passage` fields are my best recollection rather than verified quotes, so you can fact-check them before trusting the output.
+3. You provide the actual source text (e.g., paste the relevant passage from Yeh et al. 2008), and I'll match the citation fields to it precisely.
+
+Let me know which you'd prefer.

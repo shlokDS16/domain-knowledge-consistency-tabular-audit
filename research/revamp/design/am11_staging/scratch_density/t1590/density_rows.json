@@ -1,0 +1,326 @@
+[
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "vpr",
+  "value": 0.3125,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "pairs",
+  "value": 16.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "dropped_share",
+  "value": 0.039000000000000035,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "vpr",
+  "value": 0.22181818181818183,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "pairs",
+  "value": 8800.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "dropped_share",
+  "value": 0.030863636363636315,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "vpr",
+  "value": 0.125,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "pairs",
+  "value": 16.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "dropped_share",
+  "value": 0.039000000000000035,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "vpr",
+  "value": 0.14454545454545453,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "pairs",
+  "value": 8800.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "dropped_share",
+  "value": 0.030863636363636315,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "vpr",
+  "value": 0.3904761904761905,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "pairs",
+  "value": 105.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "dropped_share",
+  "value": 0.0449090909090909,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "vpr",
+  "value": 0.31953006862859135,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "pairs",
+  "value": 8597.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "dropped_share",
+  "value": 0.039000000000000035,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "vpr",
+  "value": 0.23809523809523808,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "pairs",
+  "value": 105.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "dropped_share",
+  "value": 0.0449090909090909,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "vpr",
+  "value": 0.27684075840409444,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "pairs",
+  "value": 8597.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 1,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "dropped_share",
+  "value": 0.039000000000000035,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "vpr",
+  "value": 0.34782608695652173,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "pairs",
+  "value": 207.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A1_dens",
+  "feature": "capital-gain",
+  "metric": "dropped_share",
+  "value": 0.045409090909090954,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "vpr",
+  "value": 0.1313922192317103,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "pairs",
+  "value": 8174.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A1_dens",
+  "feature": "hours-per-week",
+  "metric": "dropped_share",
+  "value": 0.04772727272727273,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "vpr",
+  "value": 0.15942028985507245,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "pairs",
+  "value": 207.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A3_dens",
+  "feature": "capital-gain",
+  "metric": "dropped_share",
+  "value": 0.045409090909090954,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "vpr",
+  "value": 0.13126988010765842,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "pairs",
+  "value": 8174.0,
+  "fold": -1
+ },
+ {
+  "table": "1590",
+  "seed": 2,
+  "arm": "A3_dens",
+  "feature": "hours-per-week",
+  "metric": "dropped_share",
+  "value": 0.04772727272727273,
+  "fold": -1
+ }
+]

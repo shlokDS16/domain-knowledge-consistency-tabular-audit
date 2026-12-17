@@ -1,0 +1,28 @@
+{
+ "argv": [
+  "C:\\Users\\Shlok\\Downloads\\research paper for proctor\\Research paper proctor 4\\analysis\\revamp\\main\\run_main.py",
+  "--after-freeze",
+  "--device",
+  "cpu",
+  "--items",
+  "gbdt_lgb,gbdt_xgb,gbdt_cat,ebm,baselines,deep,mono_nets,e5_gbdt,gbdt_k64",
+  "--one-item"
+ ],
+ "device": "cpu",
+ "config_md5": "9f9b70e1e575ae052ed1b2c33e9bb821",
+ "constants_md5": "8f578b4835d9449291eb917bad166b58",
+ "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+ "packages": {
+  "tabpfn": "10.0.0",
+  "tabicl": "2.2.0",
+  "torch": "2.11.0+cu130",
+  "lightgbm": "4.7.0",
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10",
+  "interpret": "0.7.8",
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "scikit-learn": "1.8.0"
+ },
+ "started": "2026-11-21 03:41:57"
+}

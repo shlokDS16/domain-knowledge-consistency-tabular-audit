@@ -1,0 +1,24 @@
+{
+ "rows": [],
+ "note": "E1b is not defined for a table with one documented feature (plan s3)",
+ "device": "cuda",
+ "features": [
+  "PAY_0"
+ ],
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 4.0531158447265625e-06,
+ "peak_uss_gb": 0.0,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 1.277026653289795,
+ "unit": "46919__s0__e1b_joint",
+ "table": "46919",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e1b_joint"
+}

@@ -1,0 +1,22 @@
+[
+  {"column":"ctrl_b","sign":"-"},
+  {"column":"job_number","sign":"none"},
+  {"column":"unit_number","sign":"none"},
+  {"column":"proof_cut","sign":"none"},
+  {"column":"viscosity","sign":"none"},
+  {"column":"ink_temperature","sign":"none"},
+  {"column":"humifity","sign":"none"},
+  {"column":"roughness","sign":"none"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"blade_pressure","sign":"none"},
+  {"column":"varnish_pct","sign":"none"},
+  {"column":"press_speed","sign":"none"},
+  {"column":"ink_pct","sign":"none"},
+  {"column":"solvent_pct","sign":"none"},
+  {"column":"ESA_Voltage","sign":"none"},
+  {"column":"ESA_Amperage","sign":"none"},
+  {"column":"wax","sign":"none"},
+  {"column":"hardener","sign":"none"},
+  {"column":"roller_durometer","sign":"none"},
+  {"column":"anode_space_ratio","sign":"none"}
+]

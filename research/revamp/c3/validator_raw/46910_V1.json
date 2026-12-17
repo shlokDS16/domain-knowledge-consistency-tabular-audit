@@ -1,0 +1,9 @@
+[
+  {"column":"age","sign":"none"},
+  {"column":"balance","sign":"none"},
+  {"column":"campaign","sign":"none"},
+  {"column":"ctrl_b","sign":"-"},
+  {"column":"pdays","sign":"none"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"previous","sign":"none"}
+]

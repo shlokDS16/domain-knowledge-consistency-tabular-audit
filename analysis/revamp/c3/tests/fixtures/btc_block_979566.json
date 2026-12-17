@@ -1,0 +1,28 @@
+{
+ "answers": {
+  "https://blockstream.info/api": {
+   "block_hash": "0000000000000000000036503188ab7c028fb52275101daf553d3ea362b3f0b9",
+   "header": {
+    "height": 979566,
+    "id": "0000000000000000000036503188ab7c028fb52275101daf553d3ea362b3f0b9",
+    "merkle_root": "ed7c5999de283e32de6fb6caec94b4f5259dad52d443ada6f3c4d11475197271",
+    "previousblockhash": "00000000000000000000c8446796ccd9ece2cb32a5009adca2fa14a3ce16862c",
+    "timestamp": 1796915232
+   }
+  },
+  "https://mempool.space/api": {
+   "block_hash": "0000000000000000000036503188ab7c028fb52275101daf553d3ea362b3f0b9",
+   "header": {
+    "height": 979566,
+    "id": "0000000000000000000036503188ab7c028fb52275101daf553d3ea362b3f0b9",
+    "merkle_root": "ed7c5999de283e32de6fb6caec94b4f5259dad52d443ada6f3c4d11475197271",
+    "previousblockhash": "00000000000000000000c8446796ccd9ece2cb32a5009adca2fa14a3ce16862c",
+    "timestamp": 1796915232
+   }
+  }
+ },
+ "fetched_utc": "2026-12-10T18:30:37Z",
+ "height": 979566,
+ "network": "Wi-Fi/Navin 5G",
+ "note": "Recorded answers of the two BTC_EXPLORERS for the block of the dummy-digest attestation (research/revamp/c3/dummy/proof_2.bin); test fixture for N1"
+}

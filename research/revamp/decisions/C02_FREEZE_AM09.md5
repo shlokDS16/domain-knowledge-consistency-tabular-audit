@@ -1,0 +1,4 @@
+# C02 freeze amendment AM09 (2026-11-24 15:13 IST, PRP4-S20): e7_sim --sim path applies the GPU memory class on CUDA (sim_limits + launch_check), before any e7_sim result
+# Lists only the files AM09 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+c5279801241b2920220326b574917e44  analysis/revamp/main/run_main.py
+7063c91d50d9e012affdbfd0496a831e  analysis/revamp/main/tests/test_runner_loader.py

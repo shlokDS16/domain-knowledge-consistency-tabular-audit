@@ -1,0 +1,14 @@
+2026-11-23 14:30:16 PRP4 block took the GPU lock
+2026-11-23 14:30:17 launch e5_tfm log runs/C02-main/logs/e5_tfm_20261123-1430 (free 13.72 GB)
+2026-11-23 16:41:15 end e5_tfm rc=0 :: complete {'done': 0, 'skipped': 14, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0} :: done=14 memcap=0 error=0
+2026-11-23 16:41:17 launch e1b_joint log runs/C02-main/logs/e1b_joint_20261123-1641 (free 13.73 GB)
+2026-11-23 17:30:00 end e1b_joint rc=0 :: complete {'done': 0, 'skipped': 14, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0} :: done=14 memcap=0 error=0
+2026-11-23 17:30:01 launch e1_grid41 log runs/C02-main/logs/e1_grid41_20261123-1730 (free 13.68 GB)
+2026-11-23 17:37:46 end e1_grid41 rc=0 :: complete {'done': 0, 'skipped': 5, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0} :: done=5 memcap=0 error=0
+2026-11-23 17:37:47 launch a2_nest log runs/C02-main/logs/a2_nest_20261123-1737 (free 13.7 GB)
+2026-11-23 17:43:08 end a2_nest rc=0 :: complete {'done': 0, 'skipped': 14, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0} :: done=14 memcap=0 error=0
+2026-11-23 17:43:09 launch a15_refseed log runs/C02-main/logs/a15_refseed_20261123-1743 (free 13.78 GB)
+2026-11-23 20:02:37 end a15_refseed rc=0 :: complete {'done': 0, 'skipped': 5, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0} :: done=5 memcap=0 error=0
+2026-11-23 20:02:39 launch e7_sim log runs/C02-main/logs/e7_sim_20261123-2002 (free 13.79 GB)
+2026-11-23 20:03:18 end e7_sim rc=1 ::  :: done=0 memcap=0 error=0
+BLOCK STOP after e7_sim (lock released)

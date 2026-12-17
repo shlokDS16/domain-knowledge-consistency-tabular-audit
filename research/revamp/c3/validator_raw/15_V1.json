@@ -1,0 +1,13 @@
+[
+  {"column":"Clump_Thickness","sign":"none"},
+  {"column":"Cell_Size_Uniformity","sign":"none"},
+  {"column":"Cell_Shape_Uniformity","sign":"none"},
+  {"column":"ctrl_b","sign":"-"},
+  {"column":"Marginal_Adhesion","sign":"none"},
+  {"column":"Single_Epi_Cell_Size","sign":"none"},
+  {"column":"Bare_Nuclei","sign":"none"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"Bland_Chromatin","sign":"none"},
+  {"column":"Normal_Nucleoli","sign":"none"},
+  {"column":"Mitoses","sign":"none"}
+]

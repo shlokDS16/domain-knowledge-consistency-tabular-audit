@@ -1,0 +1,15 @@
+{{PROTOCOL}}
+
+---
+
+Table: OpenML {{OPENML_ID}}, "{{NAME}}".
+Frame: {{FRAME_SENTENCE}}
+
+Columns:
+{{COLUMNS}}
+
+OpenML description:
+{{DESCRIPTION}}
+
+Return only the JSON array described in the protocol above, one object per column listed.
+Output only the JSON array, with nothing before or after it.

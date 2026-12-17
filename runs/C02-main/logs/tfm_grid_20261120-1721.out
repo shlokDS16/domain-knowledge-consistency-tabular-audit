@@ -1,0 +1,62 @@
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+start 1050__s0__tfm_grid
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=5.49e-05 base_span=0.0921
+stop-check d0 arm=A15a feature=CYCLOMATIC_COMPLEXITY k=1 d0=5.49e-05 base_span=0.0921
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=5.28e-05 base_span=0.231
+stop-check d0 arm=A15a feature=CYCLOMATIC_COMPLEXITY k=1 d0=5.28e-05 base_span=0.231
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=0.000105 base_span=0.199
+stop-check d0 arm=A15a feature=CYCLOMATIC_COMPLEXITY k=1 d0=0.000105 base_span=0.199
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=6.97e-05 base_span=0.254
+stop-check d0 arm=A15a feature=CYCLOMATIC_COMPLEXITY k=1 d0=6.97e-05 base_span=0.254
+stop-check d0 arm=A2 feature=CYCLOMATIC_COMPLEXITY k=1 d0=0.000176 base_span=0.405
+stop-check d0 arm=A15a feature=CYCLOMATIC_COMPLEXITY k=1 d0=0.000176 base_span=0.405
+done 1050__s0__tfm_grid 330s
+one_item {'done': 1, 'skipped': 6, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+start 1050__s1__tfm_grid
+done 1050__s1__tfm_grid 250s
+one_item {'done': 1, 'skipped': 7, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+start 1050__s2__tfm_grid
+done 1050__s2__tfm_grid 247s
+one_item {'done': 1, 'skipped': 8, 'errors': 0, 'unported': 0, 'blocked': 0, 'memcap': 0}
+skip (done) 196__s0__tfm_grid
+skip (done) 196__s1__tfm_grid
+skip (done) 196__s2__tfm_grid
+skip (done) 982__s0__tfm_grid
+skip (done) 982__s1__tfm_grid
+skip (done) 982__s2__tfm_grid
+skip (done) 1050__s0__tfm_grid
+skip (done) 1050__s1__tfm_grid
+skip (done) 1050__s2__tfm_grid
+start 1068__s0__tfm_grid
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000133 base_span=0.524
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.000133 base_span=0.524
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000175 base_span=0.492
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.000175 base_span=0.492
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000238 base_span=0.445
+stop-check d0 arm=A15a feature=v(g) k=1 d0=0.000238 base_span=0.445
+stop-check d0 arm=A2 feature=v(g) k=1 d0=0.000155 base_span=0.653
+ERROR 1068__s0__tfm_grid lan s10.20 item 2): unshared deployed E1 VPR of {arm} on feature {name} is {v['viol_pairs']} "
+                       f"violating pairs, not exactly 0 at k = 1")
+RuntimeError: STOP RULE (plan s10.20 item 2): unshared deployed E1 VPR of A2 on feature v(g) is 1 violating pairs, not exactly 0 at k = 1
+
+one_item {'done': 0, 'skipped': 9, 'errors': 1, 'unported': 0, 'blocked': 0, 'memcap': 0}

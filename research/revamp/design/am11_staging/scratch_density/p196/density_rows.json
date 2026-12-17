@@ -1,0 +1,164 @@
+[
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "weight",
+  "metric": "vpr",
+  "value": 0.1344756937977277,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "weight",
+  "metric": "pairs",
+  "value": 5369.0,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "weight",
+  "metric": "dropped_share",
+  "value": 0.34102329830973044,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "displacement",
+  "metric": "vpr",
+  "value": 0.5189930321420544,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "displacement",
+  "metric": "pairs",
+  "value": 4449.0,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "displacement",
+  "metric": "dropped_share",
+  "value": 0.421082686158063,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "horsepower",
+  "metric": "vpr",
+  "value": 0.2879345603271984,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "horsepower",
+  "metric": "pairs",
+  "value": 2445.0,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A1_dens",
+  "feature": "horsepower",
+  "metric": "dropped_share",
+  "value": 0.5710370031978071,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "weight",
+  "metric": "vpr",
+  "value": 0.21139877072080462,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "weight",
+  "metric": "pairs",
+  "value": 5369.0,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "weight",
+  "metric": "dropped_share",
+  "value": 0.34102329830973044,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "displacement",
+  "metric": "vpr",
+  "value": 0.2796133962688245,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "displacement",
+  "metric": "pairs",
+  "value": 4449.0,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "displacement",
+  "metric": "dropped_share",
+  "value": 0.421082686158063,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "horsepower",
+  "metric": "vpr",
+  "value": 0.16557377049180327,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "horsepower",
+  "metric": "pairs",
+  "value": 2440.0,
+  "fold": -1
+ },
+ {
+  "table": "196",
+  "seed": 0,
+  "arm": "A3_dens",
+  "feature": "horsepower",
+  "metric": "dropped_share",
+  "value": 0.5710370031978071,
+  "fold": -1
+ }
+]

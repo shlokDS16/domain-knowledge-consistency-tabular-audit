@@ -1,0 +1,31 @@
+........................................................................ [ 24%]
+........................................................................ [ 49%]
+........................................................................ [ 73%]
+........................................................................ [ 98%]
+....                                                                     [100%]
+============================== warnings summary ===============================
+analysis/revamp/main/tests/test_am11_s22_marg_density.py: 5 warnings
+analysis/revamp/main/tests/test_executors.py: 52 warnings
+analysis/revamp/main/tests/test_shared_eval.py: 20 warnings
+  C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+    eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+
+analysis/revamp/main/tests/test_executors.py: 10 warnings
+  C:\Users\Shlok\envs\prp4-p07\Lib\site-packages\pytorch_lightning\utilities\_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+
+analysis/revamp/main/tests/test_executors.py::test_gbdt_k64_prefix_contains_k16
+  C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py:174: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+    U = qmc.Sobol(dims, scramble=True, seed=seed).random(K - 1)
+
+analysis/revamp/main/tests/test_lattice_bridge.py::test_space_has_k16_entries_default_first
+analysis/revamp/main/tests/test_lattice_bridge.py::test_fit_predict_shape_and_exact_monotonicity[reg]
+analysis/revamp/main/tests/test_lattice_bridge.py::test_fit_predict_shape_and_exact_monotonicity[clf]
+analysis/revamp/main/tests/test_lattice_bridge.py::test_linear_space_k16_same_configs
+analysis/revamp/main/tests/test_lattice_bridge.py::test_calibrated_linear_shapes_and_exact_monotonicity[reg]
+analysis/revamp/main/tests/test_lattice_bridge.py::test_calibrated_linear_shapes_and_exact_monotonicity[clf]
+  C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\models.py:447: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+    for u in qmc.Sobol(dims, scramble=True, seed=0).random(K - 1):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+292 passed, 94 warnings in 351.67s (0:05:51)
+<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute

@@ -1,0 +1,9 @@
+[
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"impression","sign":"none"},
+  {"column":"url_hash","sign":"none"},
+  {"column":"depth","sign":"none"},
+  {"column":"position","sign":"none"},
+  {"column":"ctrl_b","sign":"-"},
+  {"column":"query_id","sign":"none"}
+]

@@ -1,0 +1,5 @@
+# C02 freeze amendment AM07 (2026-11-20 17:19 IST, PRP4-S12): stop-rule d0 also probes batch-position noise (1050 seed 0)
+# Lists only the files AM07 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+8f578b4835d9449291eb917bad166b58  analysis/revamp/main/constants.py
+8ac4c2bfb3b2ee9478cf129c5476fea9  analysis/revamp/main/engine.py
+a90d38df2b362c3156daaaa1fe6cd5e2  analysis/revamp/main/tests/test_shared_eval.py

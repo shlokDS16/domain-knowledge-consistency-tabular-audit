@@ -1,0 +1,12 @@
+```json
+[
+  {"column": "Month", "sign": "none"},
+  {"column": "DayofMonth", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "DayOfWeek", "sign": "none"},
+  {"column": "CRSDepTime", "sign": "none"},
+  {"column": "CRSArrTime", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "Distance", "sign": "none"}
+]
+```

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\run_main.py", line 171, in run_plan
+    rec = execute(u)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\run_main.py", line 356, in execute
+    rec, _ = execute_unit(u, cache[key], sign_rows, a.device, probe=a.probe, out_dir=out)
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 684, in execute_unit
+    ctx = build_ctx(unit, table, sign_rows, device, probe, opts, out_dir)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\executors.py", line 144, in build_ctx
+    raise RuntimeError(f"table {unit.table} has no usable sign (tier {unit.tier}, plan s10.2)")
+RuntimeError: table 44 has no usable sign (tier B, plan s10.2)

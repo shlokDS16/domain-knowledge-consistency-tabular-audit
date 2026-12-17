@@ -1,0 +1,33 @@
+# AM-11 review fixes, PRP4-S22-lab2 (2026-11-24)
+
+Input: research/revamp/audits/REVIEW_AM11_S22.md (PASS-WITH-FIXES, 4 FIXABLE). Frozen files and runs/C02-main untouched. Nothing committed, no GPU, no model result value read. Python: C:/Users/Shlok/envs/prp4-p07/Scripts/python.exe, CUDA_VISIBLE_DEVICES empty. `-I` fails for that interpreter (numpy not found in isolated mode), so the pass and the tests ran without it; `tools/` scripts ran with the system python `-I`. Engine: local Python, no external model.
+
+## Fix 1 Density pass, NaN own value
+- am11_density_pass.py:67-68 (comment on 67, check on 68): `np.isclose(..., equal_nan=False)` became `equal_nan=True`. NaN equals NaN in that comparison only; message and the rest unchanged.
+- Treatment of a NaN own-value probe row (read in code): engine.knn_grid (engine.py:58-64) appends `Xq[:, [col]]` to the quantiles, so the saved grid row holds a NaN. Frozen path (all-kept, mask None): endpoints.dedup_rows (endpoints.py:13-21) sorts NaN last and keeps an x only if `np.diff(xs) > 0`, False for NaN, so the cell is not a curve point; the saved vpr rows come from that. Masked path: am11_sens.density_mask (am11_sens.py:74) ends `& np.isfinite(xg)`, so a NaN cell is never kept, and curve_vpr_density (am11_sens.py:77-79) turns it to NaN, which dedup_rows drops the same way. Same pairs in both (tested); the cell only enters the descriptive dropped_share. This matches the frozen treatment.
+- Test: tests/test_am11_s22_marg_density.py, `test_density_unit_accepts_probe_rows_with_a_nan_own_value_and_treats_them_as_the_frozen_code_does` (70 NaN in the constrained column of a toy table; asserts a NaN own value is present in the probe sets, self-check mismatches 0, all-True threshold reproduces the saved rows, dropped_share equals the NaN-cell share, same pairs and violations for frozen curve_vpr and the masked one, a wrong probe set still raises). Mutation: with `equal_nan=False` it fails; with the fix it passes.
+- Real run (read only on runs/C02-main, CPU): `python research/revamp/design/am11_staging/am11_density_pass.py --runs runs/C02-main --out research/revamp/design/am11_staging/scratch_density/p196 --tables 196 --seeds 0 --root .` gave units=2 (A1, A3), rows=18, selfcheck_mismatches=0, wall 1.1 s (load 0.7 s). No VPR value read. Before the fix this raised on 196 (review check 5).
+- Also changed (applied-layout robustness): am11_density_pass.py:29 and am11_units.py:21 set MAIN to their own folder when data_loader.py sits beside them.
+
+## Fix 2 Freeze list and post-application baseline
+- Complete list: AM11_PROPOSAL.md s10.1 and s10.5 (24 files in the amendment list: 5 changed, 19 new; `--verify` then lists 56): engine, models, executors, roster, analyze_main; am11_sens, am11_density_pass, am11_copy_floors, am11_overlay, am11_units, dump_analysis, am11_analyze_changed_keys.json; tests/am11_paths.py, make_frozen_reference.py, four test_am11_*.py; tests/fixtures/pre_am11.md5.json and tests/fixtures/pre_am11/{engine,models,executors,roster,analyze_main}.py. am11_units.json, the diffs and scratch are outputs, not hashed.
+- Decision (s10.2): fixture files, not a one-time audit script. The five pre-AM11 sources are saved now in tests/fixtures/pre_am11/ by the saved script tests/make_frozen_reference.py (checks each md5 against research/revamp/decisions/C02_FREEZE*.md5, refuses otherwise; md5 and sha256 in fixtures/pre_am11.md5.json), and every test loads the "frozen" side from there. Why: the comparison tests stay runnable and meaningful after the patch (suite count reproducible from the frozen tree), the reference is under hash control, nothing depends on old files in analysis/revamp/main.
+- tests/am11_paths.py (new): STAGE = parent of tests/, ROOT = first parent holding tools/freeze_c02.py, MAIN = STAGE when data_loader.py is beside it else analysis/revamp/main, REF = tests/fixtures/pre_am11. Edited: test_am11_knn_nan.py:18-34 (EF, MF from REF), test_am11_sens_overlay.py:11-14, test_am11_s22_marg_density.py:16-37 (`_frozen` reads REF), test_am11_analyze_fix.py:7-10 plus the frozen dump uses `--stage REF`. The AM11_FROZEN_DIR variable is no longer used by the tests (still honoured by am11_density_pass.py and am11_units.py).
+- Evidence (all CPU):
+  - Staged tests, overlay layout: `python -m pytest research/revamp/design/am11_staging/tests -q` gave 39 passed (38 earlier + 1 new), 35 s.
+  - Existing suite with overlay (scratch tree: copy of analysis/revamp/main, the 5 changed files and the new am11 modules over it, am11 tests absent, runs/ a junction to the real runs): `python -m pytest analysis/revamp/main/tests -q` in that tree gave 186 passed, 4 skipped, 269 s.
+  - Simulated post-application layout (second scratch tree: same copy plus tests/ with the four am11 test files, am11_paths.py and fixtures/; the frozen versions of engine, models, executors, roster, analyze_main are not in it): same command gave 225 passed, 4 skipped (186 + 39), 311 s. Both trees sit in the session scratchpad (post, ovl); nothing was written under analysis/.
+  - `python -I tools/freeze_c02.py --verify`: 37 files, 0 mismatch.
+
+## Fix 3 Record paragraph (s6) and D0029 disclosure
+AM11_PROPOSAL.md s10.4 (appended; s6 untouched). Filled: trigger, owner rulings, D0025-D0029, debate id research/debates/2026-11-24-PRP4-S21-knn-nan-defect, audit file REVIEW_AM11_S22.md, change list including the A3 companion and the kept-range rule of sensitivity (ii) (review notes 1 and 5), rerun counts, reading rule (H1 on A1, H1c on A1 against A3), known omissions, file list, test counts. The D0029 disclosure lists the 2 analysis.json and 20 secondary.json paths from am11_analyze_changed_keys.json (paths only; values with their source files runs/C02-main/*.json and runs/C02-am11-overlay/*.json, to be copied at apply time). Remaining `[APPLY-TIME: ...]`: controller session id and HH:MM, Codex debate id of the AM-11 code round (after 2026-11-25 23:58), final gate verdict file, launch time and GPU release, corrected values per path, post-application suite count (expected 225 passed, 4 skipped), freeze `--who`. s10.5 replaces the freeze command of s6.
+
+## Fix 4 Re-runs
+| check | command (project root) | result |
+|---|---|---|
+| staged tests | `python -m pytest research/revamp/design/am11_staging/tests -q` | 39 passed |
+| existing suite with overlay | scratch tree, `python -m pytest analysis/revamp/main/tests -q` | 186 passed, 4 skipped |
+| simulated post-application | second scratch tree, same command | 225 passed, 4 skipped |
+| freeze | `python -I tools/freeze_c02.py --verify` | 37 files, 0 mismatch |
+
+Not done, by design: no file in analysis/ or runs/C02-main changed; the patch is not applied; new files are only under research/revamp/design/.

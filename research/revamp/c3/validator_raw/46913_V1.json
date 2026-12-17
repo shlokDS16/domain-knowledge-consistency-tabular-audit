@@ -1,0 +1,8 @@
+[
+  {"column":"MonthsSinceLastDonation","sign":"+"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"NumberOfDonations","sign":"none"},
+  {"column":"TotalBloodDonated","sign":"none"},
+  {"column":"MonthsSinceFirstDonation","sign":"none"},
+  {"column":"ctrl_b","sign":"-"}
+]

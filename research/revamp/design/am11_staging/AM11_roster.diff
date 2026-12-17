@@ -1,0 +1,22 @@
+--- analysis/revamp/main/roster.py
++++ research/revamp/design/am11_staging/roster.py
+@@ -85,6 +85,10 @@
+     "mono_nets": dict(arms=["A11a", "A11b", "A11c", "A11d", "A11e"], device="cpu", scope="A1", exploratory=False),
+     "tfm_grid": dict(arms=["A1", "A2", "A8a", "A15a", "A16a"], device="gpu", scope="AB3", exploratory=False),
+     "a13": dict(arms=["A13", "A13r"], device="gpu", scope="A3", exploratory=False),   # cut c3: tier A only (s10.5 line 287)
++    # AM-11 (OI-037, plan s3 line 135 (i)): the unclipped marginal-quantile grid, A1 (GPU) with A3 as the CPU companion; arms keep their own labels so the
++    # rows never mix with A1 / A3. Sensitivity reported beside H1 / H1c; it enters no confirmatory test (exploratory flag = outside the confirmatory set).
++    "e1_marg_tfm": dict(arms=["A1_marg"], device="gpu", scope="A3", exploratory=True, note="AM-11 sensitivity (i): marginal quantile grid, A1, tier A, 3 seeds"),
++    "e1_marg_lgb": dict(arms=["A3_marg"], device="cpu", scope="A3", exploratory=True, note="AM-11 sensitivity (i): marginal quantile grid, A3, tier A, 3 seeds"),
+     # plan s10.20 item 3: exploratory stability of the A15 reference draw (two alternative draws, A15a only); outside the confirmatory set
+     "a15_refseed": dict(arms=["A15a"], device="gpu", scope="S5", exploratory=True,
+                         note="s10.20 item 3: two alternative A15 reference seeds, the 5 smallest tier-A tables (by n_rows in table_meta.json), seed 0"),
+@@ -118,7 +122,7 @@
+ 
+ # Items that run a TFM (TabPFN or TabICLv2) forward pass. Red-team F4 (REDTEAM_C02_S8_SIGNOFF): ONE device for all of them in the whole
+ # study. They follow `tfm_device`, not the item's nominal 'gpu' flag, so "all TFM arms on CPU" is one switch, never a per-table mix.
+-TFM_ITEMS = ("tfm_grid", "a13", "a15_refseed", "fact_labels_tfm", "e1_grid41", "e1b_joint", "a2_nest", "e5_tfm", "e6_ne", "jitter")
++TFM_ITEMS = ("tfm_grid", "a13", "a15_refseed", "fact_labels_tfm", "e1_grid41", "e1b_joint", "a2_nest", "e5_tfm", "e6_ne", "jitter", "e1_marg_tfm")
+ ITEM_ORDER = list(ITEMS)   # dict order is the within-table order
+ 
+ # Items with an executor (S15: all of them). 'gpu_pending' raises OwnerApprovalRequired and 'e7_sim' has no table (run with run_main --sim);

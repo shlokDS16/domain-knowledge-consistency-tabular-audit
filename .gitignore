@@ -1,0 +1,32 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+
+# data and weights are fetched at run time and never committed
+data/raw/
+data/c3/raw/
+data/models/
+data/processed/
+*.pq
+*.parquet
+*.arff
+*.pt
+*.ckpt
+*.safetensors
+*.pkl
+
+# stored arrays hold feature values: ignored, except the synthetic test fixtures
+*.npz
+*.bin
+!analysis/revamp/c3/tests/fixtures/**
+!analysis/revamp/c4/tests/fixtures/**
+!runs/C3-dryrun/**
+
+# logs and secrets
+*.err
+.env
+*.key

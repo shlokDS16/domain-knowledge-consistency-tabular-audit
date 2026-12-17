@@ -1,0 +1,11 @@
+{
+ "memcap_exceeded": "uss=4.90 GB free=7.65 GB",
+ "rows": [],
+ "wall_s": 201.43011617660522,
+ "unit": "46950__s0__e6_ne",
+ "table": "46950",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e6_ne"
+}

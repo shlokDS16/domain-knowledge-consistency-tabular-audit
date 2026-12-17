@@ -1,0 +1,5 @@
+# C02 freeze amendment AM16 (2026-12-09 12:07 IST, PRP4-S32): AM-16 (D0051): exploratory TabICLv2 audit from stored A13 rows; outcomes partly seen; plan + script + tests hashed before the real run [adds to hash control: analysis/revamp/main/analyze_am16.py, analysis/revamp/main/tests/test_am16.py, research/revamp/design/AM16_ANALYSIS_PLAN.md]
+# Lists only the files AM16 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+66c560a22f5409078dc5da2c743e9edc  analysis/revamp/main/analyze_am16.py
+f80d4f62a1cb65e8224bc25e7b0c3f86  analysis/revamp/main/tests/test_am16.py
+2347b54b9a36a75c1ae30f146fa7d503  research/revamp/design/AM16_ANALYSIS_PLAN.md

@@ -1,0 +1,24 @@
+{
+ "rows": [],
+ "note": "A2-nest is defined for tables with exactly k = 2 constrained features (S2)",
+ "device": "cuda",
+ "features": [
+  "CYCLOMATIC_COMPLEXITY"
+ ],
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 4.5299530029296875e-06,
+ "peak_uss_gb": 0.0,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "launch_free_gb": 4.5,
+  "min_free_gb": 1.0
+ },
+ "wall_s": 1.1266610622406006,
+ "unit": "1050__s0__a2_nest",
+ "table": "1050",
+ "tier": "A",
+ "source_class": "D",
+ "seed": 0,
+ "item": "a2_nest"
+}

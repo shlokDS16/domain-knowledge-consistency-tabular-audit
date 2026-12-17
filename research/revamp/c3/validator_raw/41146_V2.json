@@ -1,0 +1,26 @@
+```json
+[
+  {"column": "V1", "sign": "none"},
+  {"column": "V2", "sign": "none"},
+  {"column": "V3", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "V4", "sign": "none"},
+  {"column": "V5", "sign": "none"},
+  {"column": "V6", "sign": "none"},
+  {"column": "V7", "sign": "none"},
+  {"column": "V8", "sign": "none"},
+  {"column": "V9", "sign": "none"},
+  {"column": "V10", "sign": "none"},
+  {"column": "V11", "sign": "none"},
+  {"column": "V12", "sign": "none"},
+  {"column": "V13", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "V14", "sign": "none"},
+  {"column": "V15", "sign": "none"},
+  {"column": "V16", "sign": "none"},
+  {"column": "V17", "sign": "none"},
+  {"column": "V18", "sign": "none"},
+  {"column": "V19", "sign": "none"},
+  {"column": "V20", "sign": "none"}
+]
+```

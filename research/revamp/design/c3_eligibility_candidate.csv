@@ -1,0 +1,159 @@
+id,name,source,n,p,task,suite,removal_reason,classes,licence,est_raw_bytes_upper
+3,kr-vs-kp,archive.ics.uci.edu/ml/datasets/chess+(king-rook+vs.+king-pawn),3196,36,clf,OpenML-CC18,,2,Public,946016
+6,letter,archive.ics.uci.edu/ml/datasets/letter+recognition,20000,16,clf,OpenML-CC18,filter:classes not in 2-10,26,Public,2720000
+11,balance-scale,archive.ics.uci.edu/ml/datasets/balance+scale,625,4,clf,OpenML-CC18,,3,Public,25000
+12,mfeat-factors,archive.ics.uci.edu/ml/datasets/multiple+features,2000,216,clf,OpenML-CC18,filter:p>100,10,Public,3472000
+14,mfeat-fourier,archive.ics.uci.edu/ml/datasets/multiple+features,2000,76,clf,OpenML-CC18,,10,Public,1232000
+15,breast-w,archive.ics.uci.edu/ml/datasets/breast+cancer+wisconsin+(original),699,9,clf,OpenML-CC18,,2,Public,55920
+16,mfeat-karhunen,archive.ics.uci.edu/ml/datasets/multiple+features,2000,64,clf,OpenML-CC18,,10,Public,1040000
+18,mfeat-morphological,archive.ics.uci.edu/ml/datasets/multiple+features,2000,6,clf,OpenML-CC18,,10,Public,112000
+22,mfeat-zernike,archive.ics.uci.edu/ml/datasets/multiple+features,2000,47,clf,OpenML-CC18,,10,Public,768000
+23,cmc,archive.ics.uci.edu/ml/datasets/contraceptive+method+choice,1473,9,clf,OpenML-CC18,,3,Public,117840
+28,optdigits,archive.ics.uci.edu/ml/datasets/optical+recognition+of+handwritten+digits,5620,64,clf,OpenML-CC18,,10,Public,2922400
+29,credit-approval,archive.ics.uci.edu/ml/datasets/credit+approval,690,15,clf,OpenML-CC18,,2,Public,88320
+31,credit-g,archive.ics.uci.edu/ml/datasets/statlog+(german+credit+data),1000,20,clf,OpenML-CC18,development_table,2,Public,168000
+32,pendigits,archive.ics.uci.edu/ml/datasets/optical+recognition+of+handwritten+digits,10992,16,clf,OpenML-CC18,,10,Public,1494912
+37,diabetes,archive.ics.uci.edu/ml/datasets/pima+indians+diabetes,768,8,clf,OpenML-CC18,development_table,2,Public,55296
+38,sick,archive.ics.uci.edu/ml/datasets/thyroid+disease,3772,29,clf,OpenML-CC18,study_table,2,Public,905280
+44,spambase,archive.ics.uci.edu/ml/datasets/spambase,4601,57,clf,OpenML-CC18,study_table,2,Public,2134864
+46,splice,archive.ics.uci.edu/ml/datasets/molecular+biology+(splice-junction+gene+sequences),3190,60,clf,OpenML-CC18,duplicate_of:46958,3,Public,1556720
+50,tic-tac-toe,archive.ics.uci.edu/ml/datasets/tic-tac-toe+endgame,958,9,clf,OpenML-CC18,,2,Public,76640
+54,vehicle,archive.ics.uci.edu/ml/datasets/statlog+(vehicle+silhouettes),846,18,clf,OpenML-CC18,,4,Public,128592
+151,electricity,inescporto.pt/~jgama/ales/ales_5.html,45312,8,clf,OpenML-CC18,,2,Public,3262464
+182,satimage,(none on OpenML),6430,36,clf,OpenML-CC18,,6,Public,1903280
+188,eucalyptus,cs.waikato.ac.nz/ml/weka/datasets.html,736,19,clf,OpenML-CC18,,5,Public,117760
+300,isolet,archive.ics.uci.edu/ml/datasets/isolet,7797,617,clf,OpenML-CC18,filter:p>100,26,Public,38548368
+307,vowel,archive.ics.uci.edu/ml/datasets/connectionist+bench+(vowel+recognition+-+deterding+data),990,12,clf,OpenML-CC18,filter:classes not in 2-10,11,Public,102960
+458,analcatdata_authorship,stern.nyu.edu/~jsimonof/analcatdata,841,70,clf,OpenML-CC18,,4,Public,477688
+469,analcatdata_dmft,stern.nyu.edu/~jsimonof/analcatdata,797,4,clf,OpenML-CC18,,6,Public,31880
+554,mnist_784,(none on OpenML),70000,784,clf,OpenML-CC18,filter:p>100,10,Public,439600000
+1049,pc4,openscience.us/repo/defect/mccabehalsted/pc4.html,1458,37,clf,OpenML-CC18,same_source_as_study_table:1050/1068,2,Public,443232
+1050,pc3,openscience.us/repo/defect/mccabehalsted/pc3.html,1563,37,clf,OpenML-CC18,study_table,2,Public,475152
+1053,jm1,promise.site.uottawa.ca/serepository,10885,21,clf,OpenML-CC18,duplicate_of:46979,2,Public,1915760
+1063,kc2,openscience.us/repo/defect/mccabehalsted/kc2.html,522,21,clf,OpenML-CC18,same_source_as_study_table:1050/1068,2,Public,91872
+1067,kc1,openscience.us/repo/defect/mccabehalsted/kc2.html,2109,21,clf,OpenML-CC18,development_table,2,Public,371184
+1068,pc1,openscience.us/repo/defect/mccabehalsted/pc1.html,1109,21,clf,OpenML-CC18,study_table,2,Public,195184
+1461,bank-marketing,archive.ics.uci.edu/ml/datasets/bank+marketing,45211,16,clf,OpenML-CC18,duplicate_of:46910,2,Public,6148696
+1462,banknote-authentication,(none on OpenML),1372,4,clf,OpenML-CC18,,2,Public,54880
+1464,blood-transfusion-service-center,archive.ics.uci.edu/ml/datasets/blood+transfusion+service+center,748,4,clf,OpenML-CC18,duplicate_of:46913,2,Public,29920
+1468,cnae-9,archive.ics.uci.edu/ml/datasets/cnae-9,1080,856,clf,OpenML-CC18,filter:p>100,9,Public,7404480
+1475,first-order-theorem-proving,(none on OpenML),6118,51,clf,OpenML-CC18,,6,Public,2545088
+1478,har,(none on OpenML),10299,561,clf,OpenML-CC18,filter:p>100,6,Public,46304304
+1480,ilpd,(none on OpenML),583,10,clf,OpenML-CC18,study_table,2,Public,51304
+1485,madelon,(none on OpenML),2600,500,clf,OpenML-CC18,filter:p>100,2,Public,10420800
+1486,nomao,archive.ics.uci.edu/ml/datasets/nomao,34465,118,clf,OpenML-CC18,filter:p>100,2,Public,32810680
+1487,ozone-level-8hr,(none on OpenML),2534,72,clf,OpenML-CC18,development_table,2,Public,1479856
+1489,phoneme,sci2s.ugr.es/keel/dataset.php?cod=105#sub2,5404,5,clf,OpenML-CC18,development_table,2,Public,259392
+1494,qsar-biodeg,(none on OpenML),1055,41,clf,OpenML-CC18,duplicate_of:46952,2,Public,354480
+1497,wall-robot-navigation,(none on OpenML),5456,24,clf,OpenML-CC18,,4,Public,1091200
+1501,semeion,(none on OpenML),1593,256,clf,OpenML-CC18,filter:p>100,10,Public,3275208
+1510,wdbc,(none on OpenML),569,30,clf,OpenML-CC18,study_table,2,Public,141112
+1590,adult,archive.ics.uci.edu/ml/datasets/adult,48842,14,clf,OpenML-CC18,study_table,2,Public,5861040
+4134,Bioresponse,(none on OpenML),3751,1776,clf,OpenML-CC18,filter:p>100,2,Public,53324216
+4534,PhishingWebsites,(none on OpenML),11055,30,clf,OpenML-CC18,,2,Public,2741640
+4538,GesturePhaseSegmentationProcessed,(none on OpenML),9873,32,clf,OpenML-CC18,,5,Public,2606472
+6332,cylinder-bands,(none on OpenML),540,39,clf,OpenML-CC18,,2,Public,172800
+23381,dresses-sales,(none on OpenML),500,12,clf,OpenML-CC18,,2,Public,52000
+23517,numerai28.6,kaggle.com/datasets/numerai/encrypted-stock-market-data-from-numerai,96320,21,clf,OpenML-CC18,,2,Public,16952320
+40499,texture,sci2s.ugr.es/keel/dataset.php?cod=72,5500,40,clf,OpenML-CC18,filter:classes not in 2-10,11,Public,1804000
+40668,connect-4,archive.ics.uci.edu/ml/datasets/connect-4,67557,42,clf,OpenML-CC18,,3,public,23239608
+40670,dna,(none on OpenML),3186,180,clf,OpenML-CC18,filter:p>100,3,public,4613328
+40701,churn,(none on OpenML),5000,20,clf,OpenML-CC18,duplicate_of:46915,2,public,840000
+40923,Devnagari-Script,web.archive.org/web/20160105230017/http://cvresearchnepal.com/wordpress/dhcd,92000,1024,clf,OpenML-CC18,filter:p>100,46,Public,754400000
+40927,CIFAR_10,(none on OpenML),60000,3072,clf,OpenML-CC18,filter:p>100,10,Public,1475040000
+40966,MiceProtein,(none on OpenML),1080,81,clf,OpenML-CC18,,8,Public,708480
+40975,car,archive.ics.uci.edu/ml/datasets/car+evaluation,1728,6,clf,OpenML-CC18,,4,Public,96768
+40978,Internet-Advertisements,(none on OpenML),3279,1558,clf,OpenML-CC18,filter:p>100,2,Public,40895688
+40979,mfeat-pixel,(none on OpenML),2000,240,clf,OpenML-CC18,filter:p>100,10,Public,3856000
+40982,steel-plates-fault,(none on OpenML),1941,27,clf,OpenML-CC18,,7,Public,434784
+40983,wilt,(none on OpenML),4839,5,clf,OpenML-CC18,development_table,2,Public,232272
+40984,segment,archive.ics.uci.edu/ml/datasets/image+segmentation,2310,19,clf,OpenML-CC18,,7,Public,369600
+40994,climate-model-simulation-crashes,(none on OpenML),540,20,clf,OpenML-CC18,,2,Public,90720
+40996,Fashion-MNIST,github.com/zalandoresearch/fashion-mnist,70000,784,clf,OpenML-CC18,filter:p>100,10,Public,439600000
+41021,Moneyball,(none on OpenML),1232,14,reg,OpenML-CTR23,,,Public,147840
+41027,jungle_chess_2pcs_raw_endgame_complete,(none on OpenML),44819,6,clf,OpenML-CC18,,3,Public,2509864
+44956,abalone,archive.ics.uci.edu/ml/datasets/abalone,4177,8,reg,OpenML-CTR23,study_table,,CC BY 4.0,300744
+44957,airfoil_self_noise,archive.ics.uci.edu/ml/datasets/airfoil+self-noise,1503,5,reg,OpenML-CTR23,development_table,,CC BY 4.0,72144
+44958,auction_verification,archive-beta.ics.uci.edu/ml/datasets/auction+verification,2043,7,reg,OpenML-CTR23,,,CC BY 4.0,130752
+44959,concrete_compressive_strength,archive.ics.uci.edu/ml/datasets/concrete+compressive+strength,1030,8,reg,OpenML-CTR23,development_table,,CC BY 4.0,74160
+44960,energy_efficiency,archive.ics.uci.edu/ml/datasets/energy+efficiency,768,8,reg,OpenML-CTR23,study_table,,CC BY 4.0,55296
+44962,forest_fires,archive.ics.uci.edu/ml/datasets/forest+fires,517,12,reg,OpenML-CTR23,study_table,,CC BY 4.0,53768
+44963,physiochemical_protein,archive.ics.uci.edu/ml/datasets/physicochemical+properties+of+protein+tertiary+structure,45730,9,reg,OpenML-CTR23,duplicate_of:46949,,CC BY 4.0,3658400
+44964,superconductivity,archive.ics.uci.edu/ml/datasets/superconductivty+data,21263,81,reg,OpenML-CTR23,duplicate_of:46961,,CC BY 4.0,13948528
+44965,geographical_origin_of_music,archive.ics.uci.edu/ml/datasets/geographical+original+of+music,1059,116,reg,OpenML-CTR23,filter:p>100,,CC BY 4.0,991224
+44966,solar_flare,archive.ics.uci.edu/ml/datasets/solar+flare,1066,10,reg,OpenML-CTR23,,,CC BY 4.0,93808
+44967,student_performance_por,archive.ics.uci.edu/ml/datasets/student+performance,649,30,reg,OpenML-CTR23,,,CC BY 4.0,160952
+44969,naval_propulsion_plant,archive.ics.uci.edu/ml/datasets/condition+based+maintenance+of+naval+propulsion+plants,11934,14,reg,OpenML-CTR23,,,CC BY 4.0,1432080
+44970,QSAR_fish_toxicity,archive.ics.uci.edu/ml/datasets/qsar+fish+toxicity,908,6,reg,OpenML-CTR23,study_table,,CC BY 4.0,50848
+44971,white_wine,archive.ics.uci.edu/ml/datasets/wine,4898,11,reg,OpenML-CTR23,same_source_as_study_table:44972,,CC BY 4.0,470208
+44972,red_wine,archive.ics.uci.edu/ml/datasets/wine,1599,11,reg,OpenML-CTR23,study_table,,CC BY 4.0,153504
+44973,grid_stability,archive.ics.uci.edu/ml/datasets/electrical+grid+stability+simulated+data+,10000,12,reg,OpenML-CTR23,,,CC BY 4.0,1040000
+44974,video_transcoding,archive.ics.uci.edu/ml/datasets/online+video+characteristics+and+transcoding+time+dataset#,68784,18,reg,OpenML-CTR23,study_table,,CC BY 4.0,10455168
+44975,wave_energy,archive.ics.uci.edu/ml/datasets/wave+energy+converters,72000,48,reg,OpenML-CTR23,,,CC BY 4.0,28224000
+44976,sarcos,gaussianprocess.org/gpml/data,48933,21,reg,OpenML-CTR23,,,Public,8612208
+44977,california_housing,dcc.fc.up.pt/~ltorgo/regression/cal_housing.html,20640,8,reg,OpenML-CTR23,development_table,,Public,1486080
+44978,cpu_activity,dcc.fc.up.pt/~ltorgo/regression/datasets.html,8192,21,reg,OpenML-CTR23,,,Public,1441792
+44979,diamonds,ggplot2.tidyverse.org/reference/diamonds.html,53940,9,reg,OpenML-CTR23,duplicate_of:46923,,Public,4315200
+44980,kin8nm,cs.toronto.edu/~delve/data/kin/desc.html,8192,8,reg,OpenML-CTR23,,,Public,589824
+44981,pumadyn32nh,ftp.cs.toronto.edu/pub/neuron/delve/data/tarfiles/pumadyn-family,8192,32,reg,OpenML-CTR23,,,Public,2162688
+44983,miami_housing,kaggle.com/datasets/deepcontractor/miami-housing-dataset,13932,15,reg,OpenML-CTR23,duplicate_of:46942,,CC0: Public Domain,1783296
+44984,cps88wages,personal.psu.edu/hxb11/median.htm,28155,6,reg,OpenML-CTR23,study_table,,Public,1576680
+44987,socmob,openml.org/search?type=data&sort=runs&id=541&status=active,1156,5,reg,OpenML-CTR23,,,Non-commercial scholarly and teaching purposes.,55488
+44989,kings_county,kaggle.com/datasets/harlfoxem/housesalesprediction,21613,21,reg,OpenML-CTR23,,,CC 0: Public Domain,3803888
+44990,brazilian_houses,kaggle.com/datasets/rubenssjr/brasilian-houses-to-rent,10692,9,reg,OpenML-CTR23,study_table,,CC 0: Public Domain,855360
+44992,fps_benchmark,openml.org/search?type=data&sort=runs&id=42737&status=active,24624,43,reg,OpenML-CTR23,study_table,,CC BY,8667648
+44993,health_insurance,rdrr.io/cran/ecdat/man/hi.html,22272,11,reg,OpenML-CTR23,,,GPL (>= 2),2138112
+44994,cars,search.r-project.org/cran/refmans/caret/html/cars.html,804,17,reg,OpenML-CTR23,study_table,,Public,115776
+45012,fifa,kaggle.com/datasets/stefanoleone992/fifa-22-complete-player-dataset,19178,28,reg,OpenML-CTR23,study_table,,CC0: Public Domain,4449296
+45402,space_ga,openml.org/search?type=data&sort=runs&id=507&status=active,3107,6,reg,OpenML-CTR23,,,Public,173992
+46904,airfoil_self_noise,doi.org/10.24432/c5vw2c,1503,5,reg,TabArena-v0.1,same_source_as_development_table:44957,,CC BY 4.0,72144
+46905,Amazon_employee_access,kaggle.com/c/amazon-employee-access-challenge,32769,9,clf,TabArena-v0.1,,2,Public Domain,2621520
+46906,anneal,doi.org/10.24432/c5rw2f,898,38,clf,TabArena-v0.1,,5,CC BY 4.0,280176
+46907,Another-Dataset-on-used-Fiat-500,kaggle.com/datasets/paolocons/another-fiat-500-dataset-1538-rows,1538,7,reg,TabArena-v0.1,,,CC0: Public Domain,98432
+46908,APSFailure,doi.org/10.24432/c5v60q,76000,170,clf,TabArena-v0.1,filter:p>100,2,CC BY 4.0,103968000
+46910,bank-marketing,doi.org/10.24432/c5k306,45211,13,clf,TabArena-v0.1,,2,CC BY 4.0,5063632
+46911,Bank_Customer_Churn,kaggle.com/datasets/gauravtopre/bank-customer-churn-dataset,10000,10,clf,TabArena-v0.1,,2,Public,880000
+46912,Bioresponse,kaggle.com/c/bioresponse,3751,1776,clf,TabArena-v0.1,filter:p>100,2,Public Domain,53324216
+46913,blood-transfusion-service-center,doi.org/10.24432/c5gs39,748,4,clf,TabArena-v0.1,,2,CC BY 4.0,29920
+46915,churn,see description,5000,19,clf,TabArena-v0.1,,2,MIT License,800000
+46916,coil2000_insurance_policies,doi.org/10.24432/c5630s,9822,85,clf,TabArena-v0.1,,2,CC BY 4.0,6757536
+46917,concrete_compressive_strength,doi.org/10.24432/c5pk67,1030,8,reg,TabArena-v0.1,same_source_as_development_table:44959,,CC BY 4.0,74160
+46918,credit-g,doi.org/10.24432/c5nc77,1000,20,clf,TabArena-v0.1,same_source_as_development_table:31,2,CC BY 4.0,168000
+46919,credit_card_clients_default,doi.org/10.24432/c55s3h,30000,23,clf,TabArena-v0.1,study_table,2,CC BY 4.0,5760000
+46920,customer_satisfaction_in_airline,kaggle.com/datasets/yakhyojon/customer-satisfaction-in-airline,129880,21,clf,TabArena-v0.1,study_table,2,CC0: Public Domain,22858880
+46921,diabetes,see description,768,8,clf,TabArena-v0.1,same_source_as_development_table:37,2,CC0: Public Domain,55296
+46922,Diabetes130US,doi.org/10.24432/c5230j,71518,47,clf,TabArena-v0.1,study_table,2,CC BY 4.0,27462912
+46923,diamonds,github.com/tidyverse/ggplot2/blob/main/data-raw/diamonds.csv,53940,9,reg,TabArena-v0.1,,,MIT License,4315200
+46924,E-CommereShippingData,kaggle.com/datasets/prachi13/customer-analytics,10999,10,clf,TabArena-v0.1,,2,Public Domain,967912
+46927,Fitness_Club,kaggle.com/datasets/ddosad/datacamps-data-science-associate-certification,1500,6,clf,TabArena-v0.1,,2,Public Domain,84000
+46928,Food_Delivery_Time,kaggle.com/datasets/rajatkumar30/food-delivery-time,45451,9,reg,TabArena-v0.1,,,Database Contents License (DbCL) v1.0,3636080
+46929,GiveMeSomeCredit,kaggle.com/competitions/givemesomecredit,150000,10,clf,TabArena-v0.1,study_table,2,Public,13200000
+46930,hazelnut-spread-contaminant-detection,openml.org/search?type=data&status=active&id=45538,2400,30,clf,TabArena-v0.1,,2,CC BY-SA,595200
+46931,healthcare_insurance_expenses,kaggle.com/datasets/arunjangir245/healthcare-insurance-expenses,1338,6,reg,TabArena-v0.1,,,Database Contents License (DbCL) v1.0,74928
+46932,heloc,kaggle.com/datasets/averkiyoliabev/home-equity-line-of-creditheloc,10459,23,clf,TabArena-v0.1,study_table,2,Public,2008128
+46933,hiva_agnostic,agnostic.inf.ethz.ch,3845,1617,clf,TabArena-v0.1,filter:p>100,3,Public,49769680
+46934,houses,lib.stat.cmu.edu/datasets,20640,8,reg,TabArena-v0.1,same_source_as_development_table:44977,,Public,1486080
+46935,HR_Analytics_Job_Change_of_Data_Scientists,kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists,19158,12,clf,TabArena-v0.1,,2,CC0: Public Domain,1992432
+46937,in_vehicle_coupon_recommendation,doi.org/10.24432/c5gs4p,12684,24,clf,TabArena-v0.1,,2,CC BY 4.0,2536800
+46938,Is-this-a-good-customer,kaggle.com/datasets/podsyp/is-this-a-good-customer,1723,13,clf,TabArena-v0.1,,2,CC0: Public Domain,192976
+46939,kddcup09_appetency,kdd.org/kdd-cup/view/kdd-cup-2009/intro,50000,212,clf,TabArena-v0.1,filter:p>100,2,Public,85200000
+46940,Marketing_Campaign,kaggle.com/datasets/rodsaldanha/arketing-campaign,2240,25,clf,TabArena-v0.1,study_table,2,Public,465920
+46941,maternal_health_risk,doi.org/10.24432/c5dp5d,1014,6,clf,TabArena-v0.1,development_table,3,CC BY 4.0,56784
+46942,miami_housing,openml.org/search?type=data&id=43093&sort=runs&status=active,13776,15,reg,TabArena-v0.1,,,CC BY-NC-SA,1763328
+46947,online_shoppers_intention,doi.org/10.24432/c5f88q,12330,17,clf,TabArena-v0.1,,2,CC BY 4.0,1775520
+46949,physiochemical_protein,doi.org/10.24432/c5qw3h,45730,9,reg,TabArena-v0.1,,,CC BY 4.0,3658400
+46950,polish_companies_bankruptcy,doi.org/10.24432/c5f600,5910,64,clf,TabArena-v0.1,study_table,2,CC BY 4.0,3073200
+46952,qsar-biodeg,doi.org/10.24432/c5h60m,1054,41,clf,TabArena-v0.1,,2,CC BY 4.0,354144
+46953,QSAR-TID-11,openml.org/search?type=data&sort=runs&status=active&id=3050,5742,1024,reg,TabArena-v0.1,filter:p>100,,Public,47084400
+46954,QSAR_fish_toxicity,doi.org/10.24432/c5jg7b,907,6,reg,TabArena-v0.1,same_source_as_study_table:44970,,CC BY 4.0,50792
+46955,SDSS17,kaggle.com/datasets/fedesoriano/stellar-classification-dataset-sdss17,78053,11,clf,TabArena-v0.1,,3,Public Domain,7493088
+46956,seismic-bumps,doi.org/10.24432/c5w902,2584,15,clf,TabArena-v0.1,study_table,2,CC BY 4.0,330752
+46958,splice,doi.org/10.24432/c5m888,3190,60,clf,TabArena-v0.1,,3,CC BY 4.0,1556720
+46960,students_dropout_and_academic_success,doi.org/10.24432/c5mc89,4424,36,clf,TabArena-v0.1,,3,CC BY 4.0,1309504
+46961,superconductivity,doi.org/10.24432/c53p47,21263,81,reg,TabArena-v0.1,,,CC BY 4.0,13948528
+46962,taiwanese_bankruptcy_prediction,doi.org/10.24432/c5004d,6819,94,clf,TabArena-v0.1,study_table,2,CC BY 4.0,5182440
+46963,website_phishing,doi.org/10.24432/c5b301,1353,9,clf,TabArena-v0.1,development_table,3,CC BY 4.0,108240
+46964,wine_quality,doi.org/10.24432/c56s3t,6497,12,reg,TabArena-v0.1,same_source_as_study_table:44972,,CC BY 4.0,675688
+46969,NATICUSdroid,doi.org/10.24432/c5fs64,7491,86,clf,TabArena-v0.1,,2,CC BY 4.0,5213736
+46979,jm1,openml.org/d/1053,10885,21,clf,TabArena-v0.1,same_source_as_study_table:1050/1068,2,Public Domain,1915760
+46980,MIC,doi.org/10.24432/c53p5m,1699,111,clf,TabArena-v0.1,filter:p>100,8,CC BY 4.0,1522304

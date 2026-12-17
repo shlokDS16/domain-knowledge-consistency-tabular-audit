@@ -1,0 +1,30 @@
+{
+ "rows": [],
+ "arm_errors": {
+  "T0n": "NeedsInput('TabPFN teacher labels missing for UCI-304 seed 0 fold 0: run fact_labels_tfm first')",
+  "T1n": "NeedsInput('TabPFN teacher labels missing for UCI-304 seed 0 fold 0: run fact_labels_tfm first')"
+ },
+ "features": [
+  "A51",
+  "A52",
+  "A53",
+  "A54"
+ ],
+ "device": "cpu",
+ "K": 16,
+ "flat_floor_used": 1.2228596385568828e-05,
+ "exec_s": 0.008556604385375977,
+ "peak_uss_gb": 0.0,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "launch_free_gb": 0.5,
+  "min_free_gb": 0.5
+ },
+ "wall_s": 2.0514395236968994,
+ "unit": "UCI-304__s0__e9_ablation",
+ "table": "UCI-304",
+ "tier": "A",
+ "source_class": "B",
+ "seed": 0,
+ "item": "e9_ablation"
+}

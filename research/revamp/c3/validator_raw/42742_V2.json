@@ -1,0 +1,32 @@
+```json
+[
+  {"column": "ps_ind_01", "sign": "none"},
+  {"column": "ps_ind_03", "sign": "none"},
+  {"column": "ps_ind_14", "sign": "none"},
+  {"column": "ps_ind_15", "sign": "none"},
+  {"column": "ctrl_b", "sign": "-"},
+  {"column": "ps_reg_01", "sign": "none"},
+  {"column": "ps_reg_02", "sign": "none"},
+  {"column": "ps_reg_03", "sign": "none"},
+  {"column": "ps_car_11", "sign": "none"},
+  {"column": "ps_car_12", "sign": "none"},
+  {"column": "ps_car_13", "sign": "none"},
+  {"column": "ps_car_14", "sign": "none"},
+  {"column": "ps_car_15", "sign": "none"},
+  {"column": "ctrl_a", "sign": "+"},
+  {"column": "ps_calc_01", "sign": "none"},
+  {"column": "ps_calc_02", "sign": "none"},
+  {"column": "ps_calc_03", "sign": "none"},
+  {"column": "ps_calc_04", "sign": "none"},
+  {"column": "ps_calc_05", "sign": "none"},
+  {"column": "ps_calc_06", "sign": "none"},
+  {"column": "ps_calc_07", "sign": "none"},
+  {"column": "ps_calc_08", "sign": "none"},
+  {"column": "ps_calc_09", "sign": "none"},
+  {"column": "ps_calc_10", "sign": "none"},
+  {"column": "ps_calc_11", "sign": "none"},
+  {"column": "ps_calc_12", "sign": "none"},
+  {"column": "ps_calc_13", "sign": "none"},
+  {"column": "ps_calc_14", "sign": "none"}
+]
+```

@@ -1,0 +1,17 @@
+[
+  {"column":"age","sign":"none"},
+  {"column":"Medu","sign":"none"},
+  {"column":"ctrl_b","sign":"-"},
+  {"column":"Fedu","sign":"none"},
+  {"column":"traveltime","sign":"none"},
+  {"column":"studytime","sign":"none"},
+  {"column":"ctrl_a","sign":"+"},
+  {"column":"failures","sign":"none"},
+  {"column":"famrel","sign":"none"},
+  {"column":"freetime","sign":"none"},
+  {"column":"goout","sign":"none"},
+  {"column":"Dalc","sign":"none"},
+  {"column":"Walc","sign":"none"},
+  {"column":"health","sign":"none"},
+  {"column":"absences","sign":"none"}
+]

@@ -1,0 +1,10 @@
+--- analysis/revamp/main/analyze_main.py	2026-11-19 09:43:55.220761900 +0530
++++ research/revamp/design/am11_staging/analyze_main.py	2026-11-24 17:49:15.091349700 +0530
+@@ -50,6 +50,7 @@
+         sub = df[(df.table == t) & (df.arm == arm) & (df.metric == "vpr")]
+         if features is not None:
+             sub = sub[sub.feature.isin(features.get(t, []))]
++        sub = sub[sub.seed.isin(list(seeds))]   # AM-11: average only the requested seeds (before, every seed present entered the mean)
+         missing = [s for s in seeds if not _has_all_seeds(sub, [s])]
+         if missing:
+             dropped.append(dict(table=t, arm=arm, seeds=missing))
