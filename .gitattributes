@@ -1,0 +1,2 @@
+# No line-ending conversion anywhere: the hash-controlled files must be byte-identical in a fresh checkout so that freeze_c02.py --verify reproduces the hashes.
+* -text

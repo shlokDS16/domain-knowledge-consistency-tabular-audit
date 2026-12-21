@@ -49,3 +49,5 @@ The amendment adds LimiX-2 as a second confirmatory foundation model (arm A25, t
 ## Licence
 
 Code: MIT (`LICENSE`). Data sets remain under the terms of their sources.
+
+**Export notes (2026-12-21).** `analysis/revamp/main/LIMIX2_PIN.json` in this repository is a cleaned copy: local paths, the interpreter path and the full pip freeze were removed and only the pins the code reads plus the direct dependencies remain. Its new hash is recorded in `research/revamp/decisions/C02_FREEZE_AM19x.md5` (export-only amendment; it supersedes the AM19 hash for this one file; the original is in the project tree). `.gitattributes` keeps the original line endings of the hash-controlled files so that `freeze_c02.py --verify` reproduces the hashes in a fresh checkout; the 55 files reported MISSING are not part of this repository by design (raw data, checkpoint, curve arrays).
