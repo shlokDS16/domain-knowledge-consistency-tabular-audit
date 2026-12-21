@@ -1,7 +1,7 @@
 # Domain-knowledge consistency of tabular learners: code and results
 
 Code, frozen plan, hash lists, sign file, run logs and unit-level result files for the paper
-**Domain-knowledge consistency of tabular learners: a pre-registered audit of documented feature directions and post-hoc monotone repairs**
+**Domain-knowledge consistency of tabular learners and foundation models: a pre-registered audit of documented feature directions**
 by Shlok Kumar Goenka and Ganesh Khekare (School of Computer Science and Engineering, VIT Vellore).
 
 The study audits 31 public tables for violations of documented feature directions (the violation pair rate) across boosted trees, tabular foundation models, monotone networks and post-hoc repairs, under a plan frozen before any held-out table was opened.
