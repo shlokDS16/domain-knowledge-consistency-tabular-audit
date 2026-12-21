@@ -1,0 +1,246 @@
+=== selfcheck Fri Dec 18 07:41:09 IST 2026
+start 196__s0__e1_nn50_tfm
+done 196__s0__e1_nn50_tfm 55s
+one_item {'done': 1, 'skipped': 0, 'errors': 0, 'memcap': 0}
+start 982__s0__e1_nn50_tfm
+done 982__s0__e1_nn50_tfm 30s
+one_item {'done': 1, 'skipped': 1, 'errors': 0, 'memcap': 0}
+complete {'done': 0, 'skipped': 2}
+=== selfcheck rc=0 Fri Dec 18 07:42:38 IST 2026
+=== main Fri Dec 18 07:42:38 IST 2026
+start 196__s0__e1_nn20_tfm
+done 196__s0__e1_nn20_tfm 40s
+one_item {'done': 1, 'skipped': 0, 'errors': 0, 'memcap': 0}
+start 196__s0__e1_nn100_tfm
+done 196__s0__e1_nn100_tfm 41s
+one_item {'done': 1, 'skipped': 1, 'errors': 0, 'memcap': 0}
+start 196__s1__e1_nn20_tfm
+done 196__s1__e1_nn20_tfm 39s
+one_item {'done': 1, 'skipped': 2, 'errors': 0, 'memcap': 0}
+start 196__s1__e1_nn100_tfm
+done 196__s1__e1_nn100_tfm 34s
+one_item {'done': 1, 'skipped': 3, 'errors': 0, 'memcap': 0}
+start 196__s2__e1_nn20_tfm
+done 196__s2__e1_nn20_tfm 31s
+one_item {'done': 1, 'skipped': 4, 'errors': 0, 'memcap': 0}
+start 196__s2__e1_nn100_tfm
+done 196__s2__e1_nn100_tfm 32s
+one_item {'done': 1, 'skipped': 5, 'errors': 0, 'memcap': 0}
+start 982__s0__e1_nn20_tfm
+done 982__s0__e1_nn20_tfm 19s
+one_item {'done': 1, 'skipped': 6, 'errors': 0, 'memcap': 0}
+start 982__s0__e1_nn100_tfm
+done 982__s0__e1_nn100_tfm 20s
+one_item {'done': 1, 'skipped': 7, 'errors': 0, 'memcap': 0}
+start 982__s1__e1_nn20_tfm
+done 982__s1__e1_nn20_tfm 20s
+one_item {'done': 1, 'skipped': 8, 'errors': 0, 'memcap': 0}
+start 982__s1__e1_nn100_tfm
+done 982__s1__e1_nn100_tfm 21s
+one_item {'done': 1, 'skipped': 9, 'errors': 0, 'memcap': 0}
+start 982__s2__e1_nn20_tfm
+done 982__s2__e1_nn20_tfm 20s
+one_item {'done': 1, 'skipped': 10, 'errors': 0, 'memcap': 0}
+start 982__s2__e1_nn100_tfm
+done 982__s2__e1_nn100_tfm 20s
+one_item {'done': 1, 'skipped': 11, 'errors': 0, 'memcap': 0}
+start 1050__s0__e1_nn20_tfm
+done 1050__s0__e1_nn20_tfm 47s
+one_item {'done': 1, 'skipped': 12, 'errors': 0, 'memcap': 0}
+start 1050__s0__e1_nn100_tfm
+done 1050__s0__e1_nn100_tfm 47s
+one_item {'done': 1, 'skipped': 13, 'errors': 0, 'memcap': 0}
+start 1050__s1__e1_nn20_tfm
+done 1050__s1__e1_nn20_tfm 47s
+one_item {'done': 1, 'skipped': 14, 'errors': 0, 'memcap': 0}
+start 1050__s1__e1_nn100_tfm
+done 1050__s1__e1_nn100_tfm 46s
+one_item {'done': 1, 'skipped': 15, 'errors': 0, 'memcap': 0}
+start 1050__s2__e1_nn20_tfm
+done 1050__s2__e1_nn20_tfm 46s
+one_item {'done': 1, 'skipped': 16, 'errors': 0, 'memcap': 0}
+start 1050__s2__e1_nn100_tfm
+done 1050__s2__e1_nn100_tfm 46s
+one_item {'done': 1, 'skipped': 17, 'errors': 0, 'memcap': 0}
+start 1068__s0__e1_nn20_tfm
+done 1068__s0__e1_nn20_tfm 30s
+one_item {'done': 1, 'skipped': 18, 'errors': 0, 'memcap': 0}
+start 1068__s0__e1_nn100_tfm
+done 1068__s0__e1_nn100_tfm 30s
+one_item {'done': 1, 'skipped': 19, 'errors': 0, 'memcap': 0}
+start 1068__s1__e1_nn20_tfm
+done 1068__s1__e1_nn20_tfm 33s
+one_item {'done': 1, 'skipped': 20, 'errors': 0, 'memcap': 0}
+start 1068__s1__e1_nn100_tfm
+done 1068__s1__e1_nn100_tfm 37s
+one_item {'done': 1, 'skipped': 21, 'errors': 0, 'memcap': 0}
+start 1068__s2__e1_nn20_tfm
+done 1068__s2__e1_nn20_tfm 32s
+one_item {'done': 1, 'skipped': 22, 'errors': 0, 'memcap': 0}
+start 1068__s2__e1_nn100_tfm
+done 1068__s2__e1_nn100_tfm 31s
+one_item {'done': 1, 'skipped': 23, 'errors': 0, 'memcap': 0}
+start 1480__s0__e1_nn20_tfm
+done 1480__s0__e1_nn20_tfm 55s
+one_item {'done': 1, 'skipped': 24, 'errors': 0, 'memcap': 0}
+start 1480__s0__e1_nn100_tfm
+done 1480__s0__e1_nn100_tfm 61s
+one_item {'done': 1, 'skipped': 25, 'errors': 0, 'memcap': 0}
+start 1480__s1__e1_nn20_tfm
+done 1480__s1__e1_nn20_tfm 55s
+one_item {'done': 1, 'skipped': 26, 'errors': 0, 'memcap': 0}
+start 1480__s1__e1_nn100_tfm
+done 1480__s1__e1_nn100_tfm 58s
+one_item {'done': 1, 'skipped': 27, 'errors': 0, 'memcap': 0}
+start 1480__s2__e1_nn20_tfm
+done 1480__s2__e1_nn20_tfm 54s
+one_item {'done': 1, 'skipped': 28, 'errors': 0, 'memcap': 0}
+start 1480__s2__e1_nn100_tfm
+done 1480__s2__e1_nn100_tfm 53s
+one_item {'done': 1, 'skipped': 29, 'errors': 0, 'memcap': 0}
+start 1510__s0__e1_nn20_tfm
+done 1510__s0__e1_nn20_tfm 20s
+one_item {'done': 1, 'skipped': 30, 'errors': 0, 'memcap': 0}
+start 1510__s0__e1_nn100_tfm
+done 1510__s0__e1_nn100_tfm 20s
+one_item {'done': 1, 'skipped': 31, 'errors': 0, 'memcap': 0}
+start 1510__s1__e1_nn20_tfm
+done 1510__s1__e1_nn20_tfm 20s
+one_item {'done': 1, 'skipped': 32, 'errors': 0, 'memcap': 0}
+start 1510__s1__e1_nn100_tfm
+done 1510__s1__e1_nn100_tfm 20s
+one_item {'done': 1, 'skipped': 33, 'errors': 0, 'memcap': 0}
+start 1510__s2__e1_nn20_tfm
+done 1510__s2__e1_nn20_tfm 20s
+one_item {'done': 1, 'skipped': 34, 'errors': 0, 'memcap': 0}
+start 1510__s2__e1_nn100_tfm
+done 1510__s2__e1_nn100_tfm 20s
+one_item {'done': 1, 'skipped': 35, 'errors': 0, 'memcap': 0}
+start 1590__s0__e1_nn20_tfm
+done 1590__s0__e1_nn20_tfm 119s
+one_item {'done': 1, 'skipped': 36, 'errors': 0, 'memcap': 0}
+start 1590__s0__e1_nn100_tfm
+done 1590__s0__e1_nn100_tfm 117s
+one_item {'done': 1, 'skipped': 37, 'errors': 0, 'memcap': 0}
+start 1590__s1__e1_nn20_tfm
+done 1590__s1__e1_nn20_tfm 118s
+one_item {'done': 1, 'skipped': 38, 'errors': 0, 'memcap': 0}
+start 1590__s1__e1_nn100_tfm
+done 1590__s1__e1_nn100_tfm 116s
+one_item {'done': 1, 'skipped': 39, 'errors': 0, 'memcap': 0}
+start 1590__s2__e1_nn20_tfm
+done 1590__s2__e1_nn20_tfm 116s
+one_item {'done': 1, 'skipped': 40, 'errors': 0, 'memcap': 0}
+start 1590__s2__e1_nn100_tfm
+done 1590__s2__e1_nn100_tfm 117s
+one_item {'done': 1, 'skipped': 41, 'errors': 0, 'memcap': 0}
+start 42192__s0__e1_nn20_tfm
+done 42192__s0__e1_nn20_tfm 212s
+one_item {'done': 1, 'skipped': 42, 'errors': 0, 'memcap': 0}
+start 42192__s0__e1_nn100_tfm
+done 42192__s0__e1_nn100_tfm 213s
+one_item {'done': 1, 'skipped': 43, 'errors': 0, 'memcap': 0}
+start 42192__s1__e1_nn20_tfm
+done 42192__s1__e1_nn20_tfm 212s
+one_item {'done': 1, 'skipped': 44, 'errors': 0, 'memcap': 0}
+start 42192__s1__e1_nn100_tfm
+done 42192__s1__e1_nn100_tfm 212s
+one_item {'done': 1, 'skipped': 45, 'errors': 0, 'memcap': 0}
+start 42192__s2__e1_nn20_tfm
+done 42192__s2__e1_nn20_tfm 213s
+one_item {'done': 1, 'skipped': 46, 'errors': 0, 'memcap': 0}
+start 42192__s2__e1_nn100_tfm
+done 42192__s2__e1_nn100_tfm 212s
+one_item {'done': 1, 'skipped': 47, 'errors': 0, 'memcap': 0}
+start 44972__s0__e1_nn20_tfm
+done 44972__s0__e1_nn20_tfm 61s
+one_item {'done': 1, 'skipped': 48, 'errors': 0, 'memcap': 0}
+start 44972__s0__e1_nn100_tfm
+done 44972__s0__e1_nn100_tfm 62s
+one_item {'done': 1, 'skipped': 49, 'errors': 0, 'memcap': 0}
+start 44972__s1__e1_nn20_tfm
+done 44972__s1__e1_nn20_tfm 61s
+one_item {'done': 1, 'skipped': 50, 'errors': 0, 'memcap': 0}
+start 44972__s1__e1_nn100_tfm
+done 44972__s1__e1_nn100_tfm 61s
+one_item {'done': 1, 'skipped': 51, 'errors': 0, 'memcap': 0}
+start 44972__s2__e1_nn20_tfm
+done 44972__s2__e1_nn20_tfm 63s
+one_item {'done': 1, 'skipped': 52, 'errors': 0, 'memcap': 0}
+start 44972__s2__e1_nn100_tfm
+done 44972__s2__e1_nn100_tfm 72s
+one_item {'done': 1, 'skipped': 53, 'errors': 0, 'memcap': 0}
+start 46919__s0__e1_nn20_tfm
+done 46919__s0__e1_nn20_tfm 75s
+one_item {'done': 1, 'skipped': 54, 'errors': 0, 'memcap': 0}
+start 46919__s0__e1_nn100_tfm
+done 46919__s0__e1_nn100_tfm 77s
+one_item {'done': 1, 'skipped': 55, 'errors': 0, 'memcap': 0}
+start 46919__s1__e1_nn20_tfm
+done 46919__s1__e1_nn20_tfm 78s
+one_item {'done': 1, 'skipped': 56, 'errors': 0, 'memcap': 0}
+start 46919__s1__e1_nn100_tfm
+done 46919__s1__e1_nn100_tfm 77s
+one_item {'done': 1, 'skipped': 57, 'errors': 0, 'memcap': 0}
+start 46919__s2__e1_nn20_tfm
+done 46919__s2__e1_nn20_tfm 76s
+one_item {'done': 1, 'skipped': 58, 'errors': 0, 'memcap': 0}
+start 46919__s2__e1_nn100_tfm
+done 46919__s2__e1_nn100_tfm 73s
+one_item {'done': 1, 'skipped': 59, 'errors': 0, 'memcap': 0}
+start 46929__s0__e1_nn20_tfm
+done 46929__s0__e1_nn20_tfm 215s
+one_item {'done': 1, 'skipped': 60, 'errors': 0, 'memcap': 0}
+start 46929__s0__e1_nn100_tfm
+done 46929__s0__e1_nn100_tfm 214s
+one_item {'done': 1, 'skipped': 61, 'errors': 0, 'memcap': 0}
+start 46929__s1__e1_nn20_tfm
+done 46929__s1__e1_nn20_tfm 212s
+one_item {'done': 1, 'skipped': 62, 'errors': 0, 'memcap': 0}
+start 46929__s1__e1_nn100_tfm
+done 46929__s1__e1_nn100_tfm 213s
+one_item {'done': 1, 'skipped': 63, 'errors': 0, 'memcap': 0}
+start 46929__s2__e1_nn20_tfm
+done 46929__s2__e1_nn20_tfm 208s
+one_item {'done': 1, 'skipped': 64, 'errors': 0, 'memcap': 0}
+start 46929__s2__e1_nn100_tfm
+done 46929__s2__e1_nn100_tfm 217s
+one_item {'done': 1, 'skipped': 65, 'errors': 0, 'memcap': 0}
+start 46932__s0__e1_nn20_tfm
+done 46932__s0__e1_nn20_tfm 258s
+one_item {'done': 1, 'skipped': 66, 'errors': 0, 'memcap': 0}
+start 46932__s0__e1_nn100_tfm
+done 46932__s0__e1_nn100_tfm 248s
+one_item {'done': 1, 'skipped': 67, 'errors': 0, 'memcap': 0}
+start 46932__s1__e1_nn20_tfm
+done 46932__s1__e1_nn20_tfm 241s
+one_item {'done': 1, 'skipped': 68, 'errors': 0, 'memcap': 0}
+start 46932__s1__e1_nn100_tfm
+done 46932__s1__e1_nn100_tfm 240s
+one_item {'done': 1, 'skipped': 69, 'errors': 0, 'memcap': 0}
+start 46932__s2__e1_nn20_tfm
+done 46932__s2__e1_nn20_tfm 244s
+one_item {'done': 1, 'skipped': 70, 'errors': 0, 'memcap': 0}
+start 46932__s2__e1_nn100_tfm
+done 46932__s2__e1_nn100_tfm 247s
+one_item {'done': 1, 'skipped': 71, 'errors': 0, 'memcap': 0}
+start 46950__s0__e1_nn20_tfm
+done 46950__s0__e1_nn20_tfm 334s
+one_item {'done': 1, 'skipped': 72, 'errors': 0, 'memcap': 0}
+start 46950__s0__e1_nn100_tfm
+done 46950__s0__e1_nn100_tfm 331s
+one_item {'done': 1, 'skipped': 73, 'errors': 0, 'memcap': 0}
+start 46950__s1__e1_nn20_tfm
+done 46950__s1__e1_nn20_tfm 332s
+one_item {'done': 1, 'skipped': 74, 'errors': 0, 'memcap': 0}
+start 46950__s1__e1_nn100_tfm
+done 46950__s1__e1_nn100_tfm 330s
+one_item {'done': 1, 'skipped': 75, 'errors': 0, 'memcap': 0}
+start 46950__s2__e1_nn20_tfm
+done 46950__s2__e1_nn20_tfm 331s
+one_item {'done': 1, 'skipped': 76, 'errors': 0, 'memcap': 0}
+start 46950__s2__e1_nn100_tfm
+done 46950__s2__e1_nn100_tfm 331s
+one_item {'done': 1, 'skipped': 77, 'errors': 0, 'memcap': 0}
+complete {'done': 0, 'skipped': 78}
+=== main rc=0 Fri Dec 18 10:11:29 IST 2026

@@ -1,0 +1,61 @@
+{
+ "unit": "1068__s1__a25_limix",
+ "table": "1068",
+ "seed": 1,
+ "attempt": 1,
+ "memcap": false,
+ "wall_s": 916.1052160263062,
+ "exec_s": 913.1908786296844,
+ "peak_uss_gb": 3.4187545776367188,
+ "device": "cuda",
+ "curves_file": "1068__s1__a25_limix.curves.npz",
+ "x_pairing_grids": 5,
+ "loss_rows": [
+  {
+   "arm": "A25",
+   "metric": "loss",
+   "value": 0.17601635549763214
+  }
+ ],
+ "selfcheck": {
+  "loss": {
+   "loss_a25": 0.17601635549763214,
+   "loss_a20": 0.2622835697553831,
+   "passed": true
+  },
+  "determinism": {
+   "max_abs_diff": 0.0,
+   "tol_abs": 0.0,
+   "bit_equal": true,
+   "passed": true
+  },
+  "chunk": {
+   "d0": 0.03214845061302185,
+   "d_128": 0.03214845061302185,
+   "d_shift": 0.017951518297195435,
+   "prediction_range": 0.7428869564901106,
+   "d0_share": 0.04327502365220194,
+   "tol_abs": 0.07428869564901107,
+   "tol_share": 0.1,
+   "diag_tol_abs": 0.007428869564901106,
+   "diag_tol_share": 0.01,
+   "passed": true,
+   "diag_passed": false
+  },
+  "passed": true,
+  "abort_rule_a1": false,
+  "input_rows": 1320
+ },
+ "limix": {
+  "seed": 1,
+  "arch_version": "2.0",
+  "model_sha256": "ed01f7a0a18d25451bc9d1058b479ba6b68048aa1ebde06156c8fcfaf8b8fe81",
+  "config_md5": "4798f2397fa1365fdb13718c222ea5c5",
+  "chunk": 512,
+  "deterministic": false,
+  "triton_shim": true,
+  "rmsnorm_impl": "torch",
+  "rmsnorm_keys_changed": 1,
+  "mix_precision": true
+ }
+}

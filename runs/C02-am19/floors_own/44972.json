@@ -1,0 +1,72 @@
+{
+ "table": "44972",
+ "seed": 0,
+ "arm": "limix",
+ "item": "a25_jitter",
+ "device": "cuda",
+ "chunk": 512,
+ "floor_abs_p99": 0.00010868066466033837,
+ "floor_rel_p99": 0.00023991113768596375,
+ "above_1e4": true,
+ "tol_10x": 0.0023991113768596375,
+ "per_feature_rel_p99": {
+  "alcohol": 0.0001594316853643277,
+  "volatile_acidity": 0.00032566510065253675
+ },
+ "a1_floor_abs_p99": 1.1748542264315916e-05,
+ "limix": {
+  "seed": 0,
+  "device": "cuda",
+  "arch_version": "2.0",
+  "model_sha256": "ed01f7a0a18d25451bc9d1058b479ba6b68048aa1ebde06156c8fcfaf8b8fe81",
+  "model_bytes": 1625774719,
+  "task": "reg",
+  "config_file": "reg_default_noretrieval_v2.json",
+  "config_md5": "2e8c9c8131ee3a20a9bf576a73437638",
+  "chunk": 512,
+  "deterministic": false,
+  "n_pipelines": 8,
+  "softmax_temperature": 0.9,
+  "mix_precision": true,
+  "test_batch_mode": "full_first",
+  "test_batch_size": 16384,
+  "seed_predictor": 0,
+  "predictor_module": "inference.v2_0.predictor",
+  "versions": {
+   "python": "3.14.3",
+   "numpy": "2.4.2",
+   "torch": "2.11.0+cu130",
+   "limix": "2.0.0",
+   "kditransform": "1.2.0",
+   "nvtx": "0.2.17"
+  },
+  "triton_shim": true,
+  "rmsnorm_impl": "torch",
+  "rmsnorm_keys_changed": 1
+ },
+ "exploratory": true,
+ "context_only": "tolerance context; never replaces the A1 floors in any primary or in H1x (plan s9.2)",
+ "exec_s": 174.7107355594635,
+ "n_estimators_resolved": 8,
+ "memory_limits": {
+  "cap_gb": 14.0,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 8.0
+ },
+ "cuda_guard": {
+  "locks": {
+   "lock_files": [
+    "prp4-am19.lock"
+   ],
+   "md_holder": "PRP4-S40",
+   "held_by": "PRP4-S40"
+  },
+  "free_vram_gb": 11.66,
+  "used_vram_gb": 0.0
+ },
+ "wall_s": 177.18709015846252,
+ "unit": "44972__s0__a25_jitter",
+ "tier": "A",
+ "k": 50,
+ "arm_label": "A25"
+}

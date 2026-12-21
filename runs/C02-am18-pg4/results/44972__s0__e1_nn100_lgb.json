@@ -1,0 +1,110 @@
+{
+ "rows": [
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.13312535450935906,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 0.003959940806428699,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.14525194272029715,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.005449774833977506,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.653271143609593,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "device": "cpu",
+ "curves_file": "44972__s0__e1_nn100_lgb.curves.npz",
+ "k": 100,
+ "arm_label": "A3_nn100",
+ "n_train": 1087,
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "exec_s": 14.761813879013062,
+ "peak_uss_gb": 0.1576385498046875,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 3.4
+ },
+ "wall_s": 16.959476470947266,
+ "unit": "44972__s0__e1_nn100_lgb",
+ "table": "44972",
+ "tier": "A",
+ "seed": 0,
+ "item": "e1_nn100_lgb",
+ "arm": "lgb"
+}

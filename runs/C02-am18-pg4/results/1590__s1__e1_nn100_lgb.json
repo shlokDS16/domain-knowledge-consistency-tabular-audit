@@ -1,0 +1,110 @@
+{
+ "rows": [
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "capital-gain",
+   "metric": "vpr",
+   "value": 0.20512820512820512,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "capital-gain",
+   "metric": "vpr_mass",
+   "value": 0.05240808661867872,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "capital-gain",
+   "metric": "excl_share",
+   "value": 0.985,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "capital-gain",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "hours-per-week",
+   "metric": "vpr",
+   "value": 0.28706305496234685,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "hours-per-week",
+   "metric": "vpr_mass",
+   "value": 0.03284377023711432,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "hours-per-week",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "hours-per-week",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.3347662698033031,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "capital-gain",
+  "hours-per-week"
+ ],
+ "device": "cpu",
+ "curves_file": "1590__s1__e1_nn100_lgb.curves.npz",
+ "k": 100,
+ "arm_label": "A3_nn100",
+ "n_train": 2400,
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "exec_s": 34.83702492713928,
+ "peak_uss_gb": 0.17040634155273438,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 3.4
+ },
+ "wall_s": 36.83224034309387,
+ "unit": "1590__s1__e1_nn100_lgb",
+ "table": "1590",
+ "tier": "A",
+ "seed": 1,
+ "item": "e1_nn100_lgb",
+ "arm": "lgb"
+}

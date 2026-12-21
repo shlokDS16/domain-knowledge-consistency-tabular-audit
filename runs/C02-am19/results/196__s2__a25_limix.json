@@ -1,0 +1,219 @@
+{
+ "rows": [
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.06104129263913824,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.0020385659531351056,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.31378299120234604,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.04323269657498413,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.22674813306177868,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 0.013418231371773585,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.5226130653266332,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 2,
+   "arm": "A25",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.494828921760792,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "weight",
+  "displacement",
+  "horsepower"
+ ],
+ "device": "cuda",
+ "curves_file": "196__s2__a25_limix.curves.npz",
+ "k": 50,
+ "arm_label": "A25",
+ "n_train": 318,
+ "K": 16,
+ "flat_floor_used": 0.0001332823963700669,
+ "limix": {
+  "seed": 2,
+  "device": "cuda",
+  "arch_version": "2.0",
+  "model_sha256": "ed01f7a0a18d25451bc9d1058b479ba6b68048aa1ebde06156c8fcfaf8b8fe81",
+  "model_bytes": 1625774719,
+  "task": "reg",
+  "config_file": "reg_default_noretrieval_v2.json",
+  "config_md5": "2e8c9c8131ee3a20a9bf576a73437638",
+  "chunk": 512,
+  "deterministic": false,
+  "n_pipelines": 8,
+  "softmax_temperature": 0.9,
+  "mix_precision": true,
+  "test_batch_mode": "full_first",
+  "test_batch_size": 16384,
+  "seed_predictor": 2,
+  "predictor_module": "inference.v2_0.predictor",
+  "versions": {
+   "python": "3.14.3",
+   "numpy": "2.4.2",
+   "torch": "2.11.0+cu130",
+   "limix": "2.0.0",
+   "kditransform": "1.2.0",
+   "nvtx": "0.2.17"
+  },
+  "triton_shim": true,
+  "rmsnorm_impl": "torch",
+  "rmsnorm_keys_changed": 1
+ },
+ "x_pairing_grids": 15,
+ "selfcheck": {
+  "loss": {
+   "loss_a25": 2.494828921760792,
+   "loss_a20": 7.813486590139405,
+   "passed": true
+  },
+  "determinism": {
+   "max_abs_diff": 0.0,
+   "tol_abs": 0.001332823963700669,
+   "bit_equal": true,
+   "passed": true
+  },
+  "chunk": {
+   "d0": 0.058572057619613815,
+   "d_128": 0.058572057619613815,
+   "d_shift": 0.024071905476867883,
+   "prediction_range": 23.65629795060967,
+   "d0_share": 0.0024759604288846176,
+   "tol_abs": 2.365629795060967,
+   "tol_share": 0.1,
+   "diag_tol_abs": 0.2365629795060967,
+   "diag_tol_share": 0.01,
+   "passed": true,
+   "diag_passed": true
+  },
+  "passed": true,
+  "abort_rule_a1": false,
+  "input_rows": 1320
+ },
+ "n_estimators_resolved": 8,
+ "exec_s": 138.86252808570862,
+ "peak_uss_gb": 3.4135360717773438,
+ "memory_limits": {
+  "cap_gb": 14.0,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 8.0
+ },
+ "cuda_guard": {
+  "locks": {
+   "lock_files": [
+    "prp4-am19.lock"
+   ],
+   "md_holder": "PRP4-S40",
+   "held_by": "PRP4-S40"
+  },
+  "free_vram_gb": 11.66,
+  "used_vram_gb": 0.0
+ },
+ "wall_s": 141.34722137451172,
+ "unit": "196__s2__a25_limix",
+ "table": "196",
+ "tier": "A",
+ "seed": 2,
+ "item": "a25_limix",
+ "arm": "limix"
+}

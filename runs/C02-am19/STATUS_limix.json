@@ -1,0 +1,9 @@
+{
+ "status": "no_fit",
+ "done": 0,
+ "skipped": 51,
+ "errors": 0,
+ "memcap": 0,
+ "dropped_tables": 0,
+ "jitter_failed": 0
+}

@@ -1,0 +1,5 @@
+# C02 freeze amendment AM19d (2026-12-19 17:05 IST, PRP4-S40): AM-19d: hard-stop cap 19:30 -> 2026-12-21 00:00 (owner extension; guard only) [adds to hash control: analysis/revamp/main/am19_run.py, analysis/revamp/main/tests/test_am19.py, research/revamp/audits/GATE_AM19D_CAP_S40.md]
+# Lists only the files AM19d changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+0dd1018e3ea8717c33db3bd36f6493b4  analysis/revamp/main/am19_run.py
+59bb12176764dbf5002e205d1a279892  analysis/revamp/main/tests/test_am19.py
+d8996c164ddc67488a41388b4234b110  research/revamp/audits/GATE_AM19D_CAP_S40.md

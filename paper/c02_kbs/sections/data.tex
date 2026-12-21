@@ -1,0 +1,70 @@
+% data.tex: journal-neutral body text, elsarticle-compatible; no preamble.
+% S28e (PRP4-S28-writer-e): selection-rule detail, the tier-B list, positive-class codings, column matching and table-level risks moved to supplement.tex Section S3; todo for 46932 closed (aggregate-only wording kept). Previous text: data.tex.bak_S28e.
+% S39 (PRP4-S39-writer-A): cut to about 600 words; the full personal-records statement is in sup_moved_A.tex (Supplementary Section S15); the other detail already stands in Supplementary Section S3. Previous text: data.tex.bak_S39.
+\section{Data and documented directions}\label{sec:data}
+
+\subsection{Tables and selection}\label{sec:data:tables}
+
+The study uses 31 public tables, 30 from OpenML and one (BlogFeedback) from the UCI repository.
+Each table carries at least one feature with a stated domain direction, written into the sign file before any table was opened.
+Three selection rules fixed with the plan restrict the tables to even OpenML identifiers, drop a table whose source has a development table, and remove exact duplicate rows with a cap of 3\,000 rows per split seed. Two tables, 46919 and 46929, entered by a ruling made before the freeze and are removed in pre-registered sensitivity analyses (Supplementary Section S3).
+
+The tables fall into two tiers by the evidence behind their signs.
+Tier A holds 14 tables with at least one verified sign, and only verified features are constrained and audited there.
+Tier B holds 17 tables whose signs have no verified source; two of them, spambase (44) and fps\_benchmark (44992), were found not evaluable and are excluded (deviation DV-TB2, \cref{sec:prereg}), so tier B has 15 evaluable tables and the study 29.
+\Cref{tab:tablesA} lists tier A; the tier-B list, the positive-class codings and the column-matching rules, which constrain at most four features per table and never use the data, are in Supplementary Section S3.
+
+\begin{table}[t]
+\centering
+\caption{Tier A: tables with at least one verified documented direction. Task: R regression, C classification. $n$ is the row count after deduplication and before the 3\,000-row cap; UCI-304 is shown with its raw train-file row count because the deduplicated count was not computed. $p$ is the number of features. Class D: domain literature or guideline; class B: a monotone-learning paper that states the direction as domain knowledge (\cref{sec:data:signs}).}\label{tab:tablesA}
+\small
+\begin{tabular}{llcrrcl}
+\toprule
+Id & Table & Task & $n$ & $p$ & Class & Sign source \\
+\midrule
+1068 & pc1 & C & 954 & 21 & D & \citet{mccabe1976} \\
+1050 & pc3 & C & 1\,439 & 37 & D & \citet{mccabe1976} \\
+1480 & ilpd & C & 570 & 10 & D & \citet{kwo2017} \\
+1510 & wdbc & C & 569 & 30 & D & \citet{street1993} \\
+44972 & red\_wine & R & 1\,359 & 11 & D & \citet{cortez2009} \\
+46932 & heloc & C & 9\,872 & 23 & B & \citet{chen2021holistic} \\
+1590 & adult & C & 48\,790 & 14 & B & \citet{sivaraman2020} \\
+42192 & compas-two-years & C & 3\,049 & 13 & B & \citet{liu2020cmnn} \\
+UCI-304 & BlogFeedback & R & 52\,397 & 280 & B & \citet{liu2020cmnn} \\
+196 & autoMpg & R & 398 & 7 & B & \citet{sivaraman2020} \\
+982 & heart-c & C & 302 & 13 & B & \citet{sivaraman2020} \\
+46929 & GiveMeSomeCredit & C & 149\,391 & 10 & B & \citet{chen2022mnam} \\
+46919 & credit\_card\_clients\_default & C & 29\,965 & 23 & B & \citet{dervovic2024} \\
+46950 & polish\_companies\_bankruptcy & C & 5\,850 & 64 & B & \citet{dervovic2024} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Origin and evidence level of each sign}\label{sec:data:signs}
+
+The sign file lists 91 feature rows for the 31 tables: 45 are verified, 43 are unverified for lack of a source passage that we could read, and 3 conflict between sources.
+A row is verified when we read a passage in the cited source that states the direction.
+Class D is domain literature or a clinical or technical guideline, such as the liver-chemistry guideline for ilpd \citep{kwo2017}.
+Class B is a published monotone-learning paper that states the direction as a constraint decided from domain knowledge \citep{liu2020cmnn,sivaraman2020,chen2021holistic,chen2022mnam,dervovic2024}.
+Class B is weaker evidence, because such a paper may assume a direction and not demonstrate it, and a sign could be circular if the same paper also trains a monotone model on the table.
+Five tier-A tables rest on class D and nine on class B.
+The confirmatory tests pool both classes, and the sensitivity analyses report them separately as descriptive strata with no test (\cref{sec:methods:stats}).
+Tier B is not confirmatory: its directions are plausible and often standard, but we could not read a source passage that states them, or the sources disagreed.
+Tier-B results are estimates with exact intervals, labelled exploratory, and they are never pooled with tier A or compared with it by a test.
+
+\subsection{Terms of use and ethics}\label{sec:data:terms}
+
+The tables are public benchmark copies, used under the terms of their sources; the licence labels are in Supplementary Section S3.
+Three tables carry upstream terms.
+Give Me Some Credit (46929) follows the rules of its Kaggle competition, which have no data-use clause we could cite, and HELOC (46932) is a Kaggle mirror of FICO data whose licence is unknown and whose FICO terms we could not read. Both are reported in aggregate only.
+COMPAS (42192) follows the ProPublica terms, which require citation of ProPublica and forbid republishing the raw data \citep{angwin2016}; it is also reported in aggregate only.
+The archive holds no row of any table (\cref{sec:repro}).
+
+Several tables hold personal records.
+COMPAS keeps its protected attributes, race and sex, as published, because the frozen protocol uses each table with the feature set as published and removing a column after the freeze would be an unregistered design change; the four signed COMPAS features are prior-conviction counts.
+The study reports aggregates with intervals only, prints no individual prediction, attempts no re-identification and makes no fairness or individual-decision claim (Supplementary Section S15).
+
+\subsection{Table-level risks that the protocol does not remove}\label{sec:data:risks}
+
+Seven tables were first downloaded for an earlier, separate study of a different question, and a search of every development, pilot and tuning record of this study found no use of them.
+The candidate target-leakage columns of three tier-B tables do not enter the violation endpoints (Supplementary Section S3).

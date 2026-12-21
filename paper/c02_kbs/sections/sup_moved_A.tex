@@ -1,0 +1,77 @@
+% sup_moved_A.tex (PRP4-S39-writer-A): supplement text moved out of the main Pre-registration, Reproducibility, Data and Methods sections. No preamble: \input this file at the end of supplement.tex, after Section S13 (C-3), so that the sections below become S14, S15 and S16 (the main text points to those numbers; if the file is placed elsewhere, change the three pointers listed in research/revamp/audits/WRITER_S39_A.md).
+% Every number below stood in the text that it replaces and keeps its src comment; sources are the main-text files named in each comment (backups prereg.tex.bak_S39, repro.tex.bak_S39, data.tex.bak_S39, methods.tex.bak_S39).
+
+\section{Freeze, archive and rerun mechanics}\label{sec:supp:freeze_rerun}
+
+\paragraph{Development pilots and the freeze.}
+Development pilots on separate tables informed the plan, and their amendments were written before any held-out table was opened.
+No held-out table existed on disk before the freeze: all 31 table files were fetched after it, and a gate audit confirmed that no plan or decision text before the freeze contains a held-out number.
+Where an older passage of the plan differs from its amendment section, the amendment section governs.
+The study is registered by the frozen hash lists, which are time-stamped in the project archive, and the frozen plan is archived with the code release.
+Every change after the freeze is a dated record with a reason, and the frozen files are never rewritten.
+
+\paragraph{Hash lists and verification.}
+A changed file receives a new hash list under the name of its amendment, and a verification script checks the base list and every amendment list.
+The freeze list, the amendment lists with their fix lists and a snapshot of the hashed files as of AM-02 are part of the archive.
+The script reports any file whose hash matches none of the lists.
+It is the first step of a rerun, and a clean report means that the code that produced a result is the code that was frozen or amended and gated (Section~\ref{sec:supp:records} gives the counts).
+
+\paragraph{Archive.}
+The archive holds no row of any table and no file that contains feature values.
+Each table is fetched from its source at run time.
+A fetch registry records the checksum of every file, and the loader verifies the checksum of the UCI archive for BlogFeedback before use.
+Result files for the three tables with restricted terms are released only in aggregate form.
+
+\paragraph{Unit tests.}
+A suite of 340 unit tests covers the arms, the endpoints, the exact statistics, the data loader and the reporting and timing scripts, and it passes on the code of the package. % src: research/revamp/decisions/C02_POST_FREEZE_RECORD.md AM-14 block (full suite 340 passed, rc=0; runs/C02-am14-apply/full_suite.log); replaces 292 (runs/C02-am13-apply/full_suite.log); decision D0043
+
+\paragraph{Rerun.}
+The file \path{REPRODUCE.md} of the repository gives the rerun in three steps, run from the repository root: the hash verification, the driver that runs every pending unit of the work plan, and the analysis script that reads the unit files and writes the table-level estimates and verdict words.
+\begin{flushleft}\footnotesize\ttfamily
+python -I tools/freeze\_c02.py -{}-verify\\
+python -I analysis/revamp/main/run\_main.py -{}-out runs/C02-main -{}-after-freeze -{}-drive\\
+python -I analysis/revamp/main/analyze\_main.py -{}-run \textless{}run directory\textgreater{}
+\end{flushleft}
+The driver starts a fresh process for each unit and can resume after an interruption.
+The foundation-model arms need an explicit device flag, and a lock file ensures that one process uses the GPU at a time.
+The corrected result of AM-11 is the analysis of an overlay directory, in which the rerun units of AM-11 replace their frozen counterparts; rebuilding this overlay from the stored unit files and running the analysis on it reproduced the stored corrected analysis exactly. % src: REPRODUCE.md; runs/F30_README_TEST.md (controller follow-up: ANALYSIS.md lines 3-40 identical)
+
+\paragraph{Audit package.}
+A separate CPU-only package, \texttt{monoaudit}, takes a fitted predictor, a data frame and a direction specification and returns the violation pair rate of the Methods section for numeric features (Euclidean neighbours in place of the study's Gower distance; the flat-row rule when the caller supplies the jitter floor), with grid isotonic projection or rearrangement as repairs; its tests include a golden test against the study code on stored curves, and it audits and repairs but does not choose between actions.
+The package and the study code are in the public repository \url{https://github.com/shlokDS16/domain-knowledge-consistency-tabular-audit}. % src: artifact/monotone-audit/README.md and research/revamp/design/am16_staging/TOOL_LOG.md (no number quoted)
+
+\section{Sign evidence and personal records}\label{sec:supp:data_moved}
+
+\paragraph{Examples of verified and unverified signs.}
+Class D sources include the guideline on abnormal liver chemistries for ilpd and the tumour-feature study for wdbc \citep{kwo2017,street1993}.
+The directions of tier B are plausible and often standard, as with a larger flight delay lowering satisfaction, but no source passage that states them could be read, or the sources disagreed.
+Three feature rows have conflicting sources (glazing area in energy\_efficiency, and the thyroid-stimulating hormone and free thyroxine index in sick), and they are tier-B material only.
+
+\paragraph{Upstream terms of three tables.}
+Give Me Some Credit (46929) follows the rules of its Kaggle competition, and the rules page has no data-use clause we could cite; we therefore report aggregate results only for it.
+COMPAS (42192) follows the ProPublica terms, which require citation of ProPublica and forbid republishing the raw data \citep{angwin2016}.
+HELOC (46932) is a Kaggle mirror of FICO data whose licence is unknown and whose FICO terms we could not read, so it too is reported in aggregate only.
+For these three tables, and for every other table, the package holds no row of any table and no cached file that contains feature values.
+The code fetches each table from its source at run time.
+
+\paragraph{Personal records.}
+Several tables hold personal records.
+COMPAS contains arrest and recidivism records from a public-records release, and the stored file keeps its protected attributes, race and sex, as published.
+We keep them as model inputs because the frozen protocol uses each table with the feature set as published, and removing a column after the freeze would be an unregistered design change.
+The four signed COMPAS features are prior-conviction counts and are not protected attributes.
+The study reports fit and violation statistics only, as aggregates with intervals.
+It prints no individual prediction, attempts no re-identification and makes no fairness or individual-decision claim.
+A direction on prior counts is a documented monotone constraint in the cited benchmark and not an endorsement of the score.
+
+\section{Violation mass and dropped units}\label{sec:supp:methods_moved}
+
+\paragraph{Violation mass.}
+The violation mass is the mean decrease beyond the tolerance as a share of the range,
+\begin{equation}
+ \mathrm{VM}_{j}=\frac{\sum_{i,k}\max\left\{0,\,-s_j(f_{k+1}-f_k)-\tau R_{ij}\right\}/R_{ij}}{\sum_{i}(G_i-1)}.
+ \label{eq:supp_vm}
+\end{equation}
+Here $s_j$ is the documented sign of feature $j$, $f_k$ is the model output at grid value $g_k$, $\tau=10^{-3}$ is the frozen tolerance, $R_{ij}$ is the output range of row $i$ and feature $j$, and $G_i$ is the number of distinct grid values of row $i$, as in the Methods section.
+
+\paragraph{Units dropped under the missing-arm rule.}
+The dropped units are UCI-304 (arm A1, seeds 0 and 1) for H1 and H1c, and, for H2b, 196 and 46950 (arm A2, seeds 0 to 2) and UCI-304 (arm A2, seeds 0 and 1). % src: runs/C02-am11-overlay/analysis.json dropped (H1, H1c, H2b lists); realised m 13, 13 and 11: runs/C02-am11-overlay/analysis.json hypotheses.H1.primary.m (13), H1c.primary.m (13), H2b.primary.m (11)

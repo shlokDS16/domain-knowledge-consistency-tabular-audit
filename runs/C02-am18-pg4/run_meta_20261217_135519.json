@@ -1,0 +1,80 @@
+{
+ "command": "C:\\Users\\Shlok\\envs\\prp4-p07\\Scripts\\python.exe C:\\Users\\Shlok\\Downloads\\research paper for proctor\\Research paper proctor 4\\analysis\\revamp\\main\\am18_pg4_run.py --out runs/C02-am18-pg4 --after-freeze --arm lgb --device cpu --k 20,100 --one-item",
+ "argv": [
+  "C:\\Users\\Shlok\\Downloads\\research paper for proctor\\Research paper proctor 4\\analysis\\revamp\\main\\am18_pg4_run.py",
+  "--out",
+  "runs/C02-am18-pg4",
+  "--after-freeze",
+  "--arm",
+  "lgb",
+  "--device",
+  "cpu",
+  "--k",
+  "20,100",
+  "--one-item"
+ ],
+ "arm": "lgb",
+ "device": "cpu",
+ "k": [
+  20,
+  100
+ ],
+ "tables": [
+  "196",
+  "982",
+  "1050",
+  "1068",
+  "1480",
+  "1510",
+  "1590",
+  "42192",
+  "44972",
+  "46919",
+  "46929",
+  "46932",
+  "46950"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "selfcheck": false,
+ "config_md5": "9f9b70e1e575ae052ed1b2c33e9bb821",
+ "constants_md5": "8f578b4835d9449291eb917bad166b58",
+ "driver_md5": "83c2d5654fca3376723355bb58b0ac08",
+ "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+ "packages": {
+  "tabpfn": "10.0.0",
+  "tabicl": "2.2.0",
+  "torch": "2.11.0+cu130",
+  "lightgbm": "4.7.0",
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10",
+  "interpret": "0.7.8",
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "scikit-learn": "1.8.0"
+ },
+ "floors": {
+  "copied": [],
+  "kept": [
+   "196",
+   "982",
+   "1050",
+   "1068",
+   "1480",
+   "1510",
+   "1590",
+   "42192",
+   "44972",
+   "46919",
+   "46929",
+   "46932",
+   "46950"
+  ],
+  "source": "runs/C02-am11-overlay/floors"
+ },
+ "started": "2026-12-17 13:55:19",
+ "git_sha": "1738b8d4e36a2b514f86c5dcda2b08566e8ff446"
+}

@@ -1,0 +1,42 @@
+% related.tex: journal-neutral body text, elsarticle-compatible; no preamble.
+% S28e (PRP4-S28-writer-e): shortened to about 900 words of prose (D0044 item d); 'benchmark' dropped for our own study (item c). Previous text: related.tex.bak_S28e.
+% S39 (PRP4-S39-writer-A): shortened to about 700 words; no citation added or dropped; the closing paragraph is condensed. Previous text: related.tex.bak_S39.
+\section{Related work}\label{sec:related}
+
+\paragraph{Tabular foundation models.}
+TabPFN is a transformer pre-trained on synthetic tables that predicts a test row from the training rows supplied as context, with no gradient step on the target table \citep{hollmann2025}, and its successors extend the context length and the accuracy \citep{grinsztajn2025tabpfn25,grinsztajn2026tabpfn3}.
+TabICL and TabICLv2 follow the same principle with a different architecture and prior \citep{qu2025tabicl,qu2026tabiclv2}.
+Benchmark studies place these models at or near the top on small and medium tables, where boosted trees had led before \citep{grinsztajn2022,erickson2025tabarena}.
+One study shows by one-dimensional probes that TabPFN responses can be irregular in a single feature, but it neither audits a documented direction nor proposes a repair \citep{mccarter2025}.
+The TabICLv2 report uses isotonic regression only to prevent crossing of predicted quantiles, a different sense of monotone from the one studied here \citep{qu2026tabiclv2}. A study of physical equations finds no sign that tabular foundation models use physical units \citep{tenachi2026physics}. A robustness audit finds TabPFN and LimiX sensitive to task-irrelevant changes of the data representation \citep{liu2026robust}.
+None of these checks a documented direction.
+We found no monotone-constraint option in the released TabPFN interface or in its technical report as of 2026-11-22, and our audit treats an unconstrained model as the object under test.
+
+\paragraph{Monotone and shape-constrained learning.}
+Native constraints are the established route: LightGBM, XGBoost and CatBoost accept a per-feature sign at training time and guarantee a monotone response by construction \citep{ke2017lightgbm,chen2016xgboost,prokhorenkova2018catboost}.
+A credit-risk preprint estimates the predictive price of such constraints for gradient boosting on five datasets \citep{koklev2025pom}; our comparison adds foundation models and post-hoc repairs.
+Explainable boosting machines offer constraints during fitting and a monotonisation step after fitting \citep{nori2019interpret}. Calibrated lattices impose shape constraints on a low-dimensional grid \citep{gupta2016,you2017dln}, shape-constrained additive models impose monotonicity or convexity on spline components \citep{pya2015scam} and, in a likelihood framework, on additive and index models \citep{chen2016shape}. Neural networks reach monotonicity through weight constraints, Lipschitz bounds, certified training or counterexample-guided search \citep{kitouni2021,nolte2023,runje2023,liu2020cmnn,sivaraman2020}.
+Recent work adds domain-informed monotonicity for deep models and language-model-induced trees that carry domain rules \citep{salim2025dim,yakushev2025talking}.
+These methods constrain a model that is trained on the target table.
+A foundation model is not, so the constraint has to enter after the prediction or through a student, which is the case we study.
+
+\paragraph{Post-hoc repair and distillation.}
+Four existing repairs apply to a black-box predictor, and we compare all four.
+Isotonic projection fits a monotone curve to the predictor along a feature grid.
+Monotone rearrangement sorts the predicted values along the grid and is known to reduce the estimation error of a monotone target \citep{chernozhukov2009,chernozhukov2010}.
+Prediction rule reshaping applies isotonic regression along each constrained coordinate of a pre-trained rule and solves the joint case exactly \citep{bonakdarpour2018}.
+Conformal property alignment calibrates a tolerance band so that a property tester rejects at a chosen rate \citep{overman2024}.
+A theory of black-box restoration of monotonicity bounds the cost of repair but contains no tabular evaluation \citep{gergatsouli2020}.
+No prior study applies these repairs to a tabular foundation model or compares the result with native-monotone boosted trees on a common set of tables.
+Distillation transfers a teacher's soft predictions to a student \citep{hinton2015}; for tabular foundation models it has been used to obtain a CPU-ready tree model, without a monotone constraint and without an audit \citep{tanna2026pocket}.
+Whether the constraint of a monotone student costs less on teacher labels than on raw labels is an empirical question that we treat as an estimation target.
+
+\paragraph{Knowledge-consistency audits.}
+Monotonicity is one case of a broader aim, checking a learned model against documented domain knowledge.
+Studies of monotone learners specify the signs of a few public tables, and we use those specifications as sign sources where they state a direction as domain knowledge \citep{liu2020cmnn,sivaraman2020,chen2021holistic,chen2022mnam,dervovic2024}, keeping them apart from domain literature and guidelines (\cref{sec:data}).
+
+\paragraph{Closest prior audits and the difference from them.}
+Wang et al. audit tabular foundation models for violations of economic expectations and propose an adapter that restores them \citep{wang2026audit,wang2026tabfmlogit}; the first paper is a workshop paper, and the second extends it and is the NeurIPS 2026 camera-ready version of 2026-11-18.
+Both study discrete-choice data only (two datasets in the workshop paper, three in the camera-ready version), test Mitra and TabPFN and include no gradient-boosted model.
+Their repair is a two-stage adapter, their audit raises one alternative's cost or time by one per cent of its observed range, and neither study is pre-registered. Supplementary Section S9 and Table S5 set the two protocols side by side, and \cref{sec:methods} states where they agree by construction.
+We cite both papers as prior work on the same defect in a different domain, and our contribution is a wider audit, a controlled comparison with native-monotone trees and a measurement of repairs that already exist.

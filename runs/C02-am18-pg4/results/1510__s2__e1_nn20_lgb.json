@@ -1,0 +1,73 @@
+{
+ "rows": [
+  {
+   "table": "1510",
+   "seed": 2,
+   "arm": "A3_nn20",
+   "feature": "V1",
+   "metric": "vpr",
+   "value": 0.006747638326585695,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 2,
+   "arm": "A3_nn20",
+   "feature": "V1",
+   "metric": "vpr_mass",
+   "value": 0.003686699120035184,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 2,
+   "arm": "A3_nn20",
+   "feature": "V1",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 2,
+   "arm": "A3_nn20",
+   "feature": "V1",
+   "metric": "flat_share",
+   "value": 0.8137082601054482,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 2,
+   "arm": "A3_nn20",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.0956040098251206,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "V1"
+ ],
+ "device": "cpu",
+ "curves_file": "1510__s2__e1_nn20_lgb.curves.npz",
+ "k": 20,
+ "arm_label": "A3_nn20",
+ "n_train": 455,
+ "K": 16,
+ "flat_floor_used": 3.7834979593753815e-06,
+ "exec_s": 17.572138786315918,
+ "peak_uss_gb": 0.16827774047851562,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 3.4
+ },
+ "wall_s": 20.04591727256775,
+ "unit": "1510__s2__e1_nn20_lgb",
+ "table": "1510",
+ "tier": "A",
+ "seed": 2,
+ "item": "e1_nn20_lgb",
+ "arm": "lgb"
+}

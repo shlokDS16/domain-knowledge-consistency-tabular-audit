@@ -1,0 +1,5 @@
+# C02 freeze amendment AM19b (2026-12-18 23:35 IST, PRP4-S40): AM-19b: guard-only change of DRR release condition 1 (Night 1 never ran; newest drr-night1* ended and DRR-S23 confirmed GPU free via --drr-free-confirmed); no band, class word, statistic or unit logic changed; independent review GATE_AM19B_GUARD_S40.md PASS; before any unit [adds to hash control: analysis/revamp/main/am19_run.py, analysis/revamp/main/tests/test_am19.py, research/revamp/audits/GATE_AM19B_GUARD_S40.md]
+# Lists only the files AM19b changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+6ac80c4d56e032e3833a8244263a5d31  analysis/revamp/main/am19_run.py
+39be7fef00f643b1a0768caac38bf1d2  analysis/revamp/main/tests/test_am19.py
+1e2ca50a19a6cea517d7a6bf6a6197c4  research/revamp/audits/GATE_AM19B_GUARD_S40.md

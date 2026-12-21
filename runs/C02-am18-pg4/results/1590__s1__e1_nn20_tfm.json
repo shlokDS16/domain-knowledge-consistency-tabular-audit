@@ -1,0 +1,122 @@
+{
+ "rows": [
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "capital-gain",
+   "metric": "vpr",
+   "value": 0.45300751879699247,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "capital-gain",
+   "metric": "vpr_mass",
+   "value": 0.10290394326326961,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "capital-gain",
+   "metric": "excl_share",
+   "value": 0.911,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "capital-gain",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "hours-per-week",
+   "metric": "vpr",
+   "value": 0.3429109283661944,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "hours-per-week",
+   "metric": "vpr_mass",
+   "value": 0.0506341115317419,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "hours-per-week",
+   "metric": "excl_share",
+   "value": 0.009,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "hours-per-week",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1590",
+   "seed": 1,
+   "arm": "A1_nn20",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.3117604813591614,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "capital-gain",
+  "hours-per-week"
+ ],
+ "device": "cuda",
+ "curves_file": "1590__s1__e1_nn20_tfm.curves.npz",
+ "k": 20,
+ "arm_label": "A1_nn20",
+ "n_train": 2400,
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "n_estimators_resolved": 2,
+ "exec_s": 116.48215961456299,
+ "peak_uss_gb": 2.5633888244628906,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 5.7
+ },
+ "cuda_guard": {
+  "locks": {
+   "lock_files": [
+    "PRP4-S38.lock"
+   ],
+   "md_holder": "PRP4-S38",
+   "held_by": "PRP4-S38"
+  },
+  "free_vram_gb": 11.66,
+  "used_vram_gb": 0.0
+ },
+ "wall_s": 118.47896981239319,
+ "unit": "1590__s1__e1_nn20_tfm",
+ "table": "1590",
+ "tier": "A",
+ "seed": 1,
+ "item": "e1_nn20_tfm",
+ "arm": "tfm"
+}

@@ -1,0 +1,110 @@
+{
+ "rows": [
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "trestbps",
+   "metric": "vpr",
+   "value": 0.19543744120413922,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "trestbps",
+   "metric": "vpr_mass",
+   "value": 0.03421479451917836,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "trestbps",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "trestbps",
+   "metric": "flat_share",
+   "value": 0.09271523178807947,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "chol",
+   "metric": "vpr",
+   "value": 0.1539204636934471,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "chol",
+   "metric": "vpr_mass",
+   "value": 0.01730882700692628,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "chol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "chol",
+   "metric": "flat_share",
+   "value": 0.019867549668874173,
+   "fold": -1
+  },
+  {
+   "table": "982",
+   "seed": 0,
+   "arm": "A3_nn100",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.40347479772170053,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "trestbps",
+  "chol"
+ ],
+ "device": "cpu",
+ "curves_file": "982__s0__e1_nn100_lgb.curves.npz",
+ "k": 100,
+ "arm_label": "A3_nn100",
+ "n_train": 241,
+ "K": 16,
+ "flat_floor_used": 6.377696990966797e-05,
+ "exec_s": 9.834264993667603,
+ "peak_uss_gb": 0.15377044677734375,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 3.4
+ },
+ "wall_s": 12.092162609100342,
+ "unit": "982__s0__e1_nn100_lgb",
+ "table": "982",
+ "tier": "A",
+ "seed": 0,
+ "item": "e1_nn100_lgb",
+ "arm": "lgb"
+}

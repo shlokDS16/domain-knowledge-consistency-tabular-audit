@@ -1,0 +1,138 @@
+% methods.tex: journal-neutral body text, elsarticle-compatible; no preamble.
+% Every design constant below is quoted from the frozen plan (research/revamp/topic/C02_HELDOUT_PLAN.md, section 10 governs) or analysis/revamp/main/constants.py; see SOURCES.md.
+% S39 (PRP4-S39-writer-A): cut to about 1300 words; the violation-mass definition moved to sup_moved_A.tex (Supplementary Section S16); repair mechanics, search budget and estimation-only definitions point to Supplementary Section S4. Previous text: methods.tex.bak_S39.
+% S28e (PRP4-S28-writer-e): repair mechanics, search budget, distillation factorial, estimation-only definitions and the adverse imputations moved to supplement.tex Section S4; the unit-level 'benchmark' wording dropped (D0044 item c). Previous text: methods.tex.bak_S28e.
+\section{Methods}\label{sec:methods}
+
+\subsection{Arms}\label{sec:methods:arms}
+
+All arms see the same rows, the same split and the same probe rows of each table (Supplementary Table S6 lists the arm families).
+The foundation models are TabPFN-3.5 (A1), TabICLv2 (A13) and LimiX-2 (A25), all unconstrained and run at a pinned version on one GPU, so that no table mixes devices; A1 is the audit subject of the main family and A25 the audit subject of H1x.
+% src (AM-19): arm label A25 = LimiX-2, checkpoint stable-ai/LimiX-2 (pin sha256 in analysis/revamp/main/LIMIX2_PIN.json and Supplementary Section S18); plan AM19_SECOND_MODEL_PROPOSAL.md s1
+LightGBM, XGBoost and CatBoost enter unconstrained (A3, A6u, A17u) and native-monotone (A4, A6, A17), beside explainable boosting machines, a Lipschitz monotone network, calibrated lattices, MonoDense and monotone spline GAMs.
+The repairs, grid isotonic projection (A2), rearrangement (A8), prediction rule reshaping (A15) and conformal alignment (A16), act on predictions only and are applied to TabPFN-3.5 and to LightGBM; conformal alignment is tolerance-based and is ranked in its own column, never against zero-violation repairs.
+Every trained family receives the same search budget, $K=16$ configurations per outer fold, and the foundation models receive no tuning, which is conservative against them in the system-level contrast of \cref{sec:methods:hyp}; the repair and distillation definitions are in Supplementary Section S4.
+
+
+\subsection{Design of the audit}\label{sec:methods:audit}
+
+\Cref{fig:protocol} gives the protocol from the sign file to the reported price and time.
+
+\begin{figure}[t]
+\centering
+\IfFileExists{figures/audit_protocol.pdf}{\includegraphics[width=\linewidth]{figures/audit_protocol.pdf}}{\fbox{figure pending}}
+\caption{The audit protocol. Documented signs define adjacent probe pairs, whose violation pair rate is tested against the 0.05 anchor (H1) and contrasted with unconstrained LightGBM on the same probes (H1c); repairs of TabPFN-3.5 are compared with native monotone trees (H2b) and priced in loss and prediction time. The confirmatory part was frozen, with hash lists, before the held-out tables were opened; the price and time estimates are exploratory.}\label{fig:protocol} % src: runs/C02-fig-audit-protocol/ (X0029); 0.05 anchor: methods.tex and prereg.tex
+\end{figure}
+
+Each table is evaluated with five-fold outer cross-validation.
+Per fold, 200 probe rows are drawn from the test rows.
+Tier A uses three split seeds (0, 1, 2) and tier B uses seed 0.
+Take a probe row $x_i$ and a constrained feature $j$ with documented sign $s_j\in\{+1,-1\}$.
+The probe grid holds the 21 quantiles, from 5\% to 95\%, of feature $j$ among the 50 training rows nearest to $x_i$ in the space of the other features, and it always includes the row's own value.
+Neighbours are found on training rows only, with the squared standardised Euclidean distance of the numeric columns plus a 0/1 count of categorical mismatches (the plan text names the Gower distance; the difference is disclosed in \cref{sec:prereg:open}). % src: research/revamp/audits/VERIFY_KNN_NAN_S21.md (engine.py:31-55 vs plan text C02_HELDOUT_PLAN.md:135); prereg.tex:39; supplement.tex:86
+Let $g_{1}<\dots<g_{G}$ be the distinct grid values, and let $f_k$ be the model output at $x_i$ with feature $j$ set to $g_k$; the output is the mean for regression and the positive-class probability for classification.
+Only in-support points enter, so the audit never queries a model far from the data.
+
+The primary endpoint is the violation pair rate.
+Let $R_{ij}=\max_k f_k-\min_k f_k$ be the output range of the row and feature, and let $\tau=10^{-3}$ be the frozen tolerance.
+An adjacent pair $(k,k+1)$ violates the direction when
+\begin{equation}
+ s_j\,(f_{k+1}-f_k) < -\tau R_{ij}.
+ \label{eq:viol}
+\end{equation}
+The violation pair rate of a model on feature $j$ of a table is
+\begin{equation}
+ \mathrm{VPR}_{j}=\frac{\sum_{i,k}\mathbb{1}\left[s_j(f_{k+1}-f_k)<-\tau R_{ij}\right]}{\sum_{i}(G_i-1)},
+ \label{eq:vpr}
+\end{equation}
+where the sums run over admissible rows and folds, and $G_i$ is the number of distinct grid values of row $i$.
+A secondary quantity, the violation mass, is the mean decrease beyond the tolerance as a share of the range (Supplementary Section S16).
+A row with fewer than five admissible pairs is excluded, and so is a flat row whose range is below 100 times the numerical jitter floor measured for the model on that table; the shares excluded are reported.
+The table-level value is the mean of $\mathrm{VPR}_j$ over the three seeds for each documented feature, then the median over the table's documented features.
+Seeds reshuffle the same rows and are never counted as replicates.
+A model that is monotone in the probed feature scores exactly zero, as it does in the one-per-cent finite-difference audit of \citet{wang2026audit}, so the two protocols agree on the constrained reference and differ in the unit, a row there and a pair here.
+A function that is not monotone can score above zero through estimator noise alone, so the violation pair rate counts estimator noise as well as disregard of the documented direction; a simulation of a monotone truth gives a descriptive floor (Supplementary Section S7). % src (S41): supplement.tex Section S7, simulation of a monotone truth (runs/C02-am11-overlay/results/SIM__s0__e7_sim.json and SECONDARY.md E7)
+
+The 99th percentile of numerical jitter stays below one tenth of the tolerance on both devices, and values of $10^{-6}$ and $10^{-2}$ are reported as sensitivities (Supplementary Section S2).
+Three further sensitivities accompany the headline numbers: the unclipped marginal-quantile grid, a density rule that drops probe points far from the training data, and a 41-point grid on the class-D tables at seed 0. A fourth, 20 and 100 neighbours instead of 50, was run after the freeze as an exploratory amendment (AM-18; the classes of H1 and H1c were reproduced and the sizes were not identical; Discussion and Supplementary Section S7).
+
+The price of a repair $r$ on a base learner $b$ is
+\begin{equation}
+ \Pi_r=\frac{L(b+r)}{L(b)}-1,
+ \label{eq:price}
+\end{equation}
+where $L$ is the root mean squared error for regression and the log loss for classification, with probabilities clipped to $[10^{-4},1-10^{-4}]$ for every arm.
+A native constraint is priced against the unconstrained learner of the same library, and prediction time is reported as the multiple of the plain batch prediction time per constrained feature.
+A repair is called zero-violation on a table when its VPR is zero and its joint-dominance violation rate, computed on counterfactual pairs, is at most one per cent; the joint check is exploratory and decides no verdict.
+
+\subsection{Hypotheses and decision rules}\label{sec:methods:hyp}
+
+The main confirmatory family contains three hypotheses (a second family, F2, follows below), the unit is the table, the confirmatory set is tier A, and all rules below were fixed before any held-out number existed.
+Let $m$ be the number of tier-A tables that enter a test, which is 14 when no table is dropped.
+
+\paragraph{H1, audit.}
+Unconstrained TabPFN-3.5 violates a documented direction.
+The estimand is the median over tables of $\mathrm{VPR}(\mathrm{A1})$.
+Support requires a Hodges-Lehmann median above 0.05 with an exact 95\% lower bound above 0.05, more than 60\% of tables above 0.05 (at least 9 of 14), and a Holm-adjusted one-sided exact signed-rank test of $\mathrm{VPR}-0.05$.
+Refutation requires a median at or below 0.05 with an upper bound at or below 0.05, or at most 40\% of tables above 0.05 (at most 5 of 14).
+Any other outcome is inconclusive.
+A further gate (E6) repeats the audit at the default ensemble size, and support is kept only if that median also exceeds 0.05 and at least 9 of 14 tables do.
+The anchor of 0.05 was set by the registered plan after development pilots on separate tables; it is a design choice and not a defect size, so rejecting it is the registered criterion and not evidence of how large a violation is.
+
+\paragraph{H1c, foundation model against boosted tree.}
+For each table let $d^{\mathrm{VPR}}=\mathrm{VPR}(\mathrm{A1})-\mathrm{VPR}(\mathrm{A3})$ on the same probe points.
+The estimate is the Hodges-Lehmann median with an exact 95\% interval, and the test is two-sided.
+The words ``the foundation model differs'' require Holm significance and an interval that excludes zero.
+The words ``no material difference'' require an interval wholly inside $\pm0.03$.
+Otherwise the result is inconclusive.
+If unconstrained LightGBM exceeds 0.05 on at least 5 of 14 tables, the title and abstract say ``tabular learners'' and not ``foundation models''.
+
+\paragraph{H2b, repaired foundation model against the best native boosted tree.}
+For each table and seed let
+\begin{equation}
+ d^{\mathrm{L}}=\log\frac{L(\mathrm{A2})}{\min\{L(\mathrm{A4}),L(\mathrm{A6}),L(\mathrm{A17})\}},
+ \label{eq:h2b}
+\end{equation}
+averaged over the three seeds, with each loss pooled over the five outer folds on the same probe rows.
+The test is one-sided, $d^{\mathrm{L}}<0$.
+Support requires a negative Hodges-Lehmann median with Holm significance.
+Refutation requires a median above $+0.01$ with an exact lower bound above zero, which reads as ``a tuned native boosted tree is better at this budget''.
+The estimand is a system-level contrast of base-learner strength plus repair, not a repair-only contrast; the comparator is an oracle minimum over three tuned arms and A2 receives no tuning, so both choices work against A2.
+A budget check with $K=64$ at seed 0 can only weaken a support word.
+
+\paragraph{Estimation-only quantities.}
+Three distillation estimates, the interaction $I$ of label source and constraint, the foundation-model specificity $S$ and the contrast $D_1$ of the student with the repaired foundation model, are reported with exact intervals and no verdict word (Supplementary Section S4).
+The price level of A2 carries the words ``within $+1\%$'' when the upper bound is at most 1\%, and ``above $+2\%$'' when the lower bound exceeds 2\%.
+
+
+\subsection{Statistics}\label{sec:methods:stats}
+
+All tests are exact.
+The signed-rank statistic is enumerated over the $2^{m}$ sign patterns of the $m$ non-zero table differences, with no normal approximation.
+The point estimate is the Hodges-Lehmann median, the median of the Walsh averages \citep{hodges1963}, and the 95\% interval is the exact interval from the Walsh averages with the achieved coverage printed.
+Holm's step-down procedure runs over the three confirmatory tests at $\alpha=0.05$, with thresholds 0.0167, 0.025 and 0.05 \citep{holm1979}.
+The family is never resized after an outcome, and every confirmatory result is reported first as an estimate with its interval and a forest plot of table-level values, with the $p$-value second.
+
+\paragraph{H1x, a second audit subject (amendment AM-19).}
+H1x repeats H1 for LimiX-2 on the same 13 tables, probe rows, tolerance and aggregation, with the same decision rule and drop rules, as the single test of family F2 at $\alpha=0.05$. % src: plan AM19_SECOND_MODEL_PROPOSAL.md s2, s7.1, s7.3 (rules computable from stored curves apply; E6, K = 64 and the minimum-over-arms check belong to H2b only)
+Under the null the probability of SUPPORT is at most $0.05$ by the exact signed-rank test, and at most $0.025$ because SUPPORT also needs the lower end of the two-sided 95\% interval above $0.05$.
+The statement that both foundation models violate a direction is an intersection of two rejections, and we claim no joint control of F1 and F2 (union bound $0.10$). % src: plan s7.5; h1x.json guarantee
+Contrasts of LimiX-2 with TabPFN-3.5, LightGBM and TabICLv2 are estimation only, with no class word and no Holm slot. % src: plan s7.4, s7.6
+
+An attainability rule applies.
+A test with fewer than six non-zero tables, or seven for the two-sided H1c, cannot reject at its first Holm threshold, so it is estimation-only and its support word is ``estimate favours''.
+The verdict ladder has the words SUPPORT, ``estimate favours'' and INCONCLUSIVE, and a separate branch REFUTE.
+Six pre-set rules can lower a word by one level, and no rule can raise one: the ensemble-size gate, the concordance set, the source-stratum check, the budget check, the tolerance rule and the missingness rule.
+The source-stratum check, which compares the class-D and class-B tables, has its own pre-set rule; leave-one-table-out and the remaining sensitivities are descriptive, and no sensitivity can be added after the freeze.
+Tier B has no Holm family, and no inferential comparison of tier A with tier B, or of regression with classification, is planned.
+
+\paragraph{Missing-arm rule.}
+A table enters a test only if every arm of that contrast completed all three seeds.
+Otherwise it is dropped from that test and listed with the arm and the seed, and $m$ falls; seeds are never averaged over fewer than three.
+A memory-cap breach is recorded, never retried and never raised, and the cap is the same for every arm of its device class.
+Whenever a table is dropped, an adverse imputation joins the concordance set (Supplementary Section S4), and counts scale with $m$: support needs more than $0.6m$ tables above 0.05.
+The rule applies to UCI-304, whose TabPFN-3.5 units at seeds 0 and 1 exceeded the pre-registered host-memory cap, so UCI-304 is dropped from every contrast that involves a TabPFN-3.5 arm.
+ % src: runs/C02-am11-overlay/analysis.json hypotheses.H1.primary.m (13), H1c.primary.m (13), H2b.primary.m (11)
+The dropped units are listed in Supplementary Section S16.
+
+The two tier-B tables of deviation DV-TB2 are excluded from the design and are not missing-arm drops, so no imputation applies.

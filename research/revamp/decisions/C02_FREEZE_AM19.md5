@@ -1,0 +1,17 @@
+# C02 freeze amendment AM19 (2026-12-18 16:19 IST, PRP4-S40): AM-19: second confirmatory model LimiX-2 (arm A25, H1x, family F2); plan s1-s10, driver, adapter, report, tests, pins [adds to hash control: analysis/revamp/main/LIMIX2_PIN.json, analysis/revamp/main/am19_limix.py, analysis/revamp/main/am19_report.py, analysis/revamp/main/am19_run.py, analysis/revamp/main/limix_source.md5, analysis/revamp/main/tests/test_am19.py, research/revamp/audits/AM19_BANDS_GATE_AUDIT_S40.md, research/revamp/audits/AM19_BANDS_STAT_SIGNOFF_S40.md, research/revamp/audits/AM19_STAGING_BRIEF_S40.md, research/revamp/audits/GATE_AM19_ADAPTER_S40.md, research/revamp/audits/GATE_AM19_RECHECK_S40.md, research/revamp/audits/GATE_AM19_STAGED_S40.md, research/revamp/design/AM19_SECOND_MODEL_PROPOSAL.md, third_party/LimiX/config/cls_default_noretrieval_v2.json, third_party/LimiX/config/reg_default_noretrieval_v2.json]
+# Lists only the files AM19 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+c84b69bd8e37d7a57b91c1019ec5f88f  analysis/revamp/main/LIMIX2_PIN.json
+b892571844b5fc51a1b5f25c42c43a44  analysis/revamp/main/am19_limix.py
+c78fdc5b9591904cd12401a6107b3e71  analysis/revamp/main/am19_report.py
+92398818e6a6dc1f91c0ed6bda3004c7  analysis/revamp/main/am19_run.py
+932db8c40a86a6842fc6bb50646204b9  analysis/revamp/main/limix_source.md5
+65d8ffe46be5425bf29ea9368f1d1ab7  analysis/revamp/main/tests/test_am19.py
+406589e091ef807871bbed5b8525cdc2  research/revamp/audits/AM19_BANDS_GATE_AUDIT_S40.md
+5e3cd9648778da07eda2167d4448d23c  research/revamp/audits/AM19_BANDS_STAT_SIGNOFF_S40.md
+5e7272fff8d3aa67f0d84f93b997051e  research/revamp/audits/AM19_STAGING_BRIEF_S40.md
+23771292da7f40037fecce52e2939c27  research/revamp/audits/GATE_AM19_ADAPTER_S40.md
+e535712e40726164d75f6130b6b803a9  research/revamp/audits/GATE_AM19_RECHECK_S40.md
+9fc07f5604decc2658c1da9c72b1c15d  research/revamp/audits/GATE_AM19_STAGED_S40.md
+fcd17ee776809ef84e34fde1aa6ae87b  research/revamp/design/AM19_SECOND_MODEL_PROPOSAL.md
+4798f2397fa1365fdb13718c222ea5c5  third_party/LimiX/config/cls_default_noretrieval_v2.json
+2e8c9c8131ee3a20a9bf576a73437638  third_party/LimiX/config/reg_default_noretrieval_v2.json

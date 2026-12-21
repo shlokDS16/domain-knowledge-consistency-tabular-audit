@@ -1,0 +1,256 @@
+{
+ "rows": [
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.39436619718309857,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.07222503854202868,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.987,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr",
+   "value": 0.6428571428571429,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "vpr_mass",
+   "value": 0.14311870663285373,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "excl_share",
+   "value": 0.998,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTime60-89DaysPastDueNotWorse",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr",
+   "value": 0.5238095238095238,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "vpr_mass",
+   "value": 0.10864376960531803,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "excl_share",
+   "value": 0.997,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "NumberOfTimes90DaysLate",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr",
+   "value": 0.12590088970624783,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "vpr_mass",
+   "value": 0.006875190270815168,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "RevolvingUtilizationOfUnsecuredLines",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "46929",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.2028522385234784,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "NumberOfTime30-59DaysPastDueNotWorse",
+  "NumberOfTime60-89DaysPastDueNotWorse",
+  "NumberOfTimes90DaysLate",
+  "RevolvingUtilizationOfUnsecuredLines"
+ ],
+ "device": "cuda",
+ "curves_file": "46929__s1__a25_limix.curves.npz",
+ "k": 50,
+ "arm_label": "A25",
+ "n_train": 2400,
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "limix": {
+  "seed": 1,
+  "device": "cuda",
+  "arch_version": "2.0",
+  "model_sha256": "ed01f7a0a18d25451bc9d1058b479ba6b68048aa1ebde06156c8fcfaf8b8fe81",
+  "model_bytes": 1625774719,
+  "task": "clf",
+  "config_file": "cls_default_noretrieval_v2.json",
+  "config_md5": "4798f2397fa1365fdb13718c222ea5c5",
+  "chunk": 512,
+  "deterministic": false,
+  "n_pipelines": 32,
+  "softmax_temperature": 0.9,
+  "mix_precision": true,
+  "test_batch_mode": "full_first",
+  "test_batch_size": 16384,
+  "seed_predictor": 1,
+  "predictor_module": "inference.v2_0.predictor",
+  "versions": {
+   "python": "3.14.3",
+   "numpy": "2.4.2",
+   "torch": "2.11.0+cu130",
+   "limix": "2.0.0",
+   "kditransform": "1.2.0",
+   "nvtx": "0.2.17"
+  },
+  "triton_shim": true,
+  "rmsnorm_impl": "torch",
+  "rmsnorm_keys_changed": 1
+ },
+ "x_pairing_grids": 20,
+ "selfcheck": {
+  "loss": {
+   "loss_a25": 0.2028522385234784,
+   "loss_a20": 0.2664220867947598,
+   "passed": true
+  },
+  "determinism": {
+   "max_abs_diff": 0.0,
+   "tol_abs": 0.0,
+   "bit_equal": true,
+   "passed": true
+  },
+  "chunk": {
+   "d0": 0.005854964256286621,
+   "d_128": 0.005854964256286621,
+   "d_shift": 0.005584001541137695,
+   "prediction_range": 0.6134746895404533,
+   "d0_share": 0.009543937763222973,
+   "tol_abs": 0.06134746895404533,
+   "tol_share": 0.1,
+   "diag_tol_abs": 0.006134746895404533,
+   "diag_tol_share": 0.01,
+   "passed": true,
+   "diag_passed": true
+  },
+  "passed": true,
+  "abort_rule_a1": false,
+  "input_rows": 1320
+ },
+ "n_estimators_resolved": 32,
+ "exec_s": 5338.885547161102,
+ "peak_uss_gb": 3.439098358154297,
+ "memory_limits": {
+  "cap_gb": 14.0,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 8.0
+ },
+ "cuda_guard": {
+  "locks": {
+   "lock_files": [
+    "prp4-am19.lock"
+   ],
+   "md_holder": "PRP4-S40",
+   "held_by": "PRP4-S40"
+  },
+  "free_vram_gb": 11.66,
+  "used_vram_gb": 0.0
+ },
+ "wall_s": 5342.474756002426,
+ "unit": "46929__s1__a25_limix",
+ "table": "46929",
+ "tier": "A",
+ "seed": 1,
+ "item": "a25_limix",
+ "arm": "limix"
+}

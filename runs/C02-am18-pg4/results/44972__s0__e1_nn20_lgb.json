@@ -1,0 +1,110 @@
+{
+ "rows": [
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.0988117212736502,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 0.0040513983324292875,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.1215160526183156,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.006398771396094536,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 0,
+   "arm": "A3_nn20",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.653271143609593,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "device": "cpu",
+ "curves_file": "44972__s0__e1_nn20_lgb.curves.npz",
+ "k": 20,
+ "arm_label": "A3_nn20",
+ "n_train": 1087,
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "exec_s": 14.22917914390564,
+ "peak_uss_gb": 0.1558837890625,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 3.4
+ },
+ "wall_s": 15.629377603530884,
+ "unit": "44972__s0__e1_nn20_lgb",
+ "table": "44972",
+ "tier": "A",
+ "seed": 0,
+ "item": "e1_nn20_lgb",
+ "arm": "lgb"
+}

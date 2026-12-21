@@ -1,0 +1,100 @@
+{
+ "command": "C:\\Users\\Shlok\\envs\\prp4-p07\\Scripts\\python.exe C:\\Users\\Shlok\\Downloads\\research paper for proctor\\Research paper proctor 4\\analysis\\revamp\\main\\am19_run.py --out runs/C02-am19 --after-freeze --device cuda --lock-held-by PRP4-S40 --hard-stop 19:30 --drr-free-confirmed DRR-S23 messages 2026-12-18 23:3x and 2026-12-19 ~00:2x IST: Night 1 never ran, drr-night1-a5 stopped, GPU free, slot is AM-19 --budget-gpu-h 32 --one-item",
+ "argv": [
+  "C:\\Users\\Shlok\\Downloads\\research paper for proctor\\Research paper proctor 4\\analysis\\revamp\\main\\am19_run.py",
+  "--out",
+  "runs/C02-am19",
+  "--after-freeze",
+  "--device",
+  "cuda",
+  "--lock-held-by",
+  "PRP4-S40",
+  "--hard-stop",
+  "19:30",
+  "--drr-free-confirmed",
+  "DRR-S23 messages 2026-12-18 23:3x and 2026-12-19 ~00:2x IST: Night 1 never ran, drr-night1-a5 stopped, GPU free, slot is AM-19",
+  "--budget-gpu-h",
+  "32",
+  "--one-item"
+ ],
+ "arm": "A25",
+ "device": "cuda",
+ "tables": [
+  "982",
+  "196",
+  "1510",
+  "1480",
+  "1068",
+  "44972",
+  "1050",
+  "42192",
+  "46950",
+  "46932",
+  "46919",
+  "1590",
+  "46929"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "selfcheck": false,
+ "stub": false,
+ "config_md5": "9f9b70e1e575ae052ed1b2c33e9bb821",
+ "constants_md5": "8f578b4835d9449291eb917bad166b58",
+ "driver_md5": "6ac80c4d56e032e3833a8244263a5d31",
+ "limix_md5": "42de637c4485c03a1d946b57ab45dceb",
+ "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+ "packages": {
+  "tabpfn": "10.0.0",
+  "tabicl": "2.2.0",
+  "torch": "2.11.0+cu130",
+  "lightgbm": "4.7.0",
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10",
+  "interpret": "0.7.8",
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "scikit-learn": "1.8.0"
+ },
+ "floors": {
+  "copied": [],
+  "kept": [
+   "982",
+   "196",
+   "1510",
+   "1480",
+   "1068",
+   "44972",
+   "1050",
+   "42192",
+   "46950",
+   "46932",
+   "46919",
+   "1590",
+   "46929"
+  ],
+  "source": "runs/C02-am11-overlay/floors"
+ },
+ "pins": {
+  "checkpoint": {
+   "path": "C:\\Users\\Shlok\\.cache\\huggingface\\limix2\\LimiX-2.ckpt",
+   "bytes": 1625774719,
+   "sha256": "ed01f7a0a18d25451bc9d1058b479ba6b68048aa1ebde06156c8fcfaf8b8fe81",
+   "hashed": false,
+   "stamp_used": true
+  },
+  "config_md5": {
+   "reg": "2e8c9c8131ee3a20a9bf576a73437638",
+   "clf": "4798f2397fa1365fdb13718c222ea5c5"
+  },
+  "source_md5_ok": true,
+  "licence_md5": "0cb70dc4cafd3cd3262f465801503b57"
+ },
+ "hard_stop": "2026-12-19T19:30:00+05:30",
+ "max_gpu_h": 8.0,
+ "budget_gpu_h": 32.0,
+ "started": "2026-12-19 09:33:10",
+ "git_sha": "ce663e0e1dda2286e24d2eda0703476e0c2ee5a0"
+}

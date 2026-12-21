@@ -1,0 +1,16 @@
+% each <= 85 characters including spaces (S31: highlight 5 = 76 characters; counts in WRITER_S28.md; S28e highlight 3 = 82 characters, covers CPU and GPU, STAT_SIGNOFF_AM14_S28.md section E); source: sections/abstract_draft.tex and results.tex.
+\documentclass[10pt]{article}
+\pagestyle{empty}
+\begin{document}
+% Title D0045 (owner, 2026-12-07 ~23:10 IST), same as main.tex.
+\noindent\textbf{Domain-knowledge consistency of tabular learners: a pre-registered audit of documented feature directions and post-hoc monotone repairs}
+
+\section*{Highlights}
+\begin{itemize}
+\item Two foundation models violate documented directions on all 13 tables of the test
+\item LightGBM also violates them on most tables; the gap to TabPFN depends on the grid
+\item Grid repair: median 1.0\% loss (exploratory); about 20-22x TabPFN time, CPU and GPU
+\item Pre-registered audit; every applied post-freeze change is dated, gated and disclosed
+\item Exploratory: at an assumed threshold, a median 3.3\% of rows would flip decision
+\end{itemize}
+\end{document}

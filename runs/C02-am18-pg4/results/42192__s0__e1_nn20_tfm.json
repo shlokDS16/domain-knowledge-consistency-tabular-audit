@@ -1,0 +1,196 @@
+{
+ "rows": [
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "priors_count",
+   "metric": "vpr",
+   "value": 0.0036874695609823978,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "priors_count",
+   "metric": "vpr_mass",
+   "value": 1.8726395450036784e-05,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "priors_count",
+   "metric": "excl_share",
+   "value": 0.001,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "priors_count",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_fel_count",
+   "metric": "vpr",
+   "value": 0.3626373626373626,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_fel_count",
+   "metric": "vpr_mass",
+   "value": 0.08597817669736199,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_fel_count",
+   "metric": "excl_share",
+   "value": 0.983,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_fel_count",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_misd_count",
+   "metric": "vpr",
+   "value": 0.8607888631090487,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_misd_count",
+   "metric": "vpr_mass",
+   "value": 0.17526630564217488,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_misd_count",
+   "metric": "excl_share",
+   "value": 0.925,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_misd_count",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_other_count",
+   "metric": "vpr",
+   "value": 0.02459016393442623,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_other_count",
+   "metric": "vpr_mass",
+   "value": 0.0005958065576213154,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_other_count",
+   "metric": "excl_share",
+   "value": 0.892,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "juv_other_count",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "42192",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.6229464193741332,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "priors_count",
+  "juv_fel_count",
+  "juv_misd_count",
+  "juv_other_count"
+ ],
+ "device": "cuda",
+ "curves_file": "42192__s0__e1_nn20_tfm.curves.npz",
+ "k": 20,
+ "arm_label": "A1_nn20",
+ "n_train": 2400,
+ "K": 16,
+ "flat_floor_used": 0.0,
+ "n_estimators_resolved": 2,
+ "exec_s": 210.2840301990509,
+ "peak_uss_gb": 2.5564231872558594,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 5.7
+ },
+ "cuda_guard": {
+  "locks": {
+   "lock_files": [
+    "PRP4-S38.lock"
+   ],
+   "md_holder": "PRP4-S38",
+   "held_by": "PRP4-S38"
+  },
+  "free_vram_gb": 11.66,
+  "used_vram_gb": 0.0
+ },
+ "wall_s": 212.1726429462433,
+ "unit": "42192__s0__e1_nn20_tfm",
+ "table": "42192",
+ "tier": "A",
+ "seed": 0,
+ "item": "e1_nn20_tfm",
+ "arm": "tfm"
+}

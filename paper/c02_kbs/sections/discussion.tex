@@ -1,0 +1,82 @@
+% discussion.tex (PRP4-S27-writer, 2026-12-04). Journal-neutral body text, elsarticle-compatible; no preamble.
+% Number rule as in results.tex: every number carries a " % src:" comment; sources are STAT_SIGNOFF_S25.md section E (and the C and D wording items) and the run files named there.
+% S28e (PRP4-S28-writer-e): 41-point paragraph, distillation detail and prediction-time limits shortened (detail in supplement.tex Sections S6 to S8); no-number impact paragraph added (D0044 item c); TabICLv2 todo closed. Previous text: discussion.tex.bak_S28e.
+% S39 (PRP4-S39 writer B): cut to about 1000 words; limits shortened as a run-in list (every limit kept); AM-18 and C-3 paragraphs condensed without changing their meaning. Previous text: discussion.tex.bak_S39.
+\section{Discussion}\label{sec:discussion}
+
+\subsection{Documented directions are a consistency requirement that the learners we tested do not meet by default}\label{sec:discussion:main}
+
+On 13 tables with verified documented directions, the fitted response of unconstrained TabPFN-3.5 decreases against the direction on roughly one adjacent probe pair in three; the rate counts estimator noise as well as disregard of the direction. % src: runs/C02-am11-overlay/analysis.json hypotheses/H1/primary (0.3420, m 13); STAT_SIGNOFF_S25.md section E item 1
+The rate exceeds the anchor on all 13 tables, under the unclipped marginal grid and the density rule as well. % src: runs/C02-am11-overlay/analysis.json hypotheses/H1 (13 of 13; lower bound 0.2718); runs/C02-am11-e1sens/E1_SENS.md (H1 holds under (i) and (ii)); STAT_SIGNOFF_S25.md section E items 1 and 7
+A foundation model that scores well on held-out accuracy can therefore return responses that run against the domain knowledge that a system is built to respect, and an accuracy benchmark does not show it.
+
+The finding concerns the learners tested at the confirmatory level, TabPFN-3.5, LimiX-2 and LightGBM, and not foundation models alone.
+LightGBM exceeds the anchor on 9 of the 13 tables, and TabPFN-3.5 violates more often on probes inside the local support of the training rows (\cref{sec:results:h1c}). % src: runs/C02-am11-overlay/analysis.json hypotheses/H1c/lgbm_above_0.05 and primary; STAT_SIGNOFF_S25.md section D F-7 and section E items 1 and 7
+LimiX-2, a second foundation model from a different team, also exceeds the anchor on all 13 tables (median $0.352$), at a level not distinguished from TabPFN-3.5 and above that of unconstrained LightGBM (\cref{sec:results:h1x}). % src (AM-19): h1x.json primary (est 0.35188, n_above 13 of 13), I1_A25_minus_A1 (interval includes 0), I3_A25_minus_A3 (0.1495 to 0.3497); contrast_sentence
+The exploratory audit of TabICLv2 adds a third model, above the anchor on 13 of 14 tables.
+The three are in-context transformers evaluated on hand-selected tables, so the finding is an existence statement that ranks no model and says nothing about foundation models in general (\cref{sec:results:am16}). % src: S36: 13 of 14 = runs/C02-am17/am17.json estimands.G1 (k 13, n 14)
+The rate is not a measure of disregard alone.
+On one truly monotone function, unconstrained LightGBM scores $0.174$ at $n=300$ and $0.238$ at $n=1000$ and TabPFN-3.5 scores $0.020$ at $n=1000$ (20 repeats; Supplementary Section S7). % src: runs/C02-am11-overlay/results/SIM__s0__e7_sim.json and SECONDARY.md (E7: A3 0.174 at n=300, 0.238 at n=1000; A1 0.0198 at n=1000); STAT_SIGNOFF_S25.md section B
+The simulation ranks the two learners one way and the 13 real tables the other, and the design does not separate a documented sign that fails in the probed rows from a model that is misspecified there.
+We make no claim about the mechanism.
+
+\subsection{A post-hoc repair has an exploratory price of about one per cent in loss and a multiple of the prediction time, and the comparison with a native tree stays open}\label{sec:discussion:repair}
+
+Grid projection of TabPFN-3.5 costs a median of $1.0\%$ in loss (interval $-0.02\%$ to $+9.05\%$, 11 tables), an exploratory estimate. % src: runs/C02-am11-overlay/secondary.json E2 price (0.0102 [-0.0002, 0.0905], m 11); STAT_SIGNOFF_S25.md section E item 6
+The contrast with the best native boosted tree is inconclusive, $-1.62\%$ in loss with an interval from $-4.29\%$ to $+1.96\%$: the data support neither a better repaired model nor one within one per cent of the native tree. % src: STAT_SIGNOFF_S25.md section D F-8 (upper bound +1.96%)
+Distillation, a second route to a monotone model, supports no noninferiority claim (\cref{sec:results:secondary}). % src: runs/C02-am11-overlay/secondary.json HDI (0.0005 [-0.0049, 0.0134]) and D1 (upper_exp_minus_1 0.0383); STAT_SIGNOFF_S25.md section E item 6 and section B
+We read the repair as a deployable remedy because it needs no retraining and removes the violation on the probe grid by construction, with a table-level median residual joint-dominance rate of $0.0195$ on the nine tables where it is defined. We do not read it as free. % src: runs/C02-am11-overlay/analysis.json hypotheses/H2b A2_e1b_table_median_HL; STAT_SIGNOFF_S25.md section E item 4 (0.0195, nine tables)
+
+% S41: subsection "The study extends audits of foundation models and claims no new method" removed to hold the page limit (referee fix M5 of KBS_ACCEPTANCE_ESTIMATE_S41.md); its content is in Section 2 (closest prior audits, existing repairs and their citations), in the Introduction ("we claim no new method") and in Section 8. Text kept in discussion.tex.bak_S41.
+
+\subsection{The limits of the evidence are stated here}\label{sec:discussion:limits}
+
+\paragraph{Signs and tables.}
+Every confirmatory result depends on the signs of 14 tier-A tables, nine of them from monotone-learning papers (class B), weaker evidence than domain literature (class D).
+Such a paper may assume a direction without showing that it holds in the data, and this audit does not check the direction against the data.
+The H2b sign changes between the classes, the H1 and H1c estimates do not. % src: sections/data.tex (14 tier-A tables; five class D, nine class B)
+Tier-B signs are unverified.
+Eighteen of the 31 tables exceed the row cap, so no claim concerns full-size tables, and three are reported in aggregate only because of their terms of use (\cref{sec:data:terms}). % src: sections/data.tex (18 of 31 tables above the row cap)
+
+\paragraph{Two audited foundation models on a small set of tables.}
+The confirmatory audits concern TabPFN-3.5 and LimiX-2 on 13 tables. % src: runs/C02-am11-overlay/analysis.json hypotheses/H1/primary (m = 13); h1x.json primary (m 13); abstract_draft.tex
+LimiX-2 was chosen with the TabPFN-3.5 and TabICLv2 outcomes known, and H1x was registered by amendment after those outcomes.
+Its hypothesis, rule and bands were fixed before any unit ran, but its support was expected, so it adds breadth and is not independent evidence of a new kind.
+It is one further model family and not a random draw, and both confirmatory models are in-context models pretrained on synthetic priors. % src: C02_POST_FREEZE_RECORD.md Record AM-19 ("the model was chosen with the TabPFN-3.5 and TabICLv2 outcomes known (disclosed)"); plan AM19_SECOND_MODEL_PROPOSAL.md s1 and s7.8 (wording "same broad synthetic-prior in-context family")
+AM-19 adds evidence and no method or remedy, and H1x uses the main probe grid only, so its excess over LightGBM carries the grid caveat of H1c. % src: plan s7.4 (estimation-only contrasts); plan s3 (not run: marginal grid, other k, repairs); runs/C02-am19 pairing check (x grids equal the main grid, plan s8.9)
+The preprocessing of LimiX-2 is chunk dependent: the 0.01 chunk diagnostic passed on 19 of 39 units and the gross-failure test on all 39, and the effect of the chunk dependence on the violation rate was not measured (Supplementary Section S18). % src: h1x.json selfchecks; H1X.md "Self-check numbers beside H1x"
+TabICLv2 enters only through the repair contrast and an exploratory audit, so we draw no conclusion about other foundation models or about how far the rate, or the gap to LightGBM, carries.
+
+\paragraph{The gap to LightGBM and the probe grid.}
+The excess of TabPFN-3.5 over LightGBM, $0.235$ in the corrected analysis and $0.205$ in the frozen record, is a statement about the main probe grid; under the unclipped marginal grid its interval includes zero (\cref{sec:results:h1c}). % src: runs/C02-am11-overlay/analysis.json hypotheses/H1c/primary; runs/C02-main/analysis.json hypotheses/H1c/primary; runs/C02-am11-e1sens/e1_sens.json (H1c i_marginal_grid: 0.0840, -0.0326 to 0.2042, 12 tables); STAT_SIGNOFF_S25.md section E items 1, 3 and 7; intervals ($0.140$ to $0.322$), ($0.094$ to $0.298$) and the frozen count 12 of 14 tables above 0.05 (section D F-7) are in Results and tab:confirm
+An exploratory check after the freeze (AM-18) repeated H1 and H1c with 20 and 100 neighbours instead of 50.
+The H1 class was SUPPORT at both values ($0.337$ and $0.332$), the H1c class was DIFFERS at both ($0.251$ and $0.209$), and the sizes were not identical.
+The reading is exploratory, with the class rule but no Holm step and no E6 gate, and its four readings are unadjusted and correlated; 100 neighbours are 22 to 41 per cent of the training rows on four tables (Supplementary Section S7). % src: runs/C02-am18-pg4-analysis/E1_NN.md and e1_nn.json (report am18_pg4_report.py on runs/C02-am18-pg4); research/revamp/audits/AM18_PG4_NUMBERS_CHECK_S38.md (independent recomputation, all items match); intervals ($0.267$ to $0.411$), ($0.244$ to $0.406$), ($0.156$ to $0.329$), ($0.097$ to $0.304$) and shifts +0.010 (-0.003 to 0.023), -0.008 (-0.017 to -0.003) for H1 and +0.026 (0.008 to 0.044), -0.022 (-0.050 to -0.015) for H1c are in supplement.tex Section S7
+We therefore claim that the fitted response of the foundation model falls against documented directions on these tables and that the tree ensemble does so too on most of them, and we claim no size for the difference that holds across probe constructions.
+
+\paragraph{A post-result correction and dropped units.}
+The corrected analysis is a post-result deviation, the frozen record is the confirmatory one, both are printed (\cref{tab:confirm}), and no verdict word depends on the correction. H1 and H1c lose UCI-304 and H2b also loses 196 and 46950 (\cref{sec:results:two}); the H2b adverse imputation reverses the sign of the estimate. % src: runs/C02-am11-overlay/analysis.json dropped; STAT_SIGNOFF_S25.md section A.1 and section D F-3
+
+\paragraph{Post-freeze checks that reuse seen data.}
+The AM-15 analyses were frozen after the main results.
+The selection check selects and evaluates on the same 9 tables, folds and outer outcomes, so it is not a held-out test and its interval assumes a symmetry that nine tables cannot test; the decision-flip analysis rests on an assumed threshold. % src: STAT_SIGNOFF_AM15B_S31.md conditions C1, C4; STAT_SIGNOFF_AM15A_S31.md (threshold dependence)
+The exploratory TabICLv2 audit saw part of its outcomes before the plan (10 of 14 values known before AM-17, reading bands not blind).
+It uses 14 hand-selected tables, compares a model run with 8 estimators against one run with 2, and reads repaired arms on four single-feature tables only (\cref{sec:prereg:am17}). % src: S36: disclosures (i), (iv): AM17_ANALYSIS_PLAN.md lines 135-146; 10 of 14 = am17.json table_set minus G5 (4 rerun tables)
+
+\paragraph{A second family, C-3, was committed and ran no test.}
+After the main results were known, a second family of confirmatory tests, C-3, was committed for 51 further tables and time-stamped on 2026-12-11, but its two-validator sign validation accepted 0 of the 51 tables, so no test ran. % src: research/revamp/c3/C3_RECEIPTS_A.json (T_A 1796952032 = 2026-12-11 01:20:32 UTC, 3 of 3 ok); C3_SIGN_SUMMARY.json (K_pass 0, n_tables 51); D0063, D0064, D0066 ruling 3
+The zero was foreseeable, because a canary call before the commitment had shown both validators answering none, and C-3 controls its familywise error rate at 0.05 beside the 0.05 of the main family, so the union bound across both families is 0.10 (Supplementary Section S13). % src: C3_OUTCOME_MEMO.md section 4 as reworded by REDTEAM_C3_YIELD0.md M1; REDTEAM_C3_TEXT_S36c.md M3, M6; DEVIATIONS_POST_A.md DV4; CONF_PLAN_FINAL.md Section 8 R2 (verbatim); the timestamp calendars, the first validator call time (01:21:57Z) and the reading of the zero: supplement.tex Section S13
+
+\paragraph{Plan items, prediction time and other limits.}
+Four plan items give no result (decision D0036; Supplementary Section S7), and the repairs take about 20 to 52 times the plain call in our timing (Supplementary Section S6). % src: research/revamp/reports/DEVIATIONS_POST_C02.md last section; research/ledgers/decisions.jsonl D0036; STAT_SIGNOFF_AM14_S28.md section E Framing; STAT_SIGNOFF_AM13_S27.md section E item 12
+Three seeds reshuffle the same rows and are not replicates, so the unit of inference is the table and the number of tables is small.
+The imputation gap and the neighbour distance of \cref{sec:prereg:open} remain, and no fairness or individual-decision claim follows from any table, including COMPAS (\cref{sec:data:terms}).
+
+\subsection{What a builder of a knowledge-based system can take from the study}\label{sec:discussion:practice}
+
+The rule below is a reporting and screening protocol and not a validated selection rule.
+A builder of a decision-support system on a tabular learner such as TabPFN-3.5, in credit scoring or clinical risk, whose domain documents the direction of at least one feature, reports the violation pair rate on the documented features beside accuracy and acts when it exceeds the anchor that the builder sets. The anchor of $0.05$ is a design choice of this study and not a universal threshold.
+The builder takes away a screening step, the package \texttt{monoaudit} that computes the rate, and the reference costs of the repairs reported here.
+If a native monotone boosted tree meets the accuracy need, it gives consistency by construction with no post-hoc step.
+If the foundation model is kept, a post-hoc grid repair removes the violations on the probe grid. The exploratory median price is about one per cent in loss, and the repair takes about 20 to 22 times the plain prediction time on a CPU and on a GPU, so it suits batch scoring more than low-latency use (Supplementary Figure~\ref{S-fig:tradeoff}). % src: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E Framing (D0040 unchanged); runs/C02-am11-overlay/secondary.json E2 (0.0102 [-0.0002, 0.0905], m 11); STAT_SIGNOFF_AM13_S27.md section E item 7 (A2 20.3 to 21.5, A8a 17.5 to 22.3); GPU: STAT_SIGNOFF_AM14_S28.md section E items 2, 5 (A2 and A8a about 20 to 22; reshaping about 49 to 55 is stated in Results)
+The comparison between a repaired foundation model and a native monotone tree is inconclusive (H2b), so the rule does not pick between the two.

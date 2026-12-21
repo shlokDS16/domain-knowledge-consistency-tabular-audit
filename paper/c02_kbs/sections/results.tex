@@ -1,0 +1,149 @@
+% results.tex (PRP4-S27-writer, 2026-12-04). Journal-neutral body text, elsarticle-compatible; no preamble.
+% S28e (PRP4-S28-writer-e, D0044 item d): CPU-vs-GPU detail, E1 and logit detail, dropped-table reasons, tier B, distillation rows and the 41-point check moved to supplement.tex (Supplementary Sections S5 to S8); each moved number keeps its src comment there. Previous text: results.tex.bak_S28e.
+% Number rule: every number below comes from research/revamp/audits/STAT_SIGNOFF_S25.md section E (citable now), or from a wording item of its sections C and D, and carries a " % src:" comment on its line.
+% Legend of source paths (repeated in full on each line):
+%   corrected analysis  = runs/C02-am11-overlay/analysis.json and ANALYSIS.md
+%   frozen record       = runs/C02-main/analysis.json and ANALYSIS.md
+%   secondary           = runs/C02-am11-overlay/secondary.json and SECONDARY.md (exploratory or secondary; no Holm slot, no verdict word)
+%   E1 sensitivities    = runs/C02-am11-e1sens/e1_sens.json and E1_SENS.md (AM-12)
+%   sign-off            = research/revamp/audits/STAT_SIGNOFF_S25.md
+% S39 (PRP4-S39 writer B): prose cut to about 1800 words; flip-rate, selection-check, TabICLv2 detail, H1c grid values and H2b strata moved to supplement via sections/sup_moved_B.tex (Supplementary Section S17 when input after S13). Intervals sit in tab:confirm and are not repeated in the text where the table has them. Previous text: results.tex.bak_S39.
+\section{Results}\label{sec:results}
+
+Every confirmatory quantity appears twice.
+The frozen record is the output of the pre-registered code.
+The corrected analysis applies the same statistics to the units that amendment AM-11 reran after an independent verification found a defect in the neighbour search (\cref{sec:prereg}); it is a post-result deviation and not pre-registered.
+Estimates come first, with exact intervals; $p$-values appear only as context.
+
+\subsection{The corrected analysis keeps every base verdict word of the frozen record}\label{sec:results:two}
+
+On four tables (196, 982, 46929 and 46950) a missing value in an unconstrained numeric column gave every probe row the same neighbours; the correction changed their probe grids, repaired curves and LightGBM values.
+No verdict word changed (\cref{tab:confirm}); one qualifier was added to H2b, and the grid qualifier of H1c comes from the AM-12 sensitivities and not from the correction.
+
+The missing-arm rule of \cref{sec:methods:stats} leaves 13, 13 and 11 of the 14 tier-A tables in the respective tests.
+H1 and H1c drop UCI-304, whose TabPFN-3.5 units at seeds 0 and 1 exceeded the memory cap; H2b also drops 196 and 46950, whose repaired TabPFN-3.5 loss is undefined for a few test rows with a missing value (Supplementary Section S7). % src: research/revamp/audits/STAT_SIGNOFF_S25.md section D F-3 (6 rows, 2 rows; runs/C02-am11-overlay/analysis.json dropped)
+ % src: runs/C02-am11-overlay/analysis.json (m), STAT_SIGNOFF_S25.md section E item 1
+Neither cause is a model failure, and neither was repaired.
+
+\begin{table}[t]
+\centering
+\caption{Confirmatory family: frozen record and corrected analysis (post-result deviation, AM-11). Estimates are Hodges--Lehmann medians of the table-level quantity with exact 95\% intervals; $m$ is the number of tier-A tables in the test. H1 is the violation pair rate of TabPFN-3.5 (anchor 0.05), H1c is the rate of TabPFN-3.5 minus the rate of unconstrained LightGBM, and H2b is the log loss ratio of grid-projected TabPFN-3.5 to the best native boosted tree (\cref{eq:h2b}). Holm-adjusted $p$-values of the corrected analysis: $3.66\times10^{-4}$, $4.88\times10^{-4}$, $0.139$ (context only).}\label{tab:confirm} % src: runs/C02-am11-overlay/analysis.json family/holm (3.66e-4, 4.88e-4, 0.139); STAT_SIGNOFF_S25.md section E item 1 (context only)
+\small
+\begin{tabular}{llccp{4.8cm}}
+\toprule
+Hypothesis & Record & Estimate [95\% interval] & $m$ & Verdict word \\
+\midrule
+H1 & frozen & $0.3196$ [$0.2495$, $0.3991$] & 13 & SUPPORT \\ % src: runs/C02-main/analysis.json hypotheses/H1/primary; STAT_SIGNOFF_S25.md section E item 3 (words: section A table)
+ & corrected & $0.3420$ [$0.2718$, $0.4127$] & 13 & SUPPORT \\ % src: runs/C02-am11-overlay/analysis.json hypotheses/H1/primary, verdict (STAT_SIGNOFF_S25.md section E items 1 and 2)
+H1c & frozen & $0.2045$ [$0.0940$, $0.2982$] & 13 & DIFFERS \\ % src: runs/C02-main/analysis.json hypotheses/H1c/primary; STAT_SIGNOFF_S25.md section E item 3
+ & corrected & $0.2348$ [$0.1403$, $0.3221$] & 13 & DIFFERS, grid-dependent \\ % src: runs/C02-am11-overlay/analysis.json hypotheses/H1c/primary; qualifier from decision D0035 (research/ledgers/decisions.jsonl)
+H2b & frozen & $-0.0163$ [$-0.0439$, $+0.0102$] & 11 & INCONCLUSIVE \\ % src: runs/C02-main/analysis.json hypotheses/H2b/primary; STAT_SIGNOFF_S25.md section E item 3
+ & corrected & $-0.0163$ [$-0.0439$, $+0.0194$] & 11 & INCONCLUSIVE; source-stratum-dependent, residual-violation, missingness-dependent \\ % src: runs/C02-am11-overlay/analysis.json hypotheses/H2b/primary, verdict (STAT_SIGNOFF_S25.md section E items 1 and 2)
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{H1 is supported: TabPFN-3.5 violates the documented direction on all 13 tables}\label{sec:results:h1}
+
+The median violation pair rate of unconstrained TabPFN-3.5 exceeds the 0.05 anchor on all 13 tables, and the exact interval of the pooled estimate stays far above it (\cref{tab:confirm,fig:am16}; per-table intervals in Supplementary Figure~\ref{S-fig:h1pertable}). % src: runs/C02-am11-overlay/analysis.json hypotheses/H1 (13 of 13; estimate 0.3420 and interval in tab:confirm); STAT_SIGNOFF_S25.md section E item 1
+% src (sentence cut S40, page limit): the correction raised the estimate from 0.3196 to 0.3420, both in tab:confirm: runs/C02-main/analysis.json hypotheses/H1/primary against runs/C02-am11-overlay/analysis.json; STAT_SIGNOFF_S25.md section E items 1 and 3
+
+% S41: Figure 2 (per-table violation pair rate of TabPFN-3.5 and LightGBM with bootstrap intervals) merged into the figure of Section 6.5 (fig:am16, LightGBM triangles added) and moved to Supplementary Figure S-fig:h1pertable (sections/sup_moved_B.tex); original block: results.tex.bak_S41.
+
+
+
+The anchor of 0.05 comes from development pilots on separate tables, and rejecting it is the registered criterion and not evidence of how large a violation is.
+The five class-D tables, whose directions come from domain literature, give a median of $0.343$ (exact 95\% interval $0.157$ to $0.530$) and the eight class-B tables $0.334$ ($0.250$ to $0.418$), so the result does not rest on the weaker class alone (descriptive; Supplementary Table S2). % src (S41): supplement.tex Table S2 rows "Class D only" and "Class B only" (runs/C02-am11-overlay/ANALYSIS.md D_only, B_only; STAT_SIGNOFF_S25.md section E item 4); anchor origin: methods.tex H1 paragraph
+The ensemble-size gate (E6) leaves 11 of 13 tables above the anchor, and its caveat cannot change the outcome (Supplementary Section S5). % src: runs/C02-am11-overlay/analysis.json hypotheses/H1/e6 (n_above 11, m 13); STAT_SIGNOFF_S25.md sections D F-6 and E item 4
+The estimate is stable across the pre-set sensitivities of Supplementary Table S2. % src: runs/C02-am11-overlay/ANALYSIS.md (tol_1e-2, without_46929, without_46919, D_only, B_only, imputation); STAT_SIGNOFF_S25.md section E item 4; values in supplement.tex Table S2
+The unclipped marginal-quantile grid (i), the density rule (ii) and the logit scale (iii) leave the class unchanged, and the verdict word of H1 carries no grid qualifier; under (i) the estimate is $0.108$ below the primary on the same 12 tables (Supplementary Section S5). % src: runs/C02-am11-e1sens/e1_sens.json and E1_SENS.md (H1 i_marginal_grid, ii_density; primary matched 0.3436 [0.2716, 0.4260]); difference 0.108 from STAT_SIGNOFF_S25.md section C; runs/C02-am13-logit/e1_logit.json (overlay, sensitivity/H1/est and H1c); E1_LOGIT.md; STAT_SIGNOFF_AM13_S27.md section A.3 and E items 1 and 2; STAT_SIGNOFF_S25.md section E item 7
+
+\subsection{H1c differs from zero, and the size of the gap between TabPFN-3.5 and LightGBM depends on the probe grid}\label{sec:results:h1c}
+
+Unconstrained LightGBM violates the documented direction as well, at a lower rate: it is above the 0.05 anchor on 9 of the 13 tables, and the title rule of the plan, which asks for at least 5 tables, is met, so the violations are not specific to the foundation model. % src: runs/C02-am11-overlay/analysis.json hypotheses/H1c/lgbm_above_0.05; STAT_SIGNOFF_S25.md section D F-7 (rule needs 5, ceil(13/3)); methods.tex H1c rule
+On the same probe pairs, the median difference between TabPFN-3.5 and LightGBM is positive on 13 tables in both analyses, with an interval that excludes zero (\cref{tab:confirm}), and the verdict word of the plan is DIFFERS. The adverse imputation, which gives UCI-304 the opposite sign, still returns $0.2242$. % src: runs/C02-am11-overlay/analysis.json hypotheses/H1c/primary and runs/C02-main/analysis.json hypotheses/H1c/primary (0.2348 and 0.2045, with intervals in tab:confirm); imputation member; STAT_SIGNOFF_S25.md section E items 1, 3 and 4
+
+The gap depends on the probe grid (\cref{fig:h1cgrid}).
+Under the unclipped marginal grid (i) the difference is $0.0840$ ($-0.0326$ to $0.2042$) on 12 tables, the interval includes zero, and the class is INCONCLUSIVE, while the density rule (ii) keeps the class. The primary on the same 12 tables keeps its class, so the table set did not cause the change; the grid did (Supplementary Section S17). % src: runs/C02-am11-e1sens/e1_sens.json and E1_SENS.md (H1c i_marginal_grid, ii_density, primary matched, attribution grid); STAT_SIGNOFF_S25.md section E item 7
+The plan is silent on H1c under a sensitivity; the study owner ruled that H1c follows the template of H1 (decision D0035), so the word is DIFFERS, grid-dependent. We disclose that this rule was fixed after the dry run of the AM-12 report had been seen.
+
+\begin{figure}[t]
+\centering
+\IfFileExists{figures/s34_h1c_grid.pdf}{\includegraphics[width=0.65\linewidth]{figures/s34_h1c_grid.pdf}}{\fbox{figure pending}}
+\caption{Exploratory sensitivity (no Holm slot). Upper panel: per-table difference in violation pair rate, TabPFN-3.5 minus unconstrained LightGBM, on the main probe grid (filled blue circles) and on the marginal grid of sensitivity (i) (hollow orange squares), on the 12 tables with values on both grids; each table's two values are joined. Lower panel: Hodges--Lehmann medians with exact 95\% intervals: $0.235$ ($0.140$ to $0.322$) on the 13 registered tables, $0.236$ ($0.126$ to $0.380$) on the same 12 tables on the main grid, and $0.084$ ($-0.033$ to $0.204$) on the marginal grid, whose interval includes zero. Of the 13 registered tables, 46919 has no marginal-grid value, for a reason unrelated to the grid.}\label{fig:h1cgrid}
+\end{figure} % src: runs/C02-fig-s34-h1c-grid/values.csv and MANIFEST.md; STAT_SIGNOFF_S25.md section C and section E items 1, 7; caption draft paper/c02_kbs/FIGURES_S34.md (S34)
+
+\subsection{H2b is inconclusive: the interval admits a gain of 4.3 per cent and a cost of 2.0 per cent}\label{sec:results:h2b} % src: STAT_SIGNOFF_S25.md section D F-8 (-4.29% and +1.96% in loss), section E item 1
+
+The system-level contrast compares grid-projected TabPFN-3.5 with the best of three tuned native boosted trees.
+In loss, the median is $-1.62\%$ with an interval from $-4.29\%$ to $+1.96\%$ on 11 tables (\cref{tab:confirm} gives the log loss ratio and the Holm-adjusted $p$-value). % src: STAT_SIGNOFF_S25.md section D F-8 (-1.62% [-4.29%, +1.96%]); runs/C02-am11-overlay/analysis.json hypotheses/H2b/primary, family/holm; section E item 1
+The point estimate sits on the side of the repaired foundation model, and the data do not exclude a cost of up to about two per cent.
+We do not call the repaired model equivalent to, noninferior to, or better than the native tree.
+The correction moved only the upper bound, which is not a bound within one per cent. % src: runs/C02-main/analysis.json hypotheses/H2b/primary (STAT_SIGNOFF_S25.md section E item 3); corrected upper bound +1.96%: STAT_SIGNOFF_S25.md section D F-8 and section E "Not citable" (H2b upper bound)
+
+The ladder attaches three qualifiers to the INCONCLUSIVE word (values in Supplementary Table S2).
+\emph{Source-stratum-dependent:} the class-D tables give $-0.0407$ on 5 tables and the class-B tables $+0.0066$ on 6, so the sign changes with the evidence class of the signs; the split carries no interaction test. % src: runs/C02-am11-overlay/ANALYSIS.md (H2b D_only, B_only; intervals in supplement.tex Table S2); STAT_SIGNOFF_S25.md section E item 4
+\emph{Residual-violation:} the table-level median joint-dominance violation rate of the repaired TabPFN-3.5, on counterfactual pairs (E1b(a)), is $0.0195$ on the nine tables with two or more constrained features, above the threshold of $0.01$, and below it over the seven tables of the contrast. % src: runs/C02-am11-overlay/analysis.json hypotheses/H2b A2_e1b_table_median_HL; STAT_SIGNOFF_S25.md section E item 4 (threshold 0.01 from methods rule, section A) and section D F-5 (nine tables; seven H2b tables, HL median 0.0055)
+\emph{Missingness-dependent:} if the three dropped tables had been as adverse as the worst table observed, the estimate would be $+0.0048$, with the opposite sign. % src: runs/C02-am11-overlay/analysis.json hypotheses/H2b imputation member; STAT_SIGNOFF_S25.md section E item 4
+The $K=64$ budget check did not fire, and two features of the contrast work against the repaired model: the comparator is the minimum over three tuned native arms, and the repair receives no tuning (\cref{sec:methods:hyp}). % src: STAT_SIGNOFF_S25.md section A (K = 64 did not fire; the check can only weaken a support word)
+
+\subsection{H1x is supported: LimiX-2 violates the documented direction on all 13 tables}\label{sec:results:h1x} % S40 (PRP4-S40 writer): AM-19, plan sections s7.1 to s7.7; every number from runs/C02-am19-analysis/H1X.md and h1x.json (key given on each line).
+
+Amendment AM-19 (\cref{sec:prereg:am19}) repeats the audit of H1 for a second foundation model, LimiX-2 \citep{limix2026}, on the same 13 tables, probe rows and aggregation, as the single test of family F2; it was registered after the TabPFN-3.5 and TabICLv2 outcomes were known.
+The Hodges--Lehmann median violation pair rate is $0.352$ (exact 95\% interval $0.273$ to $0.420$), and all 13 tables exceed the $0.05$ anchor (\cref{fig:am16}). % src: h1x.json primary (est 0.35188, lo 0.27318, hi 0.42022, coverage 0.95215, m 13, n_above 13); H1X.md "Estimate first"
+The exact one-sided signed-rank $p$-value is $1.22\times10^{-4}$, the smallest value that 13 tables can give, the class word is SUPPORT, and no drop rule fires. % src: h1x.json primary.p 0.00012207 = primary.min_p; ladder.word SUPPORT; ladder.rules (none fired)
+Under a four-test Holm step, a descriptive reading only, H1x also rejects. % src: h1x.json holm_four (h1x_rejects true; sentence "H1x also rejects under four-test Holm")
+Two foundation models from different teams (TabPFN-3.5 and LimiX-2) violate documented directions, confirmatory for both; the result ranks neither and does not speak for foundation models in general. % src: h1x.json band_sentence (verbatim), plan s7.7 (no ranking, no claim for foundation models in general)
+Because H1x was registered after the earlier outcomes were known, its support was expected; it is confirmatory but not independent evidence of a new kind, and it adds breadth across one further model.
+All five class-D and all eight class-B tables exceed the anchor, and the class-B median is $0.348$; a class-D median was not computed for LimiX-2. % src (S41): h1x.json per_table (cls D: 1050, 1068, 1480, 1510, 44972; cls B: the other eight; above_anchor true on all 13) and strata_B est 0.34777; no D-only estimate exists in h1x.json
+
+The contrasts are estimation only.
+The level of violation is not distinguished from TabPFN-3.5 on these tables; LimiX-2 violates more than unconstrained LightGBM. % src: h1x.json contrast_sentence (verbatim)
+LimiX-2 minus TabPFN-3.5 is $-0.0007$ ($-0.0325$ to $0.0440$) and LimiX-2 minus unconstrained LightGBM is $0.250$ ($0.149$ to $0.350$), both over 13 tables. % src: h1x.json I1_A25_minus_A1 (est -0.00071, lo -0.03246, hi 0.04399) and I3_A25_minus_A3 (est 0.25013, lo 0.14946, hi 0.34967), m 13, coverage 0.95215
+Against the exploratory TabICLv2 audit, LimiX-2 is above the anchor on 13 tables and TabICLv2 on 12 of the 13 tables that both completed, and the difference in rate is $0.050$ ($0.005$ to $0.098$); this contrast is estimation only, rests on an exploratory audit and ranks no model. % src: h1x.json tabicl.counts (m 13, a_above 13, b_above 12, a_only 1, b_only 0) and tabicl.contrast (est 0.05017, lo 0.00516, hi 0.09750)
+The estimate holds at tolerances of $10^{-2}$ and $10^{-6}$ and leaving out any one table (Supplementary Section S18). % src: h1x.json descriptive.tolerance (tol_1e-2: est 0.32534; tol_1e-6: est 0.35420) and descriptive.leave_one_table_out (min loo_46950 and loo_1068 0.3409, max loo_44972 0.3663; H1X.md)
+Part of the preprocessing of LimiX-2 is fitted on the training rows together with the query chunk, so a prediction can depend on the chunk.
+The 0.01 chunk diagnostic passed on 19 of 39 units and the gross-failure test on all 39, and the effect of the dependence on the violation rate was not measured (Supplementary Section S18, with the per-table values). % src: h1x.json selfchecks (d0_diag_pass 19 of 39, d0_pass 39 of 39); H1X.md "Self-check numbers beside H1x" (max d0 0.06078, share 0.04911)
+
+\begin{figure}[t]
+\centering
+\IfFileExists{figures/am19_vpr.pdf}{\includegraphics[width=0.75\linewidth]{figures/am19_vpr.pdf}}{\fbox{figure pending}}
+\caption{Violation pair rate per table of TabPFN-3.5 (filled circles), LimiX-2 (filled diamonds; confirmatory, H1x), unconstrained LightGBM (filled triangles) and TabICLv2 (open squares; exploratory, AM-16 and AM-17), joined by table and ordered by the TabPFN-3.5 rate; the dashed line is the 0.05 anchor. TabPFN-3.5 and LimiX-2 are above the anchor on all 13 tables of H1 and H1x, LightGBM on 9 of the 13, and TabICLv2 on 13 of 14 tier-A tables. UCI-304 has a TabICLv2 value only; a dagger marks the four tables of the AM-17 rerun of TabICLv2. The models differ in architecture and ensemble size, so the figure ranks none; no intervals are drawn (per-table intervals of TabPFN-3.5 and LightGBM: Supplementary Figure~\ref{S-fig:h1pertable}).}\label{fig:am16}
+\end{figure} % src (AM-19, S41): values runs/C02-am19-analysis/h1x.json per_table (a25, a1, a13, a3 = LightGBM; a3 equals runs/C02-fig-h1-per-table/per_table.csv to 6 decimals; 9 of 13 above 0.05: results Section 6.3), generated by paper/c02_kbs/make_am19_figure.py (SOURCE: figures/am19_vpr.SOURCE.md); earlier version of the figure and caption: runs/C02-fig-am17/CAPTION.md (TabPFN-3.5 and TabICLv2 only)
+
+\subsection{Price, distillation and tier B are exploratory estimates}\label{sec:results:secondary}
+
+These exploratory quantities have no Holm slot, no verdict word and no quoted $p$-value (Supplementary Table S4).
+Grid projection of TabPFN-3.5 costs a median of $1.0\%$ in loss against the unrepaired model, with an interval from $-0.02\%$ to $+9.05\%$ over 11 tables, and the data do not support a price level in either direction. % src: runs/C02-am11-overlay/secondary.json E2 (0.0102 [-0.0002, 0.0905], m 11); STAT_SIGNOFF_S25.md section E item 6
+Prediction time is the second cost, timed on one batch of 128 test rows on a CPU and on a GPU, and the devices are never pooled. % src: runs/C02-am13-e4/run_meta.json; E4_TIMING.md header; STAT_SIGNOFF_AM13_S27.md section E item 6; GPU: STAT_SIGNOFF_AM14_S28.md section E item 1 (set-up); runs/C02-am14-e4-gpu/E4_TIMING_GPU.md header
+Grid isotonic projection (A2) takes $20.3$ to $21.5$ times the plain TabPFN-3.5 call on the CPU (three tables with a full chunk) and a median of $21.1$ times on the GPU (ten tables); prediction rule reshaping (A15a) takes $51.1$ to $52.3$ times on the CPU and a median of $51.4$ times on the GPU. The multiples are descriptive and not an estimate for other hardware (Supplementary Section S6). % src: runs/C02-am13-e4/e4_timing.json summary_strata; E4_TIMING.md (B>=128 rows, min-max); STAT_SIGNOFF_AM13_S27.md section E item 7; GPU: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E items 2, 5 and Exact sentences (Main); runs/C02-am14-e4-gpu/e4_timing_gpu.json summary_strata (medians 21.1, 21.1 and 51.4); limitation: STAT_SIGNOFF_AM14_S28.md section E Exact sentences (Limitation), AM13 section B.4, condition C6, section E item 12
+The foundation model therefore pays one order of magnitude or more in prediction time on both devices, which the loss price does not show (Supplementary Figure~\ref{S-fig:tradeoff}); the timing of conformal alignment, for which we claim no saving, is in Supplementary Section S6.
+
+
+\subsection{Exploratory post-freeze checks give a median decision-flip rate of 3.3 per cent and do not show a selection cost below 1 per cent}\label{sec:results:flips}\label{sec:results:rule} % S31 (PRP4-S31-writer): AM-15 parts A and B, merged S40 to hold the page limit (text of the two subsections: results.tex.bak_AM19). Part A: STAT_SIGNOFF_AM15A_S31.md section "Re-check after fix 4", source runs/C02-am15-flips/flips.json; part B: sentences S1-S5 of STAT_SIGNOFF_AM15B_S31.md, source runs/C02-am15-rule/analysis.json unless stated; rows in SOURCES.md section D.
+
+Amendment AM-15 (exploratory, post-freeze, no Holm slot; \cref{sec:prereg:am15}) has two parts, with definitions and per-table values in Supplementary Sections S11 and S17.
+Part A counts how often a violation changes a decision at a threshold that the training rows fix: at the training-prevalence or training-median threshold, a median of $3.3\%$ of probe rows (exact 95\% interval $1.6\%$ to $6.1\%$, over 13 tables) would receive a decision that moves the wrong way along a documented direction under unrepaired TabPFN-3.5; this is a count of changed decisions at an assumed threshold, not a measure of harm. % src: STAT_SIGNOFF_AM15A_S31.md Re-check after fix 4, sentence A-1; flips.json A1_intervals.dfr (est 0.03344, lo 0.01579, hi 0.06110, m 13)
+The rate is higher for TabPFN-3.5 than for LightGBM at this threshold and not resolved at the alternative one, most violations do not change a decision, and the aggregation was corrected after the first run (Supplementary Section S11); we do not claim that the learners are materially alike. % src: sentences A-2 and A-3 of STAT_SIGNOFF_AM15A_S31.md; numbers in sections/sup_moved_B.tex; as-run values in sup_moved_B.tex and supplement.tex Section S11; record AM-15 fix 4
+Part B concerns the validation-based choice between the two actions of \cref{sec:discussion:practice}, not the $0.05$ trigger: its Hodges--Lehmann per-table regret in log loss against the fixed per-table better action is $0.0078$ (95\% one-sided upper bound $0.0183$, 9 tables), and because the bound exceeds the 1\% threshold ($\log 1.01 = 0.00995$), a cost below 1\% is not shown. % src: sentence S1; analysis.json primary.est 0.007845, primary.hi 0.018301, primary.m 9, thresholds.1_percent 0.009950
+With the corrected anchor and all 11 tables the bound is above 2\%, and the exclusion of two tables favours the choice (Supplementary Section S11). % src: sentence S2 and S4; analysis.json thresholds.2_percent 0.019803; stat_check_s31.json overlay_anchor_sensitivity.regret (est 0.008101, hi 0.019953; values in sup_moved_B.tex); sign-off B check 3 (direction of the exclusion)
+
+\subsection{Checks that fail or stay open are reported as they stand}\label{sec:results:limits}
+
+The plan's agreement check between the 41-point and the 21-point probe grid fails its one-point criterion on the five tables without a missing value, with a mean absolute difference of $0.0307$ and a mean signed difference of $0.0157$. % src: runs/C02-am11-overlay/secondary.json (41-point agreement); STAT_SIGNOFF_S25.md section B finding B-2 (mean abs 0.0307, mean signed 0.0157, m 5; criterion 1 point failed)
+We report both grids and give no pooled rate; a simulation of a monotone truth gives only a descriptive floor for the estimator noise (Supplementary Section S7).
+Four sets of quantities (E6, the context-size curve E5, the ceteris-paribus probe E10 and the joint monotonicity check E1b, with the a2\_nest and A15a checks) were not rerun in AM-11 and keep the pre-correction neighbour set on tables 196, 982, 46929 and 46950. % src: STAT_SIGNOFF_S25.md condition C3; Record AM-11 addendum 6 (research/revamp/decisions/C02_POST_FREEZE_RECORD.md)
+We cite E6 only with this caveat and print no value of the others.
+An exploratory check after the freeze (AM-18) repeated H1 and H1c with 20 and 100 neighbours instead of 50: the H1 class stayed SUPPORT, the H1c class stayed DIFFERS, and the sizes were not identical (Supplementary Section S7). % src: runs/C02-am18-pg4-analysis/E1_NN.md and e1_nn.json; research/revamp/audits/AM18_PG4_NUMBERS_CHECK_S38.md; supplement.tex Section S7
+
+\subsection{An exploratory audit finds that TabICLv2 also exceeds the 0.05 anchor on 13 of 14 tables}\label{sec:results:am16} % S36 (PRP4-S36-writer): AM-16 extended by AM-17; sentences G-1 to G-5 and conditions C1-C7 of STAT_SIGNOFF_AM17_S35.md section 6; source runs/C02-am17/am17.json; per-table values in Supplementary Section S12 (make_am17_tables.py).
+
+Amendments AM-16 and AM-17 (exploratory, post-freeze, no Holm slot; \cref{sec:prereg:am16,sec:prereg:am17}) compute the violation pair rate of the second foundation model, TabICLv2, on the 14 tier-A tables with the aggregation of H1.
+TabPFN-3.5 and LimiX-2 are the confirmatory foundation models (\cref{sec:results:h1x}), and nothing here ranks any of the three models or speaks for foundation models in general.
+Exploratory: TabICLv2 also exceeds the $0.05$ anchor on 13 of 14 tier-A tables, so the violation is not specific to TabPFN-3.5. % src: am17.json estimands.G1 (k 13, n 14); STAT_SIGNOFF_AM17_S35.md section 6 G-1
+The Hodges-Lehmann median is $0.293$ (exact 95\% interval $0.211$ to $0.389$) and describes this convenience set of tables, not a population. % src: am17.json estimands.G1 (hl 0.29323, interval lo 0.21133, hi 0.38917)
+Exploratory: TabICLv2's rate is above TabPFN-3.5's on 3 and below it on 10 of the 13 tables with a signed TabPFN-3.5 value (\cref{fig:am16}). We make no claim of a difference in either direction, because TabICLv2 ran with 8 estimators against 2 for TabPFN-3.5 and the architectures differ. % src: am17.json estimands.G2 (above 3, below 10, n2 13); STAT_SIGNOFF_AM17_S35.md C2, C3
+TabICLv2 is below the anchor on one table (44972, $0.016$). % src: am17.json per_table.A13.44972 (0.01595)
+
+
+Per-table values, the residual rates after repair, the repair prices and the four values rerun with the corrected neighbour set are in Supplementary Sections S12 and S17. % src: am17.json estimands.G3 (pava median 0.0, 4 of 4; sort median 0.0, 4 of 4; a15 median 0.42220, 0 of 4), G5.corrected, G5.pre_correction_superseded, G5.crossings []; C4, C7; values in sup_moved_B.tex

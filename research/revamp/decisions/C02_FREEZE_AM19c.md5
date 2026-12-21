@@ -1,0 +1,5 @@
+# C02 freeze amendment AM19c (2026-12-18 23:41 IST, PRP4-S40): AM-19c: torch.cuda.init() before the triton stub (build-time defect), tests 74, review PASS; the two void build attempts of 982 s1 (tracebacks only) set aside, A4/A1 interpretation recorded; before any unit [adds to hash control: analysis/revamp/main/am19_limix.py, analysis/revamp/main/tests/test_am19.py, research/revamp/audits/GATE_AM19C_BUILD_S40.md]
+# Lists only the files AM19c changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+42de637c4485c03a1d946b57ab45dceb  analysis/revamp/main/am19_limix.py
+4e573ab52d6a3f71a1d54f0fe4c1b244  analysis/revamp/main/tests/test_am19.py
+a1f5d5519fb50e066b64606540f0d541  research/revamp/audits/GATE_AM19C_BUILD_S40.md

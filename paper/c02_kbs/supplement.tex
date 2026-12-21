@@ -1,0 +1,736 @@
+% supplement.tex: supplementary material for the C02 manuscript (S28e, PRP4-S28-writer-e, D0044 item d). Compiles on its own; shares macros.tex and refs_c02.bib. Every moved number keeps its src comment; sources are the signed audits named in each comment.
+\documentclass[preprint,12pt,times,number,sort&compress]{elsarticle}
+\input{macros.tex}
+\journal{Knowledge-Based Systems}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\begin{document}
+\begin{frontmatter}
+\title{Supplementary material for: Domain-knowledge consistency of tabular learners: a pre-registered audit of documented feature directions and post-hoc monotone repairs}
+\author{Shlok Kumar Goenka}
+\author{Ganesh Khekare}
+\affiliation{organization={School of Computer Science and Engineering, Vellore Institute of Technology},
+  city={Vellore}, country={India}}
+\begin{abstract}
+This file holds the detail that the main text summarises: the post-freeze records, the reproducibility detail, the data cards, the estimator definitions, the sensitivity detail, the prediction-time detail, the dropped tables and failed checks, the distillation and tier-B estimates, the decision-flip and selection-check detail, the per-table values of the exploratory TabICLv2 audit, the record of the C-3 sign validation, and the design, run record, self-checks and per-table values of the second confirmatory foundation model, LimiX-2 (Section S18). Section and table numbers carry the prefix S.
+\end{abstract}
+\end{frontmatter}
+
+\section{Post-freeze records}\label{sec:supp:records}
+The 20 records are of seven kinds. The verification script covers 65 files in 15 hash lists after AM-14 and 74 files after AM-15 and its two code fixes, with no mismatch (77 files in 21 hash lists after AM-16 and 80 files in 22 hash lists after AM-17, 85 files in 23 hash lists after AM-18 and 104 files in 28 hash lists after AM-19 and its four later steps; the script also checks the 393 files of the C-3 stage-A list, 495 files in 29 lists in all, as in the main text). % src: S40 2026-12-21: python -I tools/freeze_c02.py --verify, 495 files, 0 mismatch(es), 29 lists; 104 = union of paths in the 28 lists other than C3a (see prereg.tex); earlier S38 2026-12-18: 476 files, 0 mismatch(es); 85 = union of paths in the 23 lists other than C3a, see prereg.tex; earlier S36: 80 files, 0 mismatch(es)
+Eight are code, environment or file-control changes needed to run the plan as written.
+One (AM-03) enables two arms after an approval, and one (DV-TB2) excludes two tier-B tables.
+Four (AM-10, AM-12, AM-13 and AM-14) add or extend read-only reporting or timing scripts that read finished runs or time repairs, carry no Holm slot and yield no confirmatory quantity. % src: 8 + AM-03 + DV-TB2 + 4 + AM-11 + AM-15 + AM-16 + AM-17 + AM-18 + AM-19 = 20 (C02_POST_FREEZE_RECORD.md; AM-14 block: GPU option of run_e4_timing.py, before results: yes)
+Four (AM-15, AM-16, AM-17 and AM-18) add exploratory analyses (Section~\ref{sec:supp:am15} and Section~\ref{sec:supp:am16}), and one (AM-11) corrects inputs to confirmatory quantities.
+One (AM-19) adds a second confirmatory test, H1x for LimiX-2, in a family of its own (Section~\ref{sec:supp:am19}); its later steps AM-19b to AM-19e are rows of Table~\ref{tab:prereg}.
+Four records (AM-05 to AM-08) concern the run-time integrity check that stops a unit when a repaired curve disagrees with its independent re-computation.
+The check produces no endpoint.
+The check fired on batch-size noise of the GPU model, which is about $10^{-4}$ of the output range, and on one real defect: a misplaced own value in a reference array that only the check uses.
+The amendments let the check admit noise that it measures itself, within a ceiling of one per cent of the base curve's range, and the ceiling keeps the check from passing every error.
+The four units that had completed before AM-05 are unchanged, because their deployed values do not come from the code path that was changed.
+
+% layout only (PRP4-S25, 2026-12-03): longtable so the table can break across pages; \path lets file names break; wording unchanged
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.07\linewidth}>{\raggedright\arraybackslash}p{0.10\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}}
+\caption{Post-freeze records. All times are IST. ``Before'' states whether the change preceded any result of the quantity that it touches, with the evidence. For every record except AM-11 the confirmatory quantity changed is none. AM-11 corrects inputs to confirmatory quantities and is reported beside the frozen record, never in place of it. AM-14 and AM-13 are listed in the order of their record, and the AM-15 rows are its freeze and the two code fixes, the two operational notes and the deviation row on the reproduction anchor, the AM-16 rows are its freeze, its pre-run fix and its post-result fix 2, the AM-17 rows are its freeze and its operational notes, and the AM-19 rows are its freeze and its four later steps. Gate files are under \texttt{research/revamp/}.}\label{tab:prereg}\\
+\toprule
+Id & Date & Trigger & Before any result of the affected quantity & Gate file \\
+\midrule
+\endfirsthead
+\toprule
+Id & Date & Trigger & Before any result of the affected quantity & Gate file \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+AM-01 & 2026-11-19 & Frozen loader could not read three tier-A tables with annotated sign text, UCI-304 (not on OpenML) and four tier-B tables with string columns & Yes. No held-out unit had run; the first run record is dated 17:35, after the 17:14 code change & \path{reports/GATE_DATA_S17.md} \\
+AM-02 & 2026-11-19 & Gate findings F-D1 and F-D2: put the table metadata and its tests under hash control & Yes. Same evidence as AM-01 & \path{reports/GATE_DATA_S17.md} \\
+AM-03 & 2026-11-19 & Owner approval to run the calibrated lattice (A11b, tables up to 20 features) and calibrated linear (A11e, exploratory) arms & Yes. Neither arm had run on a held-out table; only synthetic tests and timing runs existed & \path{reports/GATE_AM03_S18.md}, \path{audits/GATE_AM03_RECHECK_S20.md} \\
+AM-04 & 2026-11-20 & The free-RAM floor was applied for the whole unit and not at launch, as the plan states; one unit was refused 34 times & Yes. No tfm\_grid result existed for the refused unit; the earlier jitter units were lighter and passed & \path{audits/GATE_AM04_S20.md} \\
+AM-05 & 2026-11-20 & Run-time check fired on every seed-0 TabPFN-3.5 unit: (a) a NaN defect in an array used only by the check; (b) batch-size noise of the model & Yes for the check, which yields no endpoint. Four completed units stand unchanged & \path{audits/GATE_AM05_S20.md} \\
+AM-06 & 2026-11-20 & Gate fixes: log the measured noise, cap it at 1\% of the base curve's range & Yes. Same evidence as AM-05 & \path{audits/GATE_AM05_S20.md} \\
+AM-07 & 2026-11-20 & One unit stopped on a deterministic $9.5\times10^{-5}$; the noise must also be measured across batch positions & Yes. Completed units stand & \path{audits/GATE_AM05_S20.md} \\
+AM-08 & 2026-11-20 & One unit stopped on a single pair that dipped by measured noise at the exact-zero condition & Yes. Completed units stand & \path{audits/GATE_AM05_S20.md} \\
+AM-09 & 2026-11-24 & The simulation (E7, exploratory) used the CPU memory class on the GPU and stopped after 40 s & Yes. No simulation row was written & \path{audits/GATE_AM09_S20.md} \\
+AM-11 & 2026-12-01 & Independent verification found that the neighbour search had no handling of missing values: on tables with a missing value in another numeric column, every probe row received the same 50 training rows; the linear (A10) and kNN (A19) arms had no median imputation that the plan lists; the plan's E1 sensitivities (i) and (ii) had not been run; \path{table_vpr} averaged every seed present and not the requested seeds & No. The defect was found after the frozen results (\path{audits/VERIFY_KNN_NAN_S21.md}). Owner option C (OI-036, D0025): the frozen result stays the record, the corrected units are rerun, and the corrected result is reported beside it (the Results section of the main text, the confirmatory table of the main text) & \path{audits/GATE_AM11_APPLY_S24.md} \\
+AM-10 & 2026-12-03 & Secondary and exploratory quantities were computed inside the main analysis script; a separate labelled script, \path{analyze_secondary.py}, computes them, with the E7 simulation summary & Not applicable to an endpoint. The script reads finished runs, carries no verdict word and yields no confirmatory quantity; it was applied to the frozen run and to the AM-11 overlay run, and the frozen outputs stayed unchanged & \path{design/AM10_PROPOSAL.md}, \path{audits/REVIEW_AM10_STAGED_S25.md}, \path{audits/GATE_AM10_APPLY_S25.md} \\
+AM-12 & 2026-12-03 & The reading rule of AM-11 (the H1 verdict must hold under the plan's E1 sensitivities (i) and (ii), and H1c against LightGBM likewise) had no script; a read-only report, \path{report_e1_sens.py}, computes both sensitivities for H1 and H1c, with the primary on each sensitivity's own table set & No for the quantity: the sensitivity units had finished under AM-11 before the script existed. The script imports the frozen statistics, applies no Holm correction, changes no confirmatory quantity and chooses no H1c word; the owner's wording rule for H1c (D0035) was fixed after the dry run of the report had been seen & \path{audits/GATE_AM12_STAGED_S25.md}, \path{audits/GATE_AM12_APPLY_S25.md} \\
+AM-13 & 2026-12-04 & The plan's E4 (predict-time multiple of each repair) and the logit-scale part of its E1 sensitivity (iii) had no script and no output (owner decision D0036); two read-only scripts, \path{report_e1_logit.py} and \path{run_e4_timing.py}, produce them, E4 on the central processing unit and for the seven tier-A tables that fit the free memory & Yes for E4, which had never been run; no for the logit sensitivity of H1 and H1c, whose probability-scale results existed. The scripts read finished runs, apply no Holm correction, change no confirmatory quantity and choose no H1c word; the statistician's reading rules were fixed after the dry run had been seen, and the dry runs are not cited & \path{audits/GATE_AM13_STAGED_S27.md}, \path{audits/GATE_AM13_STAGED_RECHECK_S27.md}, \path{audits/GATE_AM13_APPLY_S27.md} \\ % src: research/revamp/decisions/C02_POST_FREEZE_RECORD.md Record AM-13 block and addendum 1; decision D0039; research/revamp/audits/STAT_SIGNOFF_AM13_S27.md section E item 12
+AM-14 & 2026-12-04 & The study ran its foundation-model arms on the GPU, and the E4 timing script had only a CPU path (AM-13); the script \path{run_e4_timing.py} gains a \path{--device cuda} option to time the four foundation-model repair arms on the GPU, with the CPU path unchanged & Yes. No GPU timing existed at the time of the change; the AM-13 CPU outputs are untouched (hashes recorded before the GPU run), and the GPU stratum is never pooled with the CPU timings & \path{audits/GATE_AM14_STAGED_S28.md}, \path{audits/GATE_AM14_APPLY_S28} \\ % src: research/revamp/decisions/C02_POST_FREEZE_RECORD.md AM-14 block (line 444 onward: files, gates, before results: yes, 65 files 0 mismatch); research/revamp/audits/GATE_AM14_APPLY_S28.md (PASS)
+AM-15 & 2026-12-08 & Two exploratory analyses after the main results: part A counts the wrong-way decision flips of documented violations on the stored probe curves, and part B is a cross-validated selection check of the choice between the repaired foundation model and the best native tree & Yes: frozen before any AM-15 quantity existed (hash lists AM15, AM15F3, AM15F4; 74 files, 0 mismatches in all). Exploratory, no confirmatory quantity changed, cannot change H1, H1c or H2b & \path{audits/GATE_AM15_STAGED_S31.md}, \path{audits/STAT_SIGNOFF_AM15A_S31.md}, \path{audits/STAT_SIGNOFF_AM15B_S31.md} \\
+AM-15 fix 3 & 2026-12-08 & A guard on the inner-fit rows compared arrays for equality and crashed on missing values (table 46929); replaced by a guard safe for missing values & Yes. No unit of the table had been written; no quantity changed & \path{C02_FREEZE_AM15F3.md5}, record AM-15 fix 3 \\
+AM-15 fix 4 & 2026-12-08 & The first run of part A aggregated features without the frozen rule for undefined rates and dropped two tables (m = 11 instead of 13); the aggregation was amended to the frozen rule and the analysis rerun & No. Post-result deviation, disclosed in the Results with the as-run values beside the rerun; the plan text decided it & \path{C02_FREEZE_AM15F4.md5}, \path{audits/STAT_SIGNOFF_AM15A_S31.md} \\
+AM-15 notes 1 and 2 & 2026-12-09 & Part B, GPU pass: two stops at the memory guard because the runner had not set the frozen GPU memory class (note 1), and two stops of table 46932 at the free-memory floor (note 2); both relaunched with the frozen settings & Yes for note 1 (no foundation-model loss computed); note 2 is a resumable stop under the frozen convention and depended on no result & record AM-15 part B operational notes 1 and 2; \path{audits/STAT_SIGNOFF_AM15B_S31.md} \\
+AM-15 anchor row & 2026-12-09 & The plan anchored the reproduction check on the frozen main rows and put mismatches down to GPU nondeterminism; for tables 982 and 46929 the cause is the AM-11 correction & After the plan-literal result existed. No number changed and no rerun; the corrected-anchor result is reported beside the primary & record AM-15 deviation row; \path{audits/STAT_SIGNOFF_AM15B_S31.md} \\
+AM-16 & 2026-12-09 & An exploratory audit of TabICLv2 (arm A13) from stored rows: per-table violation pair rate on 10 tier-A tables with the H1 aggregation, a paired sign count against TabPFN-3.5, and the residual rate and loss change of the repaired arms on the four single-feature tables; four tier-A tables are excluded because their A13 rows were not rerun after AM-11 & Partly. Frozen before any AM-16 quantity was computed (hash list AM16), but the A13 rows, a context-size median of the secondary results and an unaudited read-out of the rows were seen before the plan; the table set, estimands and readings were fixed after that read-out. Exploratory, no confirmatory quantity changed & \path{audits/GATE_AM16_FREEZE_S32.md}, \path{audits/STAT_SIGNOFF_AM16_S32.md} \\
+AM-16 pre-run fix 1 & 2026-12-09 & The freeze audit failed: the self-check (a) compared two identical computations instead of the signed per-table H1 file, two tests were vacuous, and the table count of the paired comparison and the price definition were unstated; all were corrected and the plan re-frozen & Yes. No AM-16 quantity existed; the first plan is kept & \path{C02_FREEZE_AM16R1.md5}, \path{audits/GATE_AM16_FREEZE_S32.md} \\
+AM-16 fix 2 & 2026-12-09 & The first run marked table 42192 not evaluable under a cell rule of the script that was stricter than the rule of H1 and of the plan (one missing feature-seed cell); the evaluable set is decided by the H1 rule and the analysis was rerun & No. Post-result deviation, found by the statistician after the values were seen and disclosed with the as-run values beside the rerun; the plan text decided it & \path{C02_FREEZE_AM16F2.md5}, \path{audits/STAT_SIGNOFF_AM16_S32.md} \\
+AM-17 & 2026-12-09 & An exploratory extension of the TabICLv2 audit to 14 tier-A tables: owner-approved GPU rerun of arm A13 on 196, 982, 46929 and 46950 with the corrected neighbour set, and the AM-16 estimands on the 14 tables & Partly. Frozen before any AM-17 unit ran (hash list AM17, 3 files); 10 of the 14 per-table values were known from AM-16, the pre-correction rows of the four tables had entered earlier aggregate read-outs and the reading bands were not blind (disclosures (i) to (vi), Section~\ref{sec:supp:am16}). Exploratory and descriptive, no confirmatory quantity changed & \path{audits/STAT_PLAN_AM17_S35.md}, \path{audits/STAT_SIGNOFF_AM17_S35.md}, \path{C02_FREEZE_AM17.md5} \\
+AM-17 notes 1 and 2 & 2026-12-09 & Environment drift was fixed by a new environment, \texttt{.venv-am17}, built from the locked requirements with no differences (owner item OI-040); table 982 seed 0 ran before the timing unit 982 seed 1, because the runner has no seed selector & Yes. No AM-17 quantity had been computed; the order deviation is procedural and disclosed & \path{decisions/C02_POST_FREEZE_RECORD.md} (block AM-17) \\
+AM-18 & 2026-12-17 & An exploratory sensitivity of H1 and H1c to the neighbour count: arms A1 (TabPFN-3.5, GPU) and A3 (LightGBM, CPU) were rerun with 20 and 100 neighbours instead of 50 on the 13 tier-A tables, seeds 0 to 2 (owner-approved GPU run) & Partly. Frozen before any AM-18 unit ran (hash list AM18, 5 files); the bands were fixed by a statistician and a gate audit before the run; one of the 39 table-seed cells (table 982, seed 0, k = 20) had been printed in a feasibility timing before the bands were written, and the cell is rerun on the GPU in the run; the registered quantities and their verdicts are unchanged, the classes were reproduced and the sizes were not identical, and the check carries no Holm slot and its class reading omits the Holm step and the E6 gate & \path{audits/AM18_BANDS_STAT_SIGNOFF_S38.md}, \path{audits/AM18_BANDS_GATE_AUDIT_S38.md}, \path{audits/GATE_AM18_STAGED_S38.md}, \path{audits/AM18_PG4_NUMBERS_CHECK_S38.md} \\
+AM-19 & 2026-12-18 & A second confirmatory foundation model: LimiX-2 (arm A25) on the 13 tier-A tables of H1, seeds 0 to 2 (39 units), as hypothesis H1x in its own family F2 at $\alpha=0.05$, with estimation-only contrasts against TabPFN-3.5, unconstrained LightGBM and TabICLv2; owner-approved GPU run & Yes for every LimiX-2 quantity: none existed (hash list AM19, 15 files; two independent reviews of the bands preceded the freeze); the choice of the model followed the TabPFN-3.5 and TabICLv2 outcomes, which is disclosed (Section~\ref{sec:supp:am19}). It adds a confirmatory test and changes no quantity of the main family & \path{design/AM19_SECOND_MODEL_PROPOSAL.md}, \path{audits/AM19_BANDS_STAT_SIGNOFF_S40.md}, \path{audits/AM19_BANDS_GATE_AUDIT_S40.md}, \path{C02_FREEZE_AM19.md5} \\
+AM-19b to AM-19e & 2026-12-18 to 2026-12-20 & Guard and build changes: the release guard of the GPU slot (b), a defect of the model-building code in which an import stub of the Triton package broke CUDA initialisation (c), and the cap on the hard-stop date, raised twice (d and e); the GPU-hour budget setting was raised from 32 to 48 hours by the owner and then to 60 hours by the controller under the owner's delegation, an operating parameter and not a frozen file & b and c before any unit completed; d and e while the run was under way, with the completed units unaffected. No band, statistic, threshold, unit, seed or class-word rule changed & \path{audits/GATE_AM19B_GUARD_S40.md}, \path{audits/GATE_AM19C_BUILD_S40.md}, \path{audits/GATE_AM19D_CAP_S40.md}, \path{audits/GATE_AM19E_CAP_S40.md}, \path{C02_FREEZE_AM19b.md5} to \path{C02_FREEZE_AM19e.md5} \\
+DV-TB2 & 2026-11-21 & Tier-B tables 44 and 44992 name feature families and no column, so no sign resolves; owner decision to exclude both & Yes. Neither table has a result, only error files; tier B is not confirmatory & none (owner decision; \path{reports/DEVIATIONS_POST_C02.md}) \\
+\end{longtable}}
+
+\subsection{What the deviations leave open}\label{sec:prereg:open}
+
+Five points are stated here so that a reader can judge their weight.
+First, one registered arm family did not complete on one table: the TabPFN-3.5 units of UCI-304 exceeded the host-memory cap that the plan fixed for all arms of that class, and the cap was not raised.
+The missing-arm rule of the Statistics subsection of the main text governs the consequence.
+Second, the amendments that touch the run-time check were prompted by observations of the run, and the gate audits record that none altered a stored endpoint.
+Third, a deviation that excludes two tier-B tables removes material that could never enter a confirmatory test, and the choice of columns for them was refused as a post-hoc degree of freedom.
+A fourth point concerns AM-11, which is the one record that touches confirmatory inputs, and the paper treats it as a strength of the audit.
+An independent verification found that the neighbour search gave every probe row the same training rows on tables with a missing value in another numeric column; a gated amendment fixed it, the affected units were rerun, and the two grid sensitivities that the plan registered but the code had never run were executed.
+Both the frozen and the corrected results are reported.
+Two limits remain.
+The arms EBM, pyGAM, RealMLP, A11a and A11c keep the imputation gap that the plan's imputation rule covers; this is disclosed and the arms were not rerun (OI-037, D0026).
+The neighbour distance is the squared standardised Euclidean distance of the numeric columns plus a 0/1 count of categorical mismatches, not the Gower distance named in the plan text (\texttt{audits/VERIFY\_KNN\_NAN\_S21.md}, Section~1).
+A fifth point concerns the wording of H1c.
+The plan words H1 under a sensitivity with a qualifier and no drop, and it is silent on H1c.
+The owner ruled that H1c follows the H1 template (decision D0035), and the ruling was made after the dry run of the AM-12 report had been seen.
+The report prints the class, estimate, interval and number of tables under each sensitivity beside the word, so that a stricter reading can be applied to the same numbers (the H1c results of the main text).
+
+\section{Reproducibility detail}\label{sec:supp:repro}
+
+\paragraph{Numerical jitter.}
+The 99th percentile of numerical jitter was at most $1.4\times10^{-6}$ on the CPU and $9.7\times10^{-5}$ on the GPU, both below one tenth of the tolerance of $10^{-3}$ of the output range; values of $10^{-6}$ and $10^{-2}$ are reported as tolerance sensitivities.
+
+\paragraph{Environment.}
+The confirmatory units ran in one locked environment, with Python 3.14.3, PyTorch 2.11.0 (CUDA 13.0), TabPFN 10.0.0, TabICL 2.2.0, LightGBM 4.7.0, XGBoost 3.4.1, CatBoost 1.2.10, NumPy 2.4.2 and scikit-learn 1.8.0.
+The lock file lists every installed package and version, and the checkpoint files of TabPFN-3.5 and of the TabICLv2 regressor and classifier are pinned by SHA-256.
+The calibrated-lattice arms ran in a second environment with Python 3.12, PyTorch 2.5.1 (CPU) and pytorch-lattice 0.2.0, because that package has no wheel for the main interpreter; its freeze file is part of the archive.
+The hardware was a 24-core CPU and one laptop GPU with 12 GB of memory; boosted-tree arms used 8 threads.
+
+\paragraph{Run logs.}
+Every unit has a result file, a log line and a record of its memory limits.
+A unit that exceeds its memory cap is recorded as such and is not retried.
+The run-time check writes the measured noise of the model for each checked arm, fold and feature, so every allowance used by amendments AM-05 to AM-08 can be read from the logs.
+
+\paragraph{Numerical nondeterminism.}
+Foundation-model outputs on the GPU depend on the batch size and on the position of a row inside a batch, at about $10^{-4}$ of the output range.
+The effect is the same order as the jitter floor, below the audit tolerance of $10^{-3}$, and it is the reason for amendments AM-05 to AM-08.
+Two reruns of a unit on the same device and the same batch layout agree to within the measured jitter floor; reruns on a different device or batch layout can differ at that scale and can flip a pair that lies within the tolerance band.
+The jitter floor, measured per table on the frozen device, is reported beside each audit, and the tolerance sensitivities of the Design of the audit subsection of the main text bound the effect on every headline number.
+The study fixes one device for all foundation-model arms, so no confirmatory table mixes devices.
+
+\section{Data cards}\label{sec:supp:data}
+
+\paragraph{Licence labels.}
+Of the 31 tables, 15 carry the OpenML licence label ``Public'', 11 CC BY 4.0, three CC0 or public domain and one CC BY, and BlogFeedback is CC BY 4.0 on the UCI page; the label ``Public'' is an uploader label on classic benchmark data and not a licence text.
+
+\paragraph{Selection rules.}
+First, a table enters only if its OpenML identifier is even; the odd identifiers were reserved for development, and the development tables are never reused.
+Second, a table is dropped if another identifier of the same source is a development table.
+Third, exact duplicate rows are removed and each split seed draws at most 3\,000 rows.
+Two tables, credit-card default (46919) and Give Me Some Credit (46929), have odd or non-final identifiers and entered by a ruling made before the freeze that lifted the parity rule for them.
+Because of this exception, both are removed in pre-registered sensitivity analyses (the Statistics subsection of the main text).
+
+\paragraph{Tier B.}
+\begingroup\emergencystretch=5em\relax Tier B comprises sick (38), abalone (44956), energy\_\allowbreak efficiency (44960), forest\_\allowbreak fires (44962), QSAR\_\allowbreak fish\_\allowbreak toxicity (44970), video\_\allowbreak transcoding (44974), cps88wages (44984), brazilian\_\allowbreak houses (44990), cars (44994), fifa (45012), customer\_\allowbreak satisfaction\_\allowbreak in\_\allowbreak airline (46920), Diabetes130US (46922), Marketing\_\allowbreak Campaign (46940), seismic-bumps (46956) and taiwanese\_\allowbreak bankruptcy\_\allowbreak prediction (46962).\par\endgroup
+
+\paragraph{Positive classes and missing values.}
+Where a classification table needs a positive class, we fixed it from the class labels, the OpenML or UCI description and the orientation of the sign file, and never from data.
+Three codings rest on documentation by convention and not on an explicit statement: ilpd (liver patient is class 1), pc3 (defective is class TRUE) and heart-c (class N denotes heart disease, because OpenML relabels the majority class P).
+Missing values are handled natively by the foundation models and the boosted trees and by median imputation fitted on training folds for the other arms.
+
+\paragraph{Column matching.}
+A sign-file feature is matched to a column by three mechanical rules written before any model saw a held-out row: the same name, the text before the first parenthesis, or an explicit mapping taken from the table description.
+A group item that names no single column, such as the word-frequency family of spambase, is not constrained.
+Each table constrains at most four features, taken in the order of the sign file and never chosen from data.
+HELOC lists 23 directions and so constrains four.
+
+\paragraph{Table-level risks.}
+Seven tables were first downloaded for an earlier, separate study of a different question.
+A search of every development, pilot and tuning record of this study found no use of them.
+Three tier-B tables contain candidate target-leakage columns: a sibling target in energy\_efficiency, cost components in brazilian\_houses and a co-measured time in video\_transcoding.
+They are used as published and their results carry a footnote.
+The leakage affects accuracy and not the violation endpoints directly, and it is descriptive in any case.
+
+\section{Estimators and design detail}\label{sec:supp:est}
+
+\paragraph{Repairs.}
+Grid isotonic projection fits an isotonic regression along a 21-point grid for each row and constrained feature and reads the fitted value at the row's own value.
+Rearrangement sorts the grid outputs.
+Prediction rule reshaping fits an isotonic regression along 50 randomly drawn training values of the feature plus the row's own value, and treats several constrained features jointly by the published exact algorithm.
+Conformal alignment wraps the base prediction in a band whose width is calibrated so that a property tester rejects at the rate $\alpha\in\{0.05,0.01\}$; it is tolerance-based and is ranked in its own column, never against zero-violation repairs.
+For one constrained feature, reshaping and grid projection differ only in the reference points, and the contrasts between them are computed on tables with two or more constrained features.
+
+\paragraph{Search budget and distillation factorial.}
+Every trained family receives the same search budget, $K=16$ configurations per outer fold: the library defaults, the defaults under early stopping and 14 scrambled-Sobol draws from a hand-written search space.
+Raw-label boosted-tree arms are selected by inner 5-fold cross-validation on the outer-training rows, with early stopping on an inner tenth that is never scored.
+The distillation cells and their raw-label references use one fixed 80/20 hold-out of the real rows, so the factorial cells share a single protocol.
+The foundation models receive no tuning, which is conservative against them in the system-level contrast of the main text.
+
+The distillation factorial crosses the label source with the constraint.
+Teacher labels are out-of-fold: real rows receive labels from teachers whose context is four fifths of the training rows, and augmentation rows drawn in-support by the same neighbour-conditional generator that draws the probes receive the mean of the five fold teachers.
+A teacher therefore never scores a row in its own context, and the hold-out rows of the student search never reach the student through a teacher.
+
+\paragraph{Estimation-only quantities.}
+\paragraph{Estimation-only quantities.}
+The distillation interaction compares the constraint price on teacher labels with the price on raw labels,
+\begin{equation}
+ I=\left[\log L(\mathrm{A22})-\log L(\mathrm{A21})\right]-\left[\log L(\mathrm{R1})-\log L(\mathrm{R0})\right].
+ \label{eq:hdi}
+\end{equation}
+It is a difference of constraint prices and not a distillation gain.
+Because it was visible on only one of three development tables, the pre-set rule moved it out of the confirmatory family before the freeze; it is reported with an exact interval and per-table values, and its support word reads ``estimate favours''.
+Two further estimates are reported in the same way: the foundation-model specificity $S=\log L(\mathrm{A22})-\log L(\mathrm{A24})$, and $D_1=\log L(\mathrm{A22})-\log L(\mathrm{A2})$, the student against the repaired foundation model.
+
+\paragraph{Adverse imputations of dropped tables.}
+Whenever a table is dropped, an adverse imputation joins the concordance set.
+A dropped H1 table receives $\mathrm{VPR}=0$, and a dropped H2b table receives $d^{\mathrm{L}}=\max\{+0.01,\ \text{the largest completed } d^{\mathrm{L}}\}$.
+A dropped H1c table receives a difference of the opposite sign to the primary median and of the largest observed magnitude.
+
+The concordance set holds the analyses that drop 46929, 46919 or UCI-304, that use a tolerance of $10^{-2}$ (H1 and H1c), and that use the minimum over A4 and A6 only (H2b); a member is discordant when its estimate lies on the other side of the threshold or outside the primary interval. % src: sections/methods.tex (frozen plan, STAT_SIGNOFF_S25.md section A)
+
+\section{E1 and logit-scale sensitivity detail}\label{sec:supp:e1}
+
+The two E1 sensitivities that the plan registered, the unclipped marginal-quantile grid (i) and the density rule (ii), leave the class unchanged.
+Under (i) the median is $0.2360$ ($0.1603$ to $0.3173$) on 12 tables, and under (ii) it is $0.3265$ ($0.2458$ to $0.4034$) on 13. % src: runs/C02-am11-e1sens/e1_sens.json and E1_SENS.md (H1 i_marginal_grid, ii_density); STAT_SIGNOFF_S25.md section E item 7
+The class holds under both, and the verdict word of H1 carries no grid qualifier.
+Two things belong beside this.
+The estimate under (i) is $0.108$ below the primary computed on the same 12 tables ($0.3436$, interval $0.2716$ to $0.4260$), so the class holds and the size does not. % src: runs/C02-am11-e1sens/E1_SENS.md (primary matched 0.3436 [0.2716, 0.4260]); difference 0.108 from STAT_SIGNOFF_S25.md section C
+The sensitivity verdict also carries no E6 gate and no other ladder drop.
+UCI-304 and 46919 leave (i) for reasons of missing units and not of the grid.
+The plan also registered a logit-scale version of the classification sensitivity (iii).
+H1 holds under the logit scale: the median is $0.3408$ ($0.2747$ to $0.4023$) on 13 tables, all 13 above $0.05$, beside $0.3420$ ($0.2718$ to $0.4127$) on the probability scale. % src: runs/C02-am13-logit/e1_logit.json (overlay, sensitivity/H1/est); E1_LOGIT.md; STAT_SIGNOFF_AM13_S27.md section A.3 and E item 1
+H1c keeps its class under the logit scale: the difference is $0.2300$ ($0.1403$ to $0.3104$) on 13 tables, beside $0.2348$ ($0.1403$ to $0.3221$) on the probability scale, and it keeps the grid-dependent qualifier given above. % src: runs/C02-am13-logit/e1_logit.json (overlay, sensitivity/H1c/est); STAT_SIGNOFF_AM13_S27.md section A.3 and E item 2
+The frozen analysis gives $0.3176$ ($0.2495$ to $0.3979$) and $0.2012$ ($0.1001$ to $0.2946$) with the same classes. % src: runs/C02-am13-logit/e1_logit.json (frozen); STAT_SIGNOFF_AM13_S27.md section E item 3
+This is a robustness check without a Holm slot, computed with the interval-and-count rule and without the E6 gate or a ladder drop. % src: STAT_SIGNOFF_AM13_S27.md section A.3 caveat
+Probabilities are clipped to $[10^{-4},1-10^{-4}]$ before the logit, as the plan does for log loss (our reading of the plan); the clip acts on 3 of the 11 classification tables, on the unrepaired TabPFN-3.5 curves only (1510: $6.96\%$ of curve points, 1590: $0.23\%$, 46950: $17.23\%$); the class does not change, and the median moves by $0.0012$ for H1 and $0.0048$ for H1c. % src: runs/C02-am13-logit/E1_LOGIT.md l.40-65 and e1_logit.json n_clipped, share_clipped; STAT_SIGNOFF_AM13_S27.md section A.4 (median moves -0.0012 and -0.0048) and E item 4
+The reading rules for this check were fixed after a dry run had been seen.
+Table 46919 has no auditable pair on seeds 0 and 1, because the admissible-pair rule excludes every probe row, and UCI-304 exceeded the memory cap. % src: STAT_SIGNOFF_S25.md section C reading caveat; section E item 5 (seeds 0 and 1)
+
+\paragraph{Ensemble-size gate (E6).}
+The ensemble-size gate (E6) repeats the audit at the default ensemble size and returns a median of $0.3041$. % src: runs/C02-am11-overlay/ANALYSIS.md (default-ensemble median); STAT_SIGNOFF_S25.md section E item 4
+The gate carries a caveat.
+The E6 units were not rerun in AM-11, so tables 196, 982 and 46929 still use the pre-correction neighbour set, and 46950 has no E6 run. % src: runs/C02-am10-apply and STAT_SIGNOFF_S25.md section A (E6 bound), condition C3
+Of the 13 tables, 12 ran, 46950 is counted as not above the anchor, and 11 of 13 are above 0.05. % src: runs/C02-am11-overlay/analysis.json hypotheses/H1/e6 (n_above 11, m 13); STAT_SIGNOFF_S25.md section D F-6
+Support needs 8 tables. % src: STAT_SIGNOFF_S25.md section A (needed count at m = 13)
+If those three tables had scored zero, the gate would still count 8 of 13 above the anchor with a median of $0.233$, so the gate cannot change. % src: STAT_SIGNOFF_S25.md section A, E6 bound (worst case 8 of 13, HL 0.233)
+We print the $0.3041$ only as the gate value on the pre-correction neighbour set of those four tables.
+
+
+\begin{table}[t]
+\centering
+\caption{Descriptive sensitivities of the confirmatory estimates, corrected analysis. Cells give the Hodges--Lehmann median, the exact 95\% interval and the number of tables $m$. A dash marks a sensitivity that the plan does not define for the hypothesis. Class D rests on domain literature and class B on monotone-learning papers (the main text); the splits carry no interaction test and are not effects. Terms-restricted tables are 46929, 42192 and 46932 (the main text); the uncapped set holds the tables that were not cut at the row cap.}\label{tab:supps3}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Sensitivity & H1 & H1c & H2b \\
+\midrule
+Without 46929 & $0.3405$ [$0.2642$, $0.4184$], 12 & $0.2287$ [$0.1230$, $0.3203$], 12 & $-0.0250$ [$-0.0479$, $+0.0023$], 10 \\ % src: runs/C02-am11-overlay/ANALYSIS.md l.15-37 (without_46929); STAT_SIGNOFF_S25.md section E item 4
+Without 46919 & $0.3436$ [$0.2716$, $0.4260$], 12 & $0.2363$ [$0.1256$, $0.3797$], 12 & $-0.0213$ [$-0.0479$, $+0.0194$], 10 \\ % src: runs/C02-am11-overlay/ANALYSIS.md (without_46919); STAT_SIGNOFF_S25.md section E item 4
+Tolerance $10^{-2}$ & $0.3089$ [$0.2401$, $0.3751$], 13 & $0.2187$ [$0.1294$, $0.2928$], 13 & -- \\ % src: runs/C02-am11-overlay/ANALYSIS.md (tol_1e-2); STAT_SIGNOFF_S25.md section E item 4
+Minimum over A4 and A6 only & -- & -- & $-0.0214$ [$-0.0568$, $+0.0194$], 11 \\ % src: runs/C02-am11-overlay/ANALYSIS.md (minA4A6); STAT_SIGNOFF_S25.md section E item 4
+Without terms-restricted tables & $0.3486$ [$0.2661$, $0.4310$], 10 & $0.2417$ [$0.1230$, $0.3873$], 10 & $-0.0279$ [$-0.0585$, $+0.0103$], 8 \\ % src: runs/C02-am11-overlay/ANALYSIS.md (without_terms_restricted); STAT_SIGNOFF_S25.md section E item 4
+Uncapped tables only & -- & -- & $-0.0439$ [$-0.0620$, $-0.0109$], 6 \\ % src: runs/C02-am11-overlay/ANALYSIS.md (uncapped_only); STAT_SIGNOFF_S25.md section E item 4
+Class D only & $0.3431$ [$0.1566$, $0.5296$], 5 & $0.2757$ [$0.0183$, $0.4075$], 5 & $-0.0407$ [$-0.0620$, $-0.0109$], 5 \\ % src: runs/C02-am11-overlay/ANALYSIS.md (D_only); STAT_SIGNOFF_S25.md section E item 4
+Class B only & $0.3341$ [$0.2497$, $0.4184$], 8 & $0.2203$ [$0.0937$, $0.3339$], 8 & $+0.0066$ [$-0.0550$, $+0.0682$], 6 \\ % src: runs/C02-am11-overlay/ANALYSIS.md (B_only); STAT_SIGNOFF_S25.md section E item 4
+Adverse imputation of the dropped tables & $0.3337$ & $0.2242$ & $+0.0048$ \\ % src: runs/C02-am11-overlay/analysis.json hypotheses/*/imputation member; STAT_SIGNOFF_S25.md section E item 4
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Between analyses, the random-state standard deviation of the table-level rate of H1 is $0.0278$, and the seed-0 median is $0.3317$. % src: runs/C02-am11-overlay/ANALYSIS.md (random_state SD, seed-0 median); STAT_SIGNOFF_S25.md section E item 4 (moved from results.tex, S32)
+
+\section{Prediction time: CPU and GPU detail}\label{sec:supp:time}
+
+The price in loss above is one part of the cost; the prediction time is the other, and the two are stated apart.
+On a CPU we timed every repair on one batch of 128 test rows, which is one chunk of the foundation model, with one seed, fold 0 and the first documented constrained feature of each table. % src: runs/C02-am13-e4/run_meta.json; E4_TIMING.md header; STAT_SIGNOFF_AM13_S27.md section E item 6
+Four tables have a test fold below 128 rows (196, 982, 1480 and 1510, with 61 to 114 rows) and form a separate stratum, and the two strata are never pooled. % src: runs/C02-am13-e4/E4_TIMING.md header; STAT_SIGNOFF_AM13_S27.md section B.1 and E item 6
+The study ran its foundation-model arms on a GPU, so the CPU timing is a descriptive measurement for that device and not an estimate for other hardware, batch sizes or features. % src: runs/C02-am13-e4/E4_TIMING.md header; STAT_SIGNOFF_AM13_S27.md section E item 12
+The GPU stratum is reported beside the CPU stratum and the two are not pooled.
+We repeated the timing on the GPU (RTX 5070 Ti Laptop, driver 595.71, torch 2.11.0+cu130) in one session on all 14 tables for the four foundation-model repair arms, with one seed, fold 0, the first documented constrained feature, a batch of 128 rows (61, 80 and 114 rows on the four tables with smaller test folds, 982, 196, 1480 and 1510), 5 repaired and 11 plain repetitions and a same-device ratio. % src: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E item 1 (set-up); runs/C02-am14-e4-gpu/E4_TIMING_GPU.md header
+On the GPU (one seed, one fold, one constrained feature per table, batch of 128 rows, same-device ratio), the repairs took about 20 to 22 times (A2, A8a) and about 49 to 55 times (A15a) the plain TabPFN-3.5 call across the ten tables with at least 128 test rows (medians 21.1, 21.1 and 51.4), overlapping the 17 to 22 and 51 to 52 times measured on the CPU on three tables; the GPU run covers all 14 tables for these four arms, and the repaired call still took 3.5 to 55.5 seconds against a plain call of 0.15 to 1.1 seconds. % src: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E items 2, 5 and Exact sentences (Main); runs/C02-am14-e4-gpu/e4_timing_gpu.json summary_strata
+With fewer than 128 test rows (four tables) the GPU multiples were 11 to 19 times (A2, A8a) and 26 to 49 times (A15a), overlapping the CPU ranges of 11 to 18 and 22 to 38 times. % src: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E item 2 and Exact sentences (Small batches)
+Conformal alignment (A16a) took 0.68 to 1.05 times the plain call at a batch of 128 (nine of ten tables below one), against 0.71 to 0.99 on the CPU; we have no explanation for values below one and claim no saving.
+At fewer than 128 test rows (four tables) the GPU range was 0.90 to 1.09 and the CPU range 0.59 to 0.73, ratios only; the absolute repaired time was 0.13 to 0.18 seconds on the GPU. % src: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E items 2, 6 and Exact sentences (A16a)
+All 14 tables are complete (56 of 56 cells ok) with no drift flag, no out-of-memory event and no contended table, and 42 of the 56 GPU cells exceed ten times the plain call (all of them A2, A8a or A15a cells) and none exceeds one hundred. % src: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E items 3 and 4
+These are descriptive, same-device multiples for one GPU, one batch size, one seed, one fold and one feature; they follow the number of base-model rows per call (21 and 51) on either device and are not an estimate for other hardware, batch sizes or features; the GPU and CPU strata are reported side by side and not pooled, and the LightGBM-family timings below are CPU values from the earlier run. % src: research/revamp/audits/STAT_SIGNOFF_AM14_S28.md section E Exact sentences (Limitation)
+A single multiple varied by about 20\% between two dry runs on the same machine, and the plain TabPFN-3.5 call varies up to a factor of two between repetitions within one cell, so every multiple below is a range and no single value is a stable number. % src: runs/C02-am13-e4/e4_multiples.csv (per-rep columns); STAT_SIGNOFF_AM13_S27.md section B.4 and E item 12
+The rules for reading these timings were fixed after a dry run had been seen. % src: STAT_SIGNOFF_AM13_S27.md condition C6 and section E item 12
+
+For the foundation-model repairs the timing covers 7 of the 14 tables (196, 982, 1480, 1510, 1068, 44972 and 1050), chosen before the run by a host-memory rule on the training size (at most 1200 rows). % src: runs/C02-am13-e4/e4_timing.json; STAT_SIGNOFF_AM13_S27.md section B.2 and E item 7
+The seven untimed tables are the seven with 2400 training rows, so the CPU run makes no statement about them; the GPU run above covers them. % src: STAT_SIGNOFF_AM13_S27.md section B.2 (coverage clause verified) and E item 14 of Not citable
+On the CPU, on the three tables with a full chunk (1050, 1068 and 44972), grid isotonic projection (A2) takes $20.3$ to $21.5$ times the plain TabPFN-3.5 call, rearrangement (A8a) $17.5$ to $22.3$ times and prediction rule reshaping (A15a) $51.1$ to $52.3$ times. % src: runs/C02-am13-e4/e4_timing.json summary_strata; E4_TIMING.md (B>=128 rows, min-max); STAT_SIGNOFF_AM13_S27.md section E item 7
+These multiples follow the number of base-model rows that each repair scores per call, which is 21 for A2 and A8a and 51 for A15a. % src: runs/C02-am13-e4/e4_multiples.csv column row_ratio; STAT_SIGNOFF_AM13_S27.md section E item 8
+On the CPU, on the four tables with fewer rows the ranges are $12.7$ to $18.2$ (A2), $11.3$ to $17.0$ (A8a) and $22.1$ to $38.1$ (A15a), lower by construction because the plain call is one chunk. % src: runs/C02-am13-e4/E4_TIMING.md (B<128 rows, min-max); STAT_SIGNOFF_AM13_S27.md section E item 7
+In absolute terms on the CPU the plain call takes $0.9$ to $4.5$\,s and a repaired call $11$ to $234$\,s on these tables. % src: runs/C02-am13-e4/E4_TIMING.md; STAT_SIGNOFF_AM13_S27.md section B.2
+On the CPU, conformal alignment (A16a) is timed at $0.59$ to $0.99$ times the plain call on all seven tables; we have no explanation for a value below one and claim no saving. % src: runs/C02-am13-e4/E4_TIMING.md (A16a rows, min-max); STAT_SIGNOFF_AM13_S27.md section B.5 and condition C5
+Of all 111 timed CPU cells, 61 exceed ten times the plain call and two exceed one hundred times (the UCI-304 cells of A5 and A8b). % src: runs/C02-am13-e4/e4_timing.json n_cells_above_10x, n_cells_above_100x; STAT_SIGNOFF_AM13_S27.md section E item 10
+
+For the LightGBM repairs the plain call takes $0.28$ to $0.74$\,ms per batch of 128 rows, so a ratio is only indicative and we report the added time. % src: runs/C02-am13-e4/e4_multiples.csv columns plain and added_ms; STAT_SIGNOFF_AM13_S27.md section B.3
+On the seven tables that enter at 128 rows, projection (A5) adds about $9$\,ms (range $5$ to $108$), rearrangement (A8b) about $13$\,ms ($6$ to $122$) and reshaping (A15b) about $13$\,ms ($6$ to $31$); three tables whose plain-call time drifted between the start and the end of the run (1590, 42192 and 46932) are listed and left out of these medians. % src: runs/C02-am13-e4/E4_TIMING.md (A5, A8b, A15b rows, B>=128, n used 7 of 10; drift cells); STAT_SIGNOFF_AM13_S27.md section B.3 and E item 9
+On the four smaller test folds the added time is about $4$, $9$ and $15$\,ms. % src: runs/C02-am13-e4/E4_TIMING.md (A5, A8b, A15b, B<128 rows, median added ms 3.96, 8.62, 14.68); STAT_SIGNOFF_AM13_S27.md section B.3
+The native monotone LightGBM model (A4) and the distilled student (A22) add about $0.05$ and $0.2$\,ms, which is of the order of the timer noise, and we claim no difference from the plain call. % src: runs/C02-am13-e4/E4_TIMING.md (A4, A22 rows, B>=128); STAT_SIGNOFF_AM13_S27.md section B.3 and E item 9
+The student is timed on 13 of the 14 tables, because the TabPFN-3.5 teacher labels of UCI-304 are missing from the run, which is the table that exceeded the memory cap in the study. % src: runs/C02-am13-e4/e4_timing.json errors; STAT_SIGNOFF_AM13_S27.md section B.5 and E item 11
+Against the plain TabPFN-3.5 call on the seven timed foundation-model tables, the student needs between $7\times10^{-5}$ and $8\times10^{-4}$ of the time, about $0.5$ to $0.7$\,ms against $0.9$ to $4.5$\,s; this is descriptive and is not a repair. % src: runs/C02-am13-e4/e4_multiples.csv column multiple_vs_A1; STAT_SIGNOFF_AM13_S27.md section B.3 last item
+The result for the foundation model is therefore a cost of one order of magnitude or more in prediction time on these tables on both devices, which the loss price above does not show.
+
+\section{Dropped tables and failed checks}\label{sec:supp:dropped}
+
+\paragraph{Dropped tables.}
+H2b drops UCI-304 and two further tables, 196 and 46950, whose repaired TabPFN-3.5 loss is undefined: a missing horsepower value in six test rows of 196 and in two test rows of 46950 leaves the repaired prediction without a read-off. % src: research/revamp/audits/STAT_SIGNOFF_S25.md section D F-3 (6 rows, 2 rows; runs/C02-am11-overlay/analysis.json dropped)
+
+\paragraph{The 41-point probe grid.}
+The plan sets a check of the 41-point probe grid against the 21-point grid on the five tables 1050, 1068, 1480, 1510 and 44972, none of which has a missing value, with the criterion that the two agree within one percentage point on average.
+The check fails.
+The mean absolute difference is $0.0307$ and the mean signed difference is $0.0157$ over 5 tables, so both exceed the criterion. % src: runs/C02-am11-overlay/secondary.json (41-point agreement); STAT_SIGNOFF_S25.md section B finding B-2 (mean abs 0.0307, mean signed 0.0157, m 5; criterion 1 point failed)
+We therefore report both grids and give no pooled 21- and 41-point rate.
+
+\paragraph{Simulation of a monotone truth.}
+The simulation of a monotone truth gives a descriptive floor for the estimator noise (moved here from the Results, S31b).
+
+The truth is $y=\tanh(2x_1)+\text{noise}$ with one constrained feature, and each cell holds 20 repeats.
+At $n=100$, $300$ and $1000$ training rows the mean violation pair rate of TabPFN-3.5 is $0.082$, $0.046$ and $0.020$, and that of LightGBM is $0.029$, $0.174$ and $0.238$. % src: runs/C02-am11-overlay/results/SIM__s0__e7_sim.json and SECONDARY.md (E7); STAT_SIGNOFF_S25.md section B (E7 values) and section E item 6
+On a truly monotone function, LightGBM thus exceeds the 0.05 anchor from $n=300$ on, whereas TabPFN-3.5 falls below it by $n=300$ and reaches $0.020$ at $n=1000$.
+One function and 20 repeats give no general floor. % src: STAT_SIGNOFF_S25.md section B (one function, 20 repeats)
+
+\paragraph{Clean quantities.}
+The E5 values at full size and the 41-point rows are clean, because none of their tables carries a missing value. % src: STAT_SIGNOFF_S25.md section B finding B-3
+
+\paragraph{Plan items that give no result.}
+The owner decided to run two items under a further amendment (E4 and the logit scale), which are reported in the Results, and to drop and disclose the rest (decision D0036).
+Four items are dropped.
+The sensitivity of H1 and H1c to 20 and 100 neighbours was first dropped because it needs new GPU refits, and was run later as the exploratory amendment AM-18 (2026-12-17, after the freeze and after the main results; Table S1).
+For tables 196, 982, 1050, 1068, 1480, 1510, 1590, 42192, 44972, 46919, 46929, 46932 and 46950, seeds 0 to 2, the H1 class was SUPPORT with $0.337$ ($0.267$ to $0.411$) at 20 and $0.332$ ($0.244$ to $0.406$) at 100 neighbours (13 of 13 tables above 0.05 at 20, 12 of 13 at 100), and the H1c class was DIFFERS with $0.251$ ($0.156$ to $0.329$) and $0.209$ ($0.097$ to $0.304$), against the registered $0.342$ ($0.272$ to $0.413$) and $0.235$ ($0.140$ to $0.322$) at 50.
+The table values changed by $+0.010$ ($-0.003$ to $0.023$) and $-0.008$ ($-0.017$ to $-0.003$) for H1, and by $+0.026$ ($0.008$ to $0.044$) and $-0.022$ ($-0.050$ to $-0.015$) for H1c, between 50 and 20 and between 50 and 100 neighbours; the classes were reproduced and the sizes were not identical, because the shifts are not all consistent with zero.
+The A1 units ran on the GPU and the LightGBM units on the CPU; a refit at 50 neighbours on tables 982 and 196 (A1) and on 982, 196 and 1068 (LightGBM) reproduced the stored curves with no difference.
+The reading is exploratory, uses the class rule without Holm and without the E6 gate, and the four class readings are unadjusted and correlated; 100 neighbours are 22 to 41 per cent of the training rows on four tables with 241 to 456 training rows. % src: runs/C02-am18-pg4-analysis/E1_NN.md and e1_nn.json (report am18_pg4_report.py on runs/C02-am18-pg4); research/revamp/audits/AM18_PG4_NUMBERS_CHECK_S38.md (independent recomputation, all items match)
+First, the admission check of the documented, stress and flipped-sign units (E3 and H3) was dropped by the plan's own cut before any run.
+Second, the rows with any violation and the cost of a wrong sign per family were not produced, because they need row-level probe output and flipped-sign runs.
+Third, the E9 ablations other than the one without augmentation were not run.
+Fourth, the prices of the arms A10 and A11a to A11d, the selected hyper-parameters and the floor contrasts of A18 to A20 are not reported, because the plan defines no quantity for them. % src: research/revamp/reports/DEVIATIONS_POST_C02.md last section ("Not produced and incomplete units"); research/ledgers/decisions.jsonl D0036
+The logit-scale check reached the same classes for H1 and H1c as the probability scale, with the clip described in the Results. % src: runs/C02-am13-logit/e1_logit.json; STAT_SIGNOFF_AM13_S27.md section A.2 and E items 1 and 2
+
+
+\section{Distillation and tier-B estimates}\label{sec:supp:distill}
+
+A monotone student that learns from TabPFN-3.5 labels shows no measured extra cost of its constraint in our exploratory estimate: the interaction $I$ is $0.0005$ with an interval from $-0.0049$ to $0.0134$ on 13 tables, which includes zero and reaches $+0.0134$. % src: runs/C02-am11-overlay/secondary.json HDI; STAT_SIGNOFF_S25.md section E item 6
+The constraint price is of similar size on raw labels and on teacher labels, and both intervals include zero. % src: runs/C02-am11-overlay/SECONDARY.md (constraint prices); STAT_SIGNOFF_S25.md section E item 6
+The student labelled by TabPFN-3.5 has a lower loss than the student labelled by a non-foundation teacher, by $0.0441$ in log loss. % src: runs/C02-am11-overlay/secondary.json S; STAT_SIGNOFF_S25.md section E item 6
+Against the repaired foundation model itself ($D_1$) the student sits at $+0.0112$ with an upper bound of $+3.83\%$ in loss, and we make no noninferiority claim. % src: runs/C02-am11-overlay/secondary.json D1 (upper_exp_minus_1 0.0383); STAT_SIGNOFF_S25.md section B
+Over 11 tables the interval is wide. % src: runs/C02-am11-overlay/secondary.json D1 (m 11)
+
+\paragraph{Tier B.}
+The 15 tier-B tables point the same way as tier A: TabPFN-3.5 has a median violation pair rate of $0.2674$, LightGBM $0.1726$, and the paired difference of $0.1135$ has an interval that includes zero. % src: runs/C02-am11-overlay/SECONDARY.md (tier B block); STAT_SIGNOFF_S25.md sections B and E item 6
+Tier-B signs are not verified, the estimates are not confirmatory, and the tier carries no sign check.
+Tier A and tier B are not compared by a test.
+Two tier-B tables, 44 and 44992, are excluded from the design (DV-TB2) and are not missing-arm drops. % src: STAT_SIGNOFF_S25.md section D F-1 (tables 44, 44992); runs/C02-am11-overlay/SECONDARY.md header (15 evaluable tables)
+
+\begin{table}[t]
+\centering
+\caption{Distillation and tier-B estimates of the corrected run (Hodges--Lehmann median, exact 95\% interval, $m$ tables); exploratory, with no Holm slot and no verdict word. The interaction $I$ is defined in Equation (S1). Tier-B signs are unverified, so no tier-B row confirms a direction.}\label{tab:suppsecondary}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{7.2cm}cc}
+\toprule
+Quantity & Estimate [95\% interval] & $m$ \\
+\midrule
+\multicolumn{3}{l}{\emph{Tier A, distillation into a monotone LightGBM student}} \\
+Interaction $I$ of label source and constraint (HDI) & $0.0005$ [$-0.0049$, $0.0134$] & 13 \\ % src: runs/C02-am11-overlay/secondary.json (HDI); STAT_SIGNOFF_S25.md section E item 6
+Foundation-model specificity $S$ (student on TabPFN-3.5 labels against non-foundation teacher) & $-0.0441$ [$-0.0759$, $-0.0232$] & 13 \\ % src: runs/C02-am11-overlay/secondary.json (S); STAT_SIGNOFF_S25.md section E item 6 (estimate and interval only; unadjusted p not cited)
+Constraint price on raw labels & $-0.0022$ [$-0.0060$, $0.0026$] & 14 \\ % src: runs/C02-am11-overlay/SECONDARY.md (distillation block); STAT_SIGNOFF_S25.md section E item 6
+Constraint price on TabPFN-3.5 teacher labels & $-0.0005$ [$-0.0054$, $0.0108$] & 13 \\ % src: runs/C02-am11-overlay/SECONDARY.md (distillation block); STAT_SIGNOFF_S25.md section E item 6
+$D_1$: student against repaired TabPFN-3.5 & $0.0112$ [$-0.0343$, $0.0376$] & 11 \\ % src: runs/C02-am11-overlay/secondary.json (D1); STAT_SIGNOFF_S25.md section B and E item 6
+\multicolumn{3}{l}{\emph{Tier B, 15 tables, seed 0 (signs unverified)}} \\
+Violation pair rate of TabPFN-3.5 & $0.2674$ [$0.1471$, $0.4257$] & 15 \\ % src: runs/C02-am11-overlay/SECONDARY.md (tier B H1-analogue); STAT_SIGNOFF_S25.md section E item 6
+Violation pair rate of LightGBM & $0.1726$ [$0.1096$, $0.2267$] & 15 \\ % src: runs/C02-am11-overlay/SECONDARY.md (tier B VPR(A3)); STAT_SIGNOFF_S25.md section E item 6
+Difference, TabPFN-3.5 minus LightGBM & $0.1135$ [$-0.0129$, $0.2306$] & 15 \\ % src: runs/C02-am11-overlay/SECONDARY.md (tier B H1c-analogue); STAT_SIGNOFF_S25.md sections B and E item 6
+\bottomrule
+\end{tabular}
+\end{table}
+
+The secondary estimates of the repair that the main text cites are in Table~\ref{tab:secondary}.% moved from results.tex in S32 (page budget); sources in the src comments
+\begin{table}[!htb]
+\centering
+\caption{Secondary and exploratory estimates of the corrected run for the repair (Hodges--Lehmann median, exact 95\% interval, $m$ tables). Price $\Pi$ is defined in the main text (Methods); loss contrasts are log loss ratios. A16 is tolerance-based and is not ranked here. The distillation and tier-B estimates are in Table S3.}\label{tab:secondary}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{7.2cm}cc}
+\toprule
+Quantity & Estimate [95\% interval] & $m$ \\
+\midrule
+\multicolumn{3}{l}{\emph{Tier A, repair and native constraint}} \\
+Price $\Pi$ of grid projection on TabPFN-3.5 (A2 against A1) & $0.0102$ [$-0.0002$, $0.0905$] & 11 \\ % src: runs/C02-am11-overlay/secondary.json (E2 price level of A2); STAT_SIGNOFF_S25.md section E item 6
+Grid projection on LightGBM (A5) against native LightGBM (A4), log loss ratio & $0.0122$ [$0.0022$, $0.0587$] & 12 \\ % src: runs/C02-am11-overlay/secondary.json (H2a); STAT_SIGNOFF_S25.md sections B and E item 6
+TabICLv2 with the repair (A13r) against A2, log loss ratio & $0.0057$ [$-0.0224$, $0.0148$] & 11 \\ % src: runs/C02-am11-overlay/SECONDARY.md (exploratory loss contrasts); STAT_SIGNOFF_S25.md section E item 6
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Positioning against the closest prior audits}\label{sec:supp:wang}
+
+\paragraph{Reading of the closest prior audits (moved from the Related work, S31b).}
+We add a protocol that scores every adjacent pair on a grid, a boosted-tree reference measured on the same probe pairs, general regression and classification tables, documented signs from verified sources, and a pre-registered analysis.
+Their repair is a two-stage adapter in which a sign-constrained multinomial logit carries the economic structure and a neural term corrects it, and neither study is pre-registered (Supplementary Table S5).
+Their audit raises one alternative's cost or time by one per cent of its observed range and reports the share of rows for which the predicted probability falls.
+Our protocol probes each row along a grid of 21 values inside the range of its 50 nearest training rows, scores every adjacent pair against a tolerance of $10^{-3}$ of the row's output range, repeats the audit for unconstrained LightGBM on the same probe pairs, and applies a documented sign from a verified source to general regression and classification tables.
+We adopt their one-per-cent finite difference as a precedent and not as a competitor; the Methods section states where the two protocols agree by construction.
+As we read the second paper, the adapter is monotone by construction when the foundation-model input is held at its unperturbed value, and the guarantee weakens when that input is recomputed on the perturbed row, which is the setting of our repair comparison.
+
+\begin{table}[t]
+\centering
+\caption{Positioning against the closest prior audits. The entries for \citet{wang2026audit,wang2026tabfmlogit} are as reported in their papers; the entries for this study are the pre-registered design (the Methods section of the main text).}\label{tab:supps4}
+\small
+\begin{tabular}{p{3.4cm}p{4.6cm}p{4.6cm}}
+\toprule
+ & Wang et al. (two papers) & This study \\
+\midrule
+Data & Discrete choice: 2 sets (workshop paper), 3 sets (second paper) & 31 general tables, 29 evaluable; regression and classification \\
+Foundation models & Mitra, TabPFN v2 & TabPFN-3.5, TabICLv2 \\
+Gradient-boosted trees & None & LightGBM, XGBoost, CatBoost, unconstrained and native-monotone \\
+Audit unit & Pointwise, +1\% of range, share of rows & Pair rate and violation mass on an in-support grid \\
+Repairs compared & New adapter; distillation into a constrained logit & Four existing repairs, six native or shape-constrained families, distillation into a monotone student \\
+New method claimed & Yes (adapter) & No \\
+Pre-registered & No & Yes, frozen 2026-11-19 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Arm families}\label{sec:supp:arms}
+
+\begin{table}[t]
+\centering
+\caption{Arm families of the study. Native: the constraint is imposed at training time. Repair: applied after prediction to the base learner named. The five GPU-only arms G1 to G5 were pre-registered as pending owner approval, are outside the confirmatory family and are not listed.}\label{tab:supps5}
+\small
+\begin{tabular}{p{2.6cm}p{3.6cm}p{6.2cm}}
+\toprule
+Family & Arms & Description \\
+\midrule
+Foundation models & A1, A13 & TabPFN-3.5 (two estimators) and TabICLv2 (eight estimators), unconstrained; A1 is the confirmatory audit subject \\
+Boosted trees & A3, A6u, A17u & LightGBM, XGBoost and CatBoost, unconstrained \\
+Native monotone trees & A4, A6, A17 & The same libraries with a per-feature sign constraint; LightGBM also searches the constraint method and penalty \\
+Shape-constrained & A9u, A9, A9m, A11a to A11d & Explainable boosting machine (unconstrained, constrained at fit, monotonised after fit); Lipschitz monotone network; calibrated lattice (tables with at most 20 features); MonoDense; monotone spline GAM \\
+Repairs & A2, A5; A8a, A8b; A15a, A15b; A16a, A16b; A13r & Grid isotonic projection (A2), rearrangement (A8), prediction rule reshaping (A15) and conformal alignment (A16) applied to TabPFN-3.5 (a) and LightGBM (b); A13r applies them to TabICLv2 \\
+Distillation & R0, R1, A21 to A24 & Monotone and unconstrained LightGBM students on raw labels (R0, R1), on TabPFN-3.5 teacher labels (A21, A22) and on labels of a non-foundation teacher (A23, A24) \\
+References & A10, A18, A19, A20 & Sign-constrained linear model, RealMLP, tuned kNN, constant \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Decision-flip and selection-check detail}\label{sec:supp:am15} % S31 (PRP4-S31-writer): AM-15; sources STAT_SIGNOFF_AM15A_S31.md (Re-check after fix 4), STAT_SIGNOFF_AM15B_S31.md, C02_POST_FREEZE_RECORD.md blocks AM-15 (fix 3, fix 4, operational notes 1 and 2, deviation row). Tables generated by make_am15_tables.py.
+
+Both analyses are exploratory and post-freeze.
+They were frozen on 2026-12-08 before any of their quantities existed, and they cannot change H1, H1c or the INCONCLUSIVE verdict of H2b.
+
+\subsection{Part A: definitions and per-table values}
+
+A unit is a table, a seed and an arm.
+The analysis covers 78 units (13 tables, 3 seeds, 2 arms) and 396 documented features, and the check that the violation rate recomputed from the stored curves equals the stored rate failed on no unit. % src: flips.json units.units 78, units.features 396, selfcheck_failures []
+The tolerance is $10^{-3}$ of the output range of the probe row, with $10^{-6}$ and $10^{-2}$ as sensitivities.
+Rows whose range is below 100 times the jitter floor and rows with fewer than five admissible pairs are left out, as in the violation rate. % src: AM15_ANALYSIS_PLAN.md Part A A.1
+A wrong-way flip must be a tolerance violation, so a sub-tolerance wobble across the threshold does not count.
+Each table value pools counts over folds, averages over the three seeds per feature, and takes the median over the documented features of the table.
+The conversion reported in the Results is computed per feature as flip pairs over violating pairs, then averaged over seeds and taken as a median over features, where the plan wrote the ratio of the two pair rates per table; the two agree in meaning. % src: STAT_SIGNOFF_AM15A_S31.md section E item 2
+The 146 features without a violating pair have no conversion and are left out of its median. % src: flips.json units.empty_conversion_features 146
+
+\input{sections/am15_tables}
+
+\paragraph{Sensitivities.}
+At the primary threshold, the difference between TabPFN-3.5 and LightGBM is $0.0192$ ($0.0026$ to $0.0460$) at tolerance $10^{-3}$, $0.0192$ ($0.0026$ to $0.0460$) at $10^{-6}$ and $0.0193$ ($0.0031$ to $0.0460$) at $10^{-2}$, in the units of the rate. % src: STAT_SIGNOFF_AM15A_S31.md Re-check after fix 4, "Beside" (tolerance 1e-6 and 1e-2); flips.json A2_difference.dfr.hl95 for 1e-3
+The marginal-quantile grid and the density rule give table values only, with no interval, because the plan defines none; they are stored in the output file.
+The marginal-grid values of table 46919 are excluded for seeds 0 and 1, because no feature has an auditable rate in every seed under the frozen violation-rate rule. % src: flips.json excluded (12 entries, all table 46919, marginal grid, beside threshold, tolerances and arms); STAT_SIGNOFF_AM15A_S31.md Re-check after fix 4
+
+\paragraph{Correction after the first run.}
+The first run took the median over the features of a table without removing a feature whose rate is undefined, which happens when a seed has no admissible row or pair.
+One such feature made the whole table undefined, and the code skipped the table: tables 42192 and 46929 were dropped without a message, and the headline analysis covered 11 tables instead of the 13 that the plan fixes. % src: STAT_SIGNOFF_AM15A_S31.md Verdict and Re-check after fix 4; record AM-15 fix 4
+The statistician rejected that run after seeing its values.
+The aggregation was then amended to the frozen rule, which drops a feature without a finite value and averages the finite seeds of the others, and the analysis was rerun on the 13 tables with no warning and no excluded primary cell.
+The as-run values over 11 tables are $3.9\%$ [$2.1$, $12.2$] for the decision-flip rate, $2.5$ points [$0.6$, $9.7$] for the difference between the learners and $0.9\%$ [$0.6$, $6.0$] for the conversion, and they are not results. % src: STAT_SIGNOFF_AM15A_S31.md disclosure sentence; runs/C02-am15-flips_asrun_superseded_F4/flips.json
+This correction is a post-result deviation, and the plan text, which fixes 13 tables and reuses the violation-rate aggregation, decided it.
+
+\subsection{Part B: units, reproduction and deviations}
+
+The check covers 11 tables on which the repaired foundation model succeeded, three seeds and five outer folds, so that 33 table-seeds enter before the reproduction check.
+The 11 tables are a conditional population: 196, 46950 and UCI-304 stay dropped as in H2b. % src: AM15_ANALYSIS_PLAN.md section 1
+A table-seed enters only if the re-run reproduces the frozen row of every arm: within $10^{-3}$ in log loss for the foundation-model arms on the GPU and within $10^{-6}$ for the trees.
+Six of the 33 table-seeds failed, which is below the $30\%$ line at which the primary would be labelled partial; tables 982 and 46929 kept one passing seed of three and left the primary, as the plan prescribes, so that the primary covers 9 tables. % src: analysis.json reproduction.excluded (6), reproduction.partial false; STAT_SIGNOFF_AM15B_S31.md checks 1 and 2
+The largest accepted deviation of the repaired model is $9.5\times10^{-4}$ (table 982, seed 0), and the failure on table 982, seed 2, is $1.48\times10^{-3}$. % src: analysis.json reproduction.max_delta_by_class.B.A2 0.000951; STAT_SIGNOFF_AM15B_S31.md check 2
+
+In each outer fold, the rule splits the outer-training rows 80/20 (stratified for classification), fits the repaired model (arm A2, whose base model and repair grid use the inner-fit rows only) and the three native trees (A4, A6, A17) on the inner-fit part, scores them on the inner-validation part with the price metric, and chooses the repaired model when its loss is no higher than that of the best tree, with ties going to the repaired model. % src: AM15_ANALYSIS_PLAN.md section 3; STAT_SIGNOFF_AM15B_S31.md check 1 (all 165 folds agree; inner-fit, inner-validation and outer-test rows are disjoint in all folds)
+The better action of a table is the one with the lower mean pooled outer loss over seeds, fixed once per table, because a per-fold minimum would be chosen on test outcomes.
+
+\paragraph{Premise error on the reproduction anchor.}
+The plan anchored the check on the frozen main rows and attributed any mismatch to nondeterminism of the GPU.
+For tables 982 and 46929 that premise was wrong.
+The frozen repaired rows of these two tables were superseded by the AM-11 neighbour-set correction; the re-run equals the corrected rows to $4\times10^{-16}$ on all 33 units, and the unrepaired model matches the frozen main row to $10^{-16}$ on all 33 units. % src: record AM-15 deviation row; STAT_SIGNOFF_AM15B_S31.md check 3 (stat_check_s31.json overlay_anchor_deltas_A2, max_delta_all_33_units_all_arms 4.44e-16)
+The plan-literal result stays the primary, and the 11-table result with the corrected anchor is a post hoc descriptive sensitivity: regret $0.0081$ ($0.0034$ to $0.0200$), always-foundation-model $0$ ($0$ to $0.0217$) and always-tree $0.0371$ ($0.0083$ to $0.0550$), where the upper ends are one-sided 95\% bounds. % src: stat_check_s31.json overlay_anchor_sensitivity (regret 0.008101 [0.003359, 0.019953]; always_T 0 [0, 0.021712]; always_G 0.037109 [0.008256, 0.055013]; m 11)
+The two tables that the plan drops have regrets of $0.0359$ (982) and $0.0000$ (46929) under the corrected anchor, so the exclusion favours the validation-based choice (\cref{tab:am15:rule}). % src: stat_check_s31.json overlay_anchor_sensitivity.per_table.982 and .46929
+
+\paragraph{Operational notes.}
+The first attempt of the foundation-model pass on the GPU stopped twice at the memory guard (2.52 GB of host memory against the 2.5 GB CPU default) before any unit finished, because the runner did not set the cap of the frozen GPU memory class; it was relaunched with the frozen 4.0 GB cap and the frozen free-memory floor of 1.0 GB, and no result had been computed. % src: record AM-15 part B operational note 1
+Table 46932 stopped twice at the free-memory floor while other processes held memory on the laptop; the frozen convention treats this stop as resumable, and the resumed units reproduce the frozen rows to $4.4\times10^{-16}$ or better. % src: record AM-15 part B operational note 2; STAT_SIGNOFF_AM15B_S31.md check 5
+A guard on the inner-fit rows that compared arrays for equality failed on missing values and crashed one tree process before any unit of table 46929 was written; the guard was made safe for missing values and no quantity changed. % src: record AM-15 fix 3
+
+\paragraph{Contrasts with always choosing one action.}
+Beside the primary, always choosing the foundation model had regret $0$ (upper bound $0.0217$) and always choosing the tree $0.0362$ ($0.0083$ to $0.0550$), the foundation-model value being zero on 7 of 9 tables because that action is the fixed oracle there. % src: sentence S3, STAT_SIGNOFF_AM15B_S31.md; analysis.json beside.always_T (est 0, hi 0.021712), beside.always_G (0.036152, 0.008256, 0.055013), per_table[*].oracle
+The zero restates the H2b table pattern and is not a finding, and its upper bound comes from two tables, 1590 and 46919. % src: check 6 (always-T upper end from tables 1590 0.0434 and 46919 0.0057)
+The validation-based choice (R) against always choosing the tree: $-0.0203$ [$-0.0457$, $-0.0033$], $p=0.027$, Holm-adjusted $0.055$, not rejected; against always choosing the foundation model: $0.0055$ [$-0.0128$, $0.0209$], $p=0.25$.
+These restate the H2b table pattern and add no finding. % src: sentence S5; analysis.json secondary.R_vs_G, secondary.R_vs_T, holm.R_vs_G.adj 0.0547
+The upper bound of the primary assumes that the table regrets are distributed symmetrically, which nine tables cannot check. % src: check 4 (Wilcoxon symmetry assumption, condition C4)
+
+\section{Exploratory audit of TabICLv2 on 14 tables: per-table values}\label{sec:supp:am16} % S36 (PRP4-S36-writer): AM-16 extended by AM-17; sources STAT_SIGNOFF_AM17_S35.md (sections 3, 5, 6), AM17_ANALYSIS_PLAN.md lines 135-146, C02_POST_FREEZE_RECORD.md block AM-17, runs/C02-am17/am17.json, runs/C02-am16/am16.json, runs/C02-am16_asrun_superseded_F1/am16.json. Tables generated by make_am17_tables.py.
+
+The analysis is exploratory and post-freeze, and it cannot change H1, H1c or the INCONCLUSIVE verdict of H2b; TabPFN-3.5 and LimiX-2 (Section~\ref{sec:supp:am19}) are the confirmatory foundation models.
+AM-16 read the unit files of arm A13 (TabICLv2, 8 estimators) that the main run stored, with the aggregation of H1, for 10 of the 14 tier-A tables.
+It left out tables 196, 982, 46929 and 46950 because their A13 rows had not been rerun after the AM-11 neighbour-set correction (disclosure (vi)).
+AM-17 reran arm A13 on those four tables with the corrected neighbour set and reports the 14 tables; the four tables carry a dagger in Table~\ref{tab:am16:vpr}.
+Table UCI-304 has no signed TabPFN-3.5 value, so it enters the first count and the repair check and not the paired comparison.
+The repaired TabICLv2 arms were read at all three seeds on the four single-feature tables (1050, 1068, 1510 and 46919) and at one seed on the others by the frozen design, so the residual rate and the loss change cover those 4 single-feature tables and say nothing about the four rerun tables or about tables with several constrained features.
+A residual rate of $0$ after isotonic projection or rearrangement follows from the construction of a monotone repair read off on the grid, and it shows only that the repair works mechanically; prediction rule reshaping leaves a residual rate on all four tables.
+The self-check of the stored rate of TabPFN-3.5 against the signed per-table file has a maximum absolute difference of $4.3\times10^{-7}$, below the tolerance of $5\times10^{-7}$ set by the six-decimal rounding of that file. % src: am17.json self_checks.a (max_abs_diff 4.3337e-07, passed true); STAT_SIGNOFF_AM17_S35.md
+
+\paragraph{Disclosures.}
+The outcomes of AM-17 were partly seen before its plan, and the plan lists six points, which we state in full.
+(i) The AM-16 results on the 10 other tables were signed and known (9 of 10 above the anchor, 3 above and 6 below TabPFN-3.5 on 9), so 10 of the 14 per-table values were known before AM-17.
+(ii) The pre-correction A13 values of the four tables had been seen in aggregate or in part: they entered the full-size median of the context-size summary of the secondary results (14 tier-A tables, no per-table value printed) and an expert read-out of 11 of 12 evaluable tables above $0.05$, which implies that the pre-correction rows of 196, 982 and 46950 were above $0.05$.
+(iii) The corrected A13 values of the four tables did not exist before this run.
+(iv) The reading bands of AM-16 (edges $0.8$ and $0.5$), reused here, were set when 9 of 10 was already known, so they are not blind to the AM-16 outcome.
+(v) The signed H1 TabPFN-3.5 values of 196, 982, 46929 and 46950 ($0.266$, $0.372$, $0.387$ and $0.465$) were visible when the paired comparison was specified.
+(vi) The four tables were left out of AM-16 for a code-version reason, not by outcome.
+The table set, the estimands, the readings and the cost fallback were fixed before any AM-17 unit ran, and AM-17 is a descriptive extension, not a test.
+Two operational points complete the record: the rerun used the environment \texttt{.venv-am17}, built from the locked requirements with no differences (owner item OI-040), and table 982 seed 0 ran before the timing unit (seed 1) because the runner has no seed selector. % src: AM17_ANALYSIS_PLAN.md lines 135-146; C02_POST_FREEZE_RECORD.md lines 539-552; values 0.266136, 0.371785, 0.387034, 0.465064 = runs/C02-am17/am17_figure.csv (tabpfn35_vpr)
+
+On table 196 the table value is unchanged by the correction because the median feature is horsepower, the one column whose neighbour set the correction cannot alter; the per-feature values for weight and displacement changed. % src: STAT_SIGNOFF_AM17_S35.md section 6 optional 196 sentence; am17.json G5 (196 corrected = pre-correction 0.17221)
+
+\input{sections/am17_tables}
+
+The AM-16 first run dropped table 42192 because a feature of that table has a missing violation rate in one seed, identically for both models, and the script demanded a finite rate in every feature-seed cell, whereas the rule of H1 averages the finite rates.
+The plan-conforming run uses the rule of H1; Table~\ref{tab:am16:runs} gives the first run, the plan-conforming run and the AM-17 run.
+The 10 and 9 tables of the plan-conforming run, against 9 and 8 in the first run, belong to the same reading band of the plan, a share of at least $0.8$ of the tables above the anchor, and the 13 of 14 of AM-17 falls in that band too. % src: STAT_SIGNOFF_AM16_S32.md findings F1, section 8; am17.json reading
+Table~\ref{tab:am17:g5} lists the four rerun tables with the corrected value beside the pre-correction value; the pre-correction values are superseded, enter no pooled statistic, and no table changes side of $0.05$ (am17.json G5.crossings is empty). % src: am17.json G5 (corrected, pre_correction_superseded, crossings []); C4
+
+\section{C-3: no table of the 51 passed the sign validation}\label{sec:supp:c3} % S36c (PRP4-S36-writer, D0065). Sources: runs/C3-plan/C3_OUTCOME_MEMO.md; research/revamp/c3/C3_SIGN_SUMMARY.json; research/revamp/audits/REDTEAM_C3_YIELD0.md; runs/C3-plan/DEVIATIONS.md, DEVIATIONS_POST_A.md, KPASS0_PATH_REPORT.md; research/revamp/c3/sources/INDEX.csv, C3_RECEIPTS_A.json, C3_REJECTIONS.csv, C3_FRAMES.csv; research/revamp/design/c3_eligibility_final.csv; CONF_PLAN_FINAL.md Section 8 (R1 to R27).
+C-3 is a second family of confirmatory tests, committed under its own card after the main results were known. It is not a post-freeze amendment of the main family, so the 20 records of Supplementary Table S1 and the file counts of Section~\ref{sec:supp:records} are unchanged. % src: CONF_PLAN_FINAL.md Section 4 item 5; Supplementary Table S1 kept at 20 records (AM-19 added S40; AM-18 added S38)
+This section is self-contained: it gives the design, the commitment, the validators, the result and the deviations of C-3, and the main text carries only a short paragraph in the limitations of the Discussion. It reports a second family that ran no test: none of the 51 tables passed the sign validation.
+Stage B, the round of the drand randomness beacon and the verification with the standard OpenTimestamps client (the reference client of the timestamping service) have not happened; the public copies of stage A, due on 2026-12-11 under the plan, were made six days late, on 2026-12-17: a public gist at 06:49 UTC, its Internet Archive copy at 06:49 UTC and an e-mail to the supervising author at 06:54 UTC, which is a deviation (DV5). % src: research/revamp/c3/C3_PUBLIC_COPIES_A.md; runs/C3-plan/DEVIATIONS_POST_A.md DV5
+ The facts that depend on these items are marked as pending and are not estimated.
+C-3 controls its familywise error rate at 0.05; the main family controls its own at 0.05; across both families the union bound is 0.10. % src: CONF_PLAN_FINAL.md Section 8 R2 (verbatim); REDTEAM_C3_TEXT_S36c.md m12
+Every number of Tables S13 to S15 and of the counts in this section that does not come from a file named in its comment is computed by the script \texttt{make\_s13\_tables.py} of the project archive (python -I, read-only inputs), which also writes the values. % src: runs/C3-plan/s13_tables/ (REDTEAM_C3_TEXT_S36c.md M11)
+
+\subsection{Design}
+The list holds 51 further tables (37 binary, 14 regression), fixed from OpenML metadata. It excludes every table that the project had used (Section~\ref{sec:supp:c3:excl}).
+The four primary hypotheses are that the violation of documented directions exceeds 0.05 for TabPFN-3.5 and for TabICLv2, that wrong-way decision reversals at the training base-rate reference cut, not an operating threshold, exceed 1 per cent of probe rows, and that the regret of the selection rule of AM-15 on the typical table (pseudo-median) is below 2 per cent. % src: CONF_PLAN_FINAL.md Section 0 Family and 6.5; R6, R7, R18 (no estimate exists, so no LightGBM value is printed beside the first)
+The 2 per cent bar is a convention borrowed by analogy from the project's price vocabulary, not a use-derived threshold; the first author moved the confirmatory bar from 1 to 2 per cent on 2026-12-10 (decision D0054) after a planning power simulation on outcome-seen tables (about 0.19 at 1 per cent against 0.82 at 2 per cent) and after the outcomes of the AM-15 selection check had been seen, before any C-3 table was validated or run. % src: decisions.jsonl D0054, D0066 ruling 2; CONF_PLAN_FINAL.md 2.2 item 2, 2.7 item 2, R12, R20 (past chronology, not an expectation)
+A feature counts as documented when two language-model validators, run without tools after the commitment of the first-stage bundle (stage A), give the same sign and each quotes a passage that holds, in one sentence of a saved source, the feature's name or a frozen alias and a word of a frozen direction lexicon. This is not expert review, and the passage rule is a necessary check that does not show that the sentence states the signed direction. % src: R16, R23
+At most 20 accepted tables are run, and with fewer than 7 no test of the family reaches its level, so C-3 is then estimation only. % src: CONF_PLAN_FINAL.md 6.5.4 (2^-7 = 0.0078 < 0.0125 < 2^-6), 6.10 item 12, R19; c3_constants.py K_MIN_EVAL 7, K_CAP 20
+The first author approved the GPU work on 2026-12-10, before validation, and no C-3 GPU run took place. % src: decisions.jsonl D0055, D0057; KPASS0_PATH_REPORT.md; R17
+
+\subsection{Commitment of stage A}
+The stage-A bundle holds 392 files (card, code, protocol, prompts, eligibility list, alias file, frame file, validator record and pre-commitment data). % src: research/revamp/c3/C3_STAGE_A.sha256 (392 lines)
+Two digests were fixed.
+The protocol digest, the SHA-256 of the 11-line protocol lock file, is
+\begin{quote}{\ttfamily\scriptsize 83c486ba466e084258f34e91ff07e5387fd81e92594665e68710500e294b0efa}\end{quote}
+and the stage-A digest, the SHA-256 of the 392-line stage-A file list, is
+\begin{quote}{\ttfamily\scriptsize 431fdb0db69c9e4da121095c797dd5106790bd847c4d86daa6ed8b96844a6003}\end{quote}
+% src: decisions.jsonl D0063 (c3_protocol_sha256, c3_stageA_sha256, ts 2026-12-11T06:50:18 IST); sha256sum of C3_PROTOCOL_LOCK.sha256 and C3_STAGE_A.sha256 recomputed in S36c; C3_PROTOCOL_LOCK.sha256 11 lines
+The stage-A digest was submitted to three OpenTimestamps calendars at the time T\textsubscript{A} $=$ 2026-12-11 01:20:32 UTC (Unix 1796952032), and all three returned a receipt: \url{a.pool.opentimestamps.org} (date header 01:20:29 GMT), \url{b.pool.opentimestamps.org} (01:20:31 GMT) and \url{finney.calendar.eternitywall.com} (01:20:32 GMT). % src: C3_RECEIPTS_A.json (T_A 1796952032, T_A_utc, records[*].date_header, ok true for 3 of 3)
+The receipt file has the SHA-256
+\begin{quote}{\ttfamily\scriptsize 107b98a09c871ab6cd8d336ad74e479417a78e56d38fd9a3f1aaefd1b686220f}\end{quote}
+% src: C3_RECEIPTS_A.json ots_sha256
+One commitment per stage is enforced by hash-chained rows of the project's decision ledger, whose copies are inside the stage bundles, and by script checks; the stage-A row (D0063) carries the hash of the preceding row. This does not establish as a verified fact that no other commitment existed. % src: CONF_PLAN_FINAL.md R21; decisions.jsonl D0063 (prev_ledger_sha256); REDTEAM_C3_TEXT_S36c.md M7
+No validator call of the validation run preceded T\textsubscript{A}; the run started at 01:21:57 UTC. % src: research/revamp/c3/c3_validate.log l.12; B4
+Calls on a dummy table (the pre-lock canary, 2026-12-10) did, and pilot validator runs on pool tables before stage A cannot be excluded by an external record; they could have changed only which tables were signable. % src: c3_validate.log (canary pre_lock 2026-12-10T19:30:52Z, first pool table 2026-12-11T01:21:57Z); R22
+The own-parser check that each proof chains from the digest to an attestation naming a block height is not a block check, and neither stage is described as verified in this paper before the standard-client check. % src: R25 wording
+\CThreePending{stage-A and stage-B Bitcoin block heights and times, confirmation of every proof by the own parser, standard-client verification (client version, machine type)}
+
+\subsection{Validators, sources and the passage rule}
+The first validator is the Codex command-line client (version 0.162.1; model requested gpt-6-luna, reasoning effort medium; the client reports no model identifier, and 42 of its 51 calls report no reasoning tokens). The second is the Claude Code command-line client (version 2.1.251; model requested sonnet, reported claude-sonnet-5). Each was run with tools disabled, in a clean working directory, one call per table and validator, with two frame-control items per table. % src: research/revamp/c3/C3_VALIDATORS.json (cli_version, model_requested, model_reported); runs/C3-plan/s13_tables/s13_tables.json v1_reasoning_zero (51 calls, 42 with 0 reasoning tokens); REDTEAM_C3_YIELD0.md m3; REDTEAM_C3_TEXT_S36c.md M10
+Neither environment was free of user-level context. The first client loaded about 122 plugin skill names and its user instruction file, which no flag removes; only their hashes are in stage A. The second client was not run in its bare mode; its canary answers report that system messages with account and environment details reached the model. % src: C3_VALIDATORS.json V1 and V2 limits; REDTEAM_C3_YIELD0.md Privacy and (2); REDTEAM_C3_TEXT_S36c.md B3; D0066 ruling 5
+A feature is documented when both validators give the same sign and each quotes a passage that contains, in one sentence of a saved source, the feature's name or a frozen alias and a word of a frozen direction lexicon. % src: R16 wording
+This is a necessary check; it does not show that the sentence states the signed direction, it is not expert review, and the sign file is not independent evidence of direction.
+The frame-control items detect a validator that ignores the frame sentence and not one that answers real features in a semantic frame.
+Table~\ref{tab:c3:val} gives the counts per validator.
+
+\begin{table}[h]
+\centering\small
+\caption{C-3 sign validation, per validator. The recorded part shares are those of the summary file; the corrected rows follow deviation DV3 and a counterfactual in which every passage is found in a perfect fetch (computed by the script \texttt{make\_s13\_tables.py}).}\label{tab:c3:val}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrr}
+\toprule
+ & First validator & Second validator\\
+\midrule
+Features answered & 894 & 891\\
+Answered none & 894 & 880\\
+Signs proposed, passages quoted & 0 & 11\\
+Passages failing the check (recorded) & 0 & 11\\
+Recorded part: passage not in source & 0 of 0 & 11 of 11\\
+Recorded part: no alias, no direction word, not one sentence & 0, 0, 0 & 0, 0, 0\\
+Passages citing a source that could not be obtained (card rule, DV3) & 0 & 9\\
+Passages citing a reference without DOI or URL (card rule, DV3) & 0 & 2\\
+Failing the alias rule in a perfect fetch & 0 & 9\\
+Failing the same-sentence rule in a perfect fetch & 0 & 2\\
+Source unavailable (as recorded) & 0 & 3\\
+Void tables (tool use or malformed output) & 2 & 2\\
+Frame-control failures & 0 & 0\\
+Canary passed (after the lock) & yes & yes\\
+\bottomrule
+\end{tabular}}
+\end{table}
+% src: C3_SIGN_SUMMARY.json validators.V1 and V2 (answered, none, passages, passages_failed, failed_by_part, share_failed_by_part, source_unavailable, void, frame_control_failures, canary); REDTEAM_C3_YIELD0.md answer (1) (perfect fetch 9 no_alias, 2 not_same_sentence) and M3 (9 of 11 source unavailable under the card, 2 cite no DOI or URL); void tables: REDTEAM_C3_YIELD0.md (15 and 46913 for the second, 46911 and 46913 for the first)
+The first validator gave none for every feature of its valid answers (its two void answers proposed signs without a citation), so no sign was shared and the count of accepted tables does not depend on the passage rule or the fetch.
+
+\begin{table}[h]
+\centering\small
+\caption{C-3 source fetches, all over one private Wi-Fi network with no proxy configured (identifier withheld for privacy, kept in the stage-B bundle), with the user agent \texttt{PRP4-C3-source-fetch/1.0}. Time is the last attempt; a source that returned HTTP 403 was tried three times, at 0, 60 and 600 s (first attempt of the first source 01:37:42 UTC).}\label{tab:c3:fetch}
+\resizebox{\textwidth}{!}{\begin{tabular}{llrrll}
+\toprule
+Publisher & HTTP & Text (bytes) & Recorded & Card rule & Time (UTC)\\
+\midrule
+ACM & 403 & 0 & unavailable & unavailable & 01:47:42\\
+Elsevier & 200 & 72 & ok & unavailable (redirect stub) & 01:51:13\\
+APA PsycNet & 200 & 178 & ok & unavailable (page shell) & 01:51:17\\
+Taylor \& Francis & 403 & 0 & unavailable & unavailable & 02:01:18\\
+SAGE & 403 & 0 & unavailable & unavailable & 02:11:19\\
+Springer & 200 & 312 & ok & unavailable (bot challenge) & 02:20:27\\
+\bottomrule
+\end{tabular}}
+\end{table}
+% src: research/revamp/c3/sources/INDEX.csv (http_status, utc, outcome, attempts 3, attempt_log first attempt 2026-12-11T01:37:42Z); extracted text sizes from the .txt files (72, 178, 312 bytes); card-rule column: REDTEAM_C3_YIELD0.md M3 (snapshots: Springer Client Challenge, APA SPA shell, Elsevier meta-refresh redirect); R26
+All fetches ran over one private Wi-Fi network with no proxy configured; its identifier, recorded with every fetch, is withheld for privacy and is kept in the stage-B bundle. Fetch attempts ran on 2026-12-11 between 01:37:42 and 02:20:27 UTC; three sources failed with HTTP 403 on all three attempts, and three returned script-wall pages (a redirect, an application shell and a bot challenge) that were recorded as obtained (DV3). % src: sources/INDEX.csv (attempt_log, utc, outcome); D0066 ruling 1; REDTEAM_C3_TEXT_S36c.md B1, B2, m1
+
+\subsection{Rejections by reason and the metadata profile of the 51 tables}
+None of the 51 tables passed: the number accepted is 0 and the yield is 0 of 51; 42 tables had no agreeing sign, 6 had no eligible feature column and 3 had a void output. The first validator answered none for all 894 features of its valid answers, and the second proposed 11 signs with quoted passages that the first did not share; all 11 failed the passage check. No table was scheduled, no hypothesis of C-3 was analysed, and C-3 is estimation only. % src: C3_SIGN_SUMMARY.json (K_pass 0, yield_share 0.0, rejections 42, 6, 3; validators V1 and V2); R19
+Table~\ref{tab:c3:rej} gives the rejection reasons with counts and, for each reason, the profile of the tables in task type, number of rows and number of features.
+No table was accepted, so there is no accepted group to compare with the rejected ones.
+
+\begin{table}[h]
+\centering\small
+\caption{The 51 tables of the C-3 list by rejection reason. Rows are those of the OpenML record before the 3,000-row cap; features are from the same record; the column count is that of the eligible feature columns that the validators were asked about.}\label{tab:c3:rej}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrrr}
+\toprule
+Reason & Tables & Binary, regression & Rows, median (range) & Features, median (range) & Eligible columns\\
+\midrule
+No agreeing sign & 42 & 29, 13 & 13,842 (500 to 10,000,000) & 18.5 (3 to 100) & 885\\
+No eligible column & 6 & 5, 1 & 5,343.5 (576 to 32,769) & 20.5 (9 to 86) & 0\\
+Validator output void & 3 & 3, 0 & 748 (699 to 10,000) & 9 (4 to 10) & 19\\
+Accepted & 0 & 0, 0 & & & \\
+All tables & 51 & 37, 14 & 10,999 (500 to 10,000,000) & 18 (3 to 100) & 904\\
+\bottomrule
+\end{tabular}}
+\end{table}
+% src: C3_REJECTIONS.csv (reason per id) joined with c3_eligibility_final.csv (task, n, p) and C3_FRAMES.csv (n_eligible), computed in S36c with python -I; C3_SIGN_SUMMARY.json rejections (42, 6, 3, 0 in every other class); six tables with no eligible column: 3, 50, 546, 4534, 46905, 46969; void tables: 15, 46911, 46913
+Six tables had only nominal features besides the target (identifiers 3, 50, 546, 4534, 46905 and 46969), and the validators were asked only about the two frame-control items there. % src: REDTEAM_C3_TEXT_S36c.md m3 (validator_raw/3_V1.json)
+Tables with anonymous columns reach the reason of no agreeing sign by the rule of the card.
+
+\subsection{The excluded identifiers}\label{sec:supp:c3:excl}
+The list excludes 15 identifiers that the project had used: 41021, 44958, 44969, 44973, 44975, 44976, 44978, 44980, 44981, 44989, 44993, 45402, 46907, 46928 and 46931. % src: c3_eligibility_final.csv removal_reason previously_used_by_project (15 rows)
+It excludes 5 further tables that are copies of a used source: 42731 (of 44989), 46923 (of 44979), 46942 (of 44983), 46949 (of 44963) and 46961 (of 44964). % src: c3_eligibility_final.csv removal_reason same_source_as_previously_used (5 rows)
+Besides these, it excludes the 27 study tables, the 11 development tables and 16 same-source or near-source copies of them (9 of study tables, 5 of development tables and 2 near-source). % src: runs/C3-plan/s13_tables/s13_tables.json exclusions
+The list was built from OpenML metadata alone, and its SHA-256 begins e963616f (full value in the stage-A file list). % src: CONF_PLAN_FINAL.md Section 0 (SHA-256 e963616f577c94372ad0c26640edb7fdb1395cf511a8c7defd7c2595bcbde25f); first 8 hex characters only
+
+\subsection{Run record and the assertions that rest on the team}
+The validators ran after stage A, after a canary on a dummy table had passed for both, one table at a time under a resume rule: a table interrupted before completion would have been discarded and rerun, and a recorded table was never rerun.
+The run had 0 interruptions, 0 tables rerun and 0 reruns whose answers differed from the discarded ones. % src: C3_SIGN_SUMMARY.json (interruptions 0, tables_rerun 0, reruns_differ 0); c3_validate.log (resume: 0 tables complete, 0 interrupted units moved); CONF_PLAN_FINAL.md 6.10 resume rule; R22
+The authors confirm, on 2026-12-17, that no person or session read the validator outputs or the staging directory of a unit before its completion marker existed and that no kill of the runner was used to resample a validator; this is an assertion and is not externally verifiable. No foundation-model or tree output exists for a pool table, because no table passed the validation, none was drawn and no C-3 main run directory was created. % src: owner confirmation in chat 2026-12-17 (points 1 and 2 only); CONF_PLAN_FINAL.md R22, 6.14 item 15; D0066 ruling 4; C3_SIGN_SUMMARY.json (K_pass 0); runs/ holds no C3-main directory
+The runner log is consistent with the first two points: it records one start (01:21:57 UTC, no table complete, no interrupted unit), 102 first-attempt calls and no retry; it does not verify the staging rule. % src: REDTEAM_C3_TEXT_S36c.md Part 5 (c3_validate.log: one resume line, no attempt 2)
+No change to a stage-A item was recorded (the void log of C-3 was never created), a re-hash of the 392 stage-A files matched the stage-A file list (0 mismatches), and no run-code amendment (C3-AM-n) was made. % src: research/revamp/c3/C3_VOID_LOG.jsonl absent (checked S36c); KPASS0_PATH_REPORT.md (no R-C2 amendment)
+
+\subsection{Deviations DV1 to DV4}
+\paragraph{DV1.}
+The feature matrix of pool table 41147 was read in full by two test runs on 2026-12-11, shortly before 00:27 and from 00:27:42 IST, before stage A, for a shape check only: 26 eligible columns and 3,000 rows. % src: runs/C3-plan/DEVIATIONS.md DV1 (what, when)
+No model was fitted, no statistic was computed, nothing was displayed, no result file was written, and the temporary files were removed; the test now runs on a synthetic table. % src: DEVIATIONS.md DV1 (what was not done, clean-up, fix)
+\paragraph{DV2.}
+The proof request of the draw script used the submission host, which the pool aggregators answer with 404 for every commitment, so the dummy digest of the latency check looked unconfirmed. % src: DEVIATIONS.md DV2 (what)
+The script now requests each proof from the address in the receipt's pending attestation, accepted only for a short allow-list of hosts, and the dummy check confirmed all three proofs on 2026-12-11 at 01:12:23 to 01:12:30 UTC. % src: DEVIATIONS.md DV2 (fix, run); research/revamp/c3/dummy/latency.json (attempt times 01:12:23Z)
+The recorded latencies, 44,931.5 s, 44,934.5 s and 44,937.8 s, are times at which a proof was seen, not times of attestation. % src: DEVIATIONS.md DV2 (latency as computed)
+The record supports this bracket on the upgrade latency: lower bounds from block-header times of 2,721 s (blocks 979550, two calendars) and 8,616 s (block 979566, the third), accurate to about 2 hours; a first sighting of the third calendar's proof at about 10,814 s; and an upper bound of about 44,930 s. % src: DEVIATIONS.md DV2 (controller ruling on red-team N27; REDTEAM_CODECHECK_C3.md Re-check Update 4e N27); R25
+Every bound falls below the 24 hours that separate T\textsubscript{B} from the drand round, so the margin holds under each; each figure may understate the latency by up to about 4 s, because one submission time, written after all three submissions, is used. % src: DEVIATIONS.md DV2 (24 h gap)
+\paragraph{DV3.}
+Three of the six source fetches were recorded as obtained although the pages were publisher script walls with 72, 178 and 312 bytes of text; the plan treats such a source as unavailable. % src: DEVIATIONS_POST_A.md DV3; INDEX.csv
+The per-part shares of Table~\ref{tab:c3:val} are therefore misreported in the summary file; the count of accepted tables is not affected, and no stage-A file or code was changed. % src: DEVIATIONS_POST_A.md DV3 (effect, handling)
+\paragraph{DV4.}
+The plan took its yield assumption from the hand-selected tables of the main study and no end-to-end pilot of validator, passage rule, fetch and alias check on non-pool tables checked it.
+The canary before the lock had already shown both validators answering none for an obvious direction, and the design review, the authors included, did not act on it, so the protocol could hardly have accepted the 7 tables that any C-3 test needed. % src: DEVIATIONS_POST_A.md DV4 (R24); C3_OUTCOME_MEMO.md section 4; no planning figure is printed (R11)
+
+\subsection{Reading of the zero and the K = 0 code path}
+Two language-model validators without tools had to quote a verbatim source sentence from memory; the first answered none for every feature, which alone fixed the count at zero, and every passage of the second fails the alias or same-sentence rule even under a perfect fetch. Three of six publishers refused the fetch, which used a custom user agent; whether a browser-like agent would have obtained the text was not checked. The zero is a property of this protocol and not a measurement of how documented the directions of the pool are. % src: REDTEAM_C3_YIELD0.md claims 2 and 6, unknowns; REDTEAM_C3_TEXT_S36c.md M3
+The hand-selected sign yield of 14 of 31 tables differs from C-3 in at least five ways (human reading against tool-less validators, full-text access against a blocked fetch, matching rules, table selection, one validator against two), so no single cause is named. % src: sections/data.tex l.13-14; C3_OUTCOME_MEMO.md section 4; m9
+A check on scratch copies found that the stage-B manifest, the draw (K 0, empty run set), the launcher (no GPU unit) and the analysis (estimation only, yield 0 of 51) all complete on a K = 0 world, so no run-code amendment was needed; one dry-run helper fails when its table list is empty, outside the production path. % src: runs/C3-plan/KPASS0_PATH_REPORT.md (steps a to d; defects 1 and 2)
+The round of the drand beacon orders accepted tables only for the cap of 20 and the cost stop; with no accepted table it cannot change the run set, which is empty. % src: CONF_PLAN_FINAL.md R10; KPASS0_PATH_REPORT.md (run set empty); REDTEAM_C3_TEXT_S36c.md M8
+The first author approved the GPU work on 2026-12-10, before validation, and no C-3 GPU run took place. % src: decisions.jsonl D0055, D0057; KPASS0_PATH_REPORT.md (no GPU unit); R17
+Two limits of the design apply to any later reading of C-3. The 2 per cent bar is a convention borrowed by analogy from the project's price vocabulary, not a use-derived threshold; the first author moved it from 1 to 2 per cent on 2026-12-10 (decision D0054) after a planning power simulation on outcome-seen tables (about 0.19 at 1 per cent against 0.82 at 2 per cent) and after the outcomes of the AM-15 selection check had been seen, before any C-3 table was validated or run. A direction counted as documented when two language-model validators gave the same sign and each quoted a passage that contains, in one sentence of a saved source, the feature's name or a frozen alias and a word of a frozen direction lexicon; this is not expert review, and the passage rule does not show that the sentence states the signed direction. % src: REDTEAM_C3_TEXT_S36c.md Re-check S36g G1(b); decisions.jsonl D0054, D0066 ruling 2, D0068; CONF_PLAN_FINAL.md R12, R16, R20
+
+\subsection{Unregistered pilots of a full-text sign reading}
+After the zero, the first author had sign reading piloted on tables outside the pool, to judge whether a later registered family (C-4) could reach the 12 tables that the deciders' routes required. Two language-model readers with web tools worked independently, saved every source they quoted, and a script checked each quote against the saved text; no pool table was read, no model was fitted and nothing was committed. % src: runs/C4-pilot/PILOT_PROTOCOL.md; runs/C4-pilot2b/PILOT2B_PROTOCOL.md; decisions.jsonl D0067, D0069
+On 10 binary and regression tables that the project had used, under the rules planned for C-4 (numeric columns only, an explicit quote from a primary source, no direction read off an analysis of the same data), both readers agreed on one table; an earlier reading of the same 10 tables under looser rules gave four, and a first pilot on 10 multiclass tables gave three under looser rules and at most one under C-4's. % src: runs/C4-pilot2b/PILOT2B_RESULT.md (1 of 10); runs/C4-pilot2/PILOT2_RESULT.md (4 of 10); runs/C4-pilot/PILOT_RESULT.md and C4_CARD_v1.md Section 0 (3 of 10; 1 or 0 of 10 under C-4 rules)
+The first author stopped C-4 before its commitment (decision D0073). The pilots, the C-4 card drafts and their reviews are in the project archive. % src: decisions.jsonl D0073; research/revamp/design/C4_CARD_v3.md
+
+\subsection{Items that are pending}
+The following items do not exist yet and are not estimated: the stage-B bundle (sign file, sources, transcripts, rejection log and the stage-A digest) and its digest, T\textsubscript{B}, the calendar receipts of stage B, the drand round R* and any fallback fetch, the chain check of the ledger copies for late inserts, the confirmation of every proof, the Bitcoin block heights and times of both stages, and the verification with the standard client.
+\CThreePending{stage B and verification: digest, T\textsubscript{B}, R*, block heights and times, client version}
+% src: C3_OUTCOME_MEMO.md sections 3 and 4 (stage B waits for the owner); R21, R25
+
+\input{sections/sup_moved_A}
+\input{sections/sup_moved_B}
+
+\section{LimiX-2 as a second confirmatory foundation model (AM-19)}\label{sec:supp:am19} % S40 (PRP4-S40 writer). Sources: runs/C02-am19-analysis/H1X.md and h1x.json (numbers; key on each line); research/revamp/design/AM19_SECOND_MODEL_PROPOSAL.md s1 to s10; research/revamp/decisions/C02_POST_FREEZE_RECORD.md Record AM-19 to AM-19e and the two budget decisions; research/revamp/HANDOFF_S41_AM19.md (GPU hours, unit counts). Tables generated by make_am19_tables.py.
+This section gives the design, the run record, the self-checks and the per-table values of amendment AM-19, which tests a second foundation model, LimiX-2 \citep{limix2026}, on the audit of H1.
+The result is in the Results section of the main text; nothing here changes it.
+
+\subsection{Design}
+Arm A25 is LimiX-2 at the default configuration of its package for regression and classification, without tuning or retrieval, unconstrained and as a base arm only. % src: plan s2 (arm A25 "at its package default regression/classification configuration (*_noretrieval_v2.json), no tuning, unconstrained, base arm only")
+It runs on the 13 tier-A tables of H1 (UCI-304 is out by the registered missing-arm rule, so every contrast with TabPFN-3.5 is paired).
+The other settings are seeds 0 to 2, five folds, the registered 200 probe rows, the $k=50$ neighbour grid, tolerance $10^{-3}$ and the TabPFN-3.5 flat-row floors, which gives 39 units. % src: plan s2; AM19_STAGING_BRIEF_S40.md item 2 (k = 50, 200 probe rows, tolerance 1e-3, 13 tables x 3 seeds = 39 units)
+The registered value is the prediction at chunk size 512 with no shift.
+The estimand is the median over tables of the violation pair rate; the decision rule is that of H1 without the ensemble-size gate, because only the default configuration is run, with a count-rule minimum of 8 tables and a refutation maximum of 5 for $m=13$. % src: h1x.json primary (count_min 8, refute_max 5); plan s2, s7.1, s7.2
+The drop rules that can be computed from the stored curves apply as for H1.
+Each lowers SUPPORT by one level at most: the tolerance rule (table-specific ten times the TabPFN-3.5 floors), the concordance set (drop 46929, drop 46919, tolerance $10^{-2}$), the source-stratum check and the missingness rule. % src: plan s7.3
+None fires: the tolerance rule gives $0.344$ ($0.269$ to $0.416$, all 13 tables above $0.05$), dropping 46929 or 46919 gives $0.347$ on 12 tables, the class-B tables give $0.348$, and no table was dropped by the missing-arm rule. % src: h1x.json tol_alt_10x (est 0.34383, lo 0.26944, hi 0.41624), ladder.rules (without_46929 est 0.34670; without_46919 est 0.34666; source-stratum b_only_est 0.34777; missingness: no table dropped) and concordance
+The four-test Holm reading is descriptive: the $p$-values are $1.22\times10^{-4}$ (H1), $1.22\times10^{-4}$ (H1x), $2.44\times10^{-4}$ (H1c) and $0.139$ (H2b) against the thresholds $0.0125$, $0.0167$, $0.025$ and $0.05$, so H1, H1x and H1c reject and H2b does not. % src: h1x.json holm_four (p and thresholds); H1X.md "Multiplicity"
+Under the null the probability that H1x is declared SUPPORT is at most $0.05$ by the exact test and at most $0.025$ in fact, and there is no joint control of F1 and F2, whose union bound is $0.10$. % src: h1x.json guarantee; plan s7.5
+
+\subsection{Run record and budget decisions}
+The run holds 39 main units, 13 tables $\times$ 3 seeds, with no error and no dropped table, and 12 exploratory own-model jitter units; the thirteenth jitter unit (table 46929) was skipped when the hard stop arrived. % src: HANDOFF_S41_AM19.md State (39 main units, 12 exploratory own-model jitter units, 46929 jitter skipped at the 06:00 stop, 0 errors); h1x.json table_states (13 complete), dropped []
+The run used about 44 GPU hours (39 main units 38.8 h, 12 jitter units 5.6 h; sum of the recorded execution times). % src: runs/C02-am19/results/*.status.json exec_s and floors_own/*.json exec_s (gate audit GATE_AM19_PAPER_S40.md fix R1: 38.79 h + 5.63 h = 44.4 h)
+The plan stops the run for the owner's decision when the projected cost exceeds 8 GPU hours, and the launch used a budget setting of 32 GPU hours.
+The larger tables ran much slower than the smallest table that timed the projection, and table 46950 took 15,227 s per unit against a projected 9,664 s. % src: plan s8.5 (above 8 GPU h: stop and ask) and s10.2 (the timing unit is the smallest table); record AM-19d ("32 GPU-h budget") and AM-19 budget decision (46950: 15,227 s per unit, projected 9,664 s)
+Following the stop-and-ask rule, the owner chose to continue; the budget setting was raised from 32 to 48 and then to 60 GPU hours at launch, and the hard stop of 2026-12-19 19:30 IST was moved to 2026-12-21 06:00 IST by AM-19d and AM-19e. % src: record AM-19 budget decision, budget decision 2, AM-19d, AM-19e (32 to 48 to 60 GPU h; 19:30 on 12-19 to 06:00 on 12-21); HANDOFF_S41_AM19.md "Budget decisions"
+These are operating parameters and guard changes that were fixed before the outcome of any later unit could affect them, since no violation rate was read before the analysis script ran. % src: plan s3 (order: no peeking); record AM-19d, AM-19e ("No band, class word, statistic, threshold, unit, seed, order, cost rule ... changed")
+The owner delegated the decisions of 2026-12-20 to the controller, and they are recorded in the post-freeze record. % src: record AM-19 budget decision 2 ("Under the owner's delegation"); decisions/OWNER_DELEGATION_2026-12-20.md
+
+\subsection{Adapter changes and the void build attempts}
+The frozen interpreter has no Triton package, and the LimiX-2 code imports it unconditionally.
+The adapter therefore installs an import-only stub of the package and sets the RMS normalisation to the PyTorch implementation in the in-memory configuration of the checkpoint, with no edit of any file, no download and no installation into the interpreter. % src: plan s10.1 (stub and rmsnorm_impl='torch' in the in-memory checkpoint config)
+The plan expects the difference between the PyTorch normalisation and the Triton kernel to be at rounding level, and the run record keeps the count of changed configuration keys and the value before the patch.
+Two attempts of unit 982, seed 1, failed on 2026-12-18 at about 23:36 IST during model construction, with the error that the stub package had no module specification, because the stub was installed before CUDA had been initialised (AM-19c fixes the order). % src: record AM-19c (two failed attempts of unit 982 seed 1, launch 2026-12-18 23:36 IST, DeferredCudaCallError triton.__spec__ is None; fix torch.cuda.init() before install_triton_shim())
+They failed before any fit or prediction, for a code defect.
+The controller therefore decided, before any prediction existed, that they are void and count neither towards the two attempts of abort rule A4 nor towards the load-failure rule A1; the two error files contain tracebacks only and are kept unmodified. % src: record AM-19c part (2); plan s8.4 and s8.6
+An independent review passed the fix. % src: audits/GATE_AM19C_BUILD_S40.md PASS
+
+\subsection{Chunk dependence and the self-checks}
+The classification configuration of LimiX-2 has 32 preprocessing pipelines (regression 8), and 8 of the classification pipelines fit a standardiser on the training rows together with the query chunk; regression is chunk-invariant to $10^{-6}$. % src: H1X.md "Self-check numbers beside H1x"; plan s10.3
+About one grid curve in 23 straddles a chunk boundary, because 512 is not a multiple of 22, and the effect of this dependence on the violation rate was not measured. % src: H1X.md (same paragraph); the earlier reviewer estimate of at most 0.1 percentage point is not used because it was not measured (S41, referee fix M4)
+Three self-checks read loss, determinism and chunk invariance, and never a violation rate.
+On all 39 units the loss of LimiX-2 was below that of the constant arm and the repeated prediction was identical.
+The abort test for gross chunk failure (a maximum difference of at most 0.10 of the range between chunk 128, chunk 512 and chunk 512 shifted by 37 rows) passed on all 39. % src: H1X.md "Self-check numbers" (loss below A20 on 39; determinism passed on 39; chunk gross-failure test passed on 39); plan s8.1, s9.1; h1x.json selfchecks
+The stricter diagnostic of 0.01 of the range, kept from the frozen rule, passed on 19 of the 39 units; the largest difference was $0.061$ and the largest share of a range $0.049$. % src: H1X.md (diagnostic 0.01 passed on 19; max d0 0.06078, max d0 share of the range 0.04911)
+Because the registered estimand is the value at chunk 512 with no shift, a chunk dependence of this size is a limit on the precision of the per-table rates and does not change the registered quantity.
+
+\subsection{Per-table values and the exploratory jitter}
+Table~\ref{tab:am19:vpr} gives the 13 per-table values of LimiX-2 beside TabPFN-3.5, unconstrained LightGBM and TabICLv2.
+The leave-one-table-out medians of H1x range from $0.341$ (without 1068 or 46950) to $0.366$ (without 44972); the medians at tolerance $10^{-2}$ and $10^{-6}$ are $0.325$ and $0.354$. % src: h1x.json descriptive.leave_one_table_out (min 0.34093 loo_1068; max 0.36626 loo_44972; loo_46950 0.3409 per H1X.md) and descriptive.tolerance
+By evidence class of the sign, all five class-D tables (1050, 1068, 1480, 1510 and 44972) and all eight class-B tables exceed the anchor, and the class-B median is $0.348$; no class-D median was computed, because the frozen analysis does not hold one and no new analysis was run. % src (S41): h1x.json per_table cls and above_anchor; strata_B est 0.34777
+Table~\ref{tab:am19:jitter} compares the numerical jitter floor of LimiX-2 with the TabPFN-3.5 floors on 12 tables.
+The absolute floor of LimiX-2 is 9 to 643 times that of TabPFN-3.5 on the five tables where the TabPFN-3.5 floor is not zero, and it is above $10^{-4}$ on all 12 tables.
+This is context for the tolerance of $10^{-3}$ and was never used in a class word or an estimate of H1x. % src: h1x.json own_model_jitter (ratios 9.25 to 643 on the tables with a nonzero A1 floor; own_above_1e4 true on 12 of 12 tables, five tables with a nonzero A1 floor); plan s9.2 (tolerance context only)
+The tolerance sensitivity of H1x at $10^{-2}$ is the registered way to read this: it lowers the median to $0.325$ and leaves 13 of 13 tables above the anchor.
+
+\input{sections/am19_tables}
+\clearpage
+
+\subsection{Limits that AM-19 leaves and the licence}
+LimiX-2 was chosen with the TabPFN-3.5 and TabICLv2 outcomes known, H1x was registered by amendment after those outcomes, and its support was therefore expected; it is confirmatory, it adds breadth across one further model family, and it is not independent evidence of a new kind.
+The pretraining overlap of the checkpoint with the 13 tables is not verified beyond the published description of synthetic structural-causal-model pretraining. % src: plan s1 ("The choice is made with TabICLv2 and TabPFN-3.5 outcomes known; the paper says so"); plan s6 (Not verified: pretraining overlap with these tables beyond the SCM-only description)
+H1x uses the main probe grid only, and the repair and price analyses were not run for LimiX-2. % src: plan s3 (Not run: repairs, price, other k, marginal grid, other LimiX configurations, fine-tuning, any further model)
+The checkpoint is \path{stable-ai/LimiX-2} (Hugging Face commit \path{de07b679e74a41b50b9de18251a8fa245e537440}; 1,625,774,719 bytes; SHA-256 \path{ed01f7a0a18d25451bc9d1058b479ba6b68048aa1ebde06156c8fcfaf8b8fe81}), used under the StableAI LimiX Non-Commercial License. % src: record AM-19 (checkpoint commit, size, sha256, licence)
+Built with StableAI LimiX. The checkpoint is not redistributed with the code, the results or the archive.
+
+\bibliographystyle{elsarticle-num-names}
+\bibliography{refs_c02}
+\end{document}

@@ -1,0 +1,49 @@
+\begin{table}[!htb]\centering\footnotesize
+\caption{Exploratory AM-16/AM-17: violation pair rate (VPR) per table, 14 tier-A tables. TabPFN-3.5 is the signed H1 value (arm A1); TabICLv2 is arm A13 (8 estimators; A1 uses 2). $d$ is TabICLv2 minus TabPFN-3.5 (G-2). Residual VPR is that of the repaired TabICLv2 arms (G-3), read at all three seeds on the four single-feature tables only; PAVA is isotonic projection on the grid, sort is monotone rearrangement and A15 is prediction rule reshaping. A dagger marks the four tables rerun in AM-17 with the corrected neighbour set. Dashes mark a value that the frozen design does not provide.}\label{tab:am16:vpr}
+\begin{tabular}{lrrrrrr}\toprule
+Table & TabPFN-3.5 & TabICLv2 & $d$ & PAVA & Sort & A15\\\midrule
+1050 & 0.431 & 0.511 & +0.080 & 0.000 & 0.000 & 0.505\\
+1068 & 0.530 & 0.610 & +0.081 & 0.000 & 0.000 & 0.602\\
+1480 & 0.247 & 0.117 & $-$0.130 & -- & -- & --\\
+1510 & 0.422 & 0.377 & $-$0.045 & 0.000 & 0.000 & 0.339\\
+44972 & 0.157 & 0.016 & $-$0.141 & -- & -- & --\\
+1590 & 0.296 & 0.271 & $-$0.025 & -- & -- & --\\
+42192 & 0.203 & 0.264 & +0.061 & -- & -- & --\\
+46919 & 0.296 & 0.284 & $-$0.012 & 0.000 & 0.000 & 0.248\\
+46932 & 0.388 & 0.311 & $-$0.077 & -- & -- & --\\
+UCI-304 & -- & 0.324 & -- & -- & -- & --\\
+196$^\dagger$ & 0.266 & 0.172 & $-$0.094 & -- & -- & --\\
+982$^\dagger$ & 0.372 & 0.159 & $-$0.213 & -- & -- & --\\
+46929$^\dagger$ & 0.387 & 0.293 & $-$0.094 & -- & -- & --\\
+46950$^\dagger$ & 0.465 & 0.454 & $-$0.011 & -- & -- & --\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[!htb]\centering\footnotesize
+\caption{Exploratory AM-16/AM-17: change in loss from the repair of TabICLv2 (G-4), in per cent of the unrepaired loss, ratio of seed means, on the 4 single-feature tables only (the four AM-17 rerun tables are not part of this table). The median hides table 1510, whose unrepaired loss is small.}\label{tab:am16:loss}
+\begin{tabular}{lrrr}\toprule
+Table & PAVA & Sort & A15\\\midrule
+1068 & +0.5 & +1.0 & +1.4\\
+1050 & $-$0.3 & $-$0.1 & +0.4\\
+1510 & +20.2 & +34.3 & +34.6\\
+46919 & +2.0 & +2.0 & +0.1\\
+\midrule
+Median & +1.3 & +1.5 & +0.9\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[!htb]\centering\footnotesize
+\caption{Exploratory AM-16/AM-17: the three runs side by side. The AM-16 first run dropped table 42192 under a cell rule stricter than the one of H1 (fix 2); it is superseded and is not a result. G-1: tables above 0.05 of $n$, median per-table VPR with its exact 95\% interval over the tables. G-2: tables where TabICLv2 is above and below TabPFN-3.5, $n_2$, and the median difference.}\label{tab:am16:runs}
+\setlength\tabcolsep{4pt}\begin{tabular}{lccc}\toprule
+Quantity & \shortstack{AM-16 first run\\(superseded)} & \shortstack{AM-16\\plan-conforming} & AM-17\\\midrule
+Tables & 9 & 10 & 14\\
+G-1 above 0.05 of $n$ & 8 of 9 & 9 of 10 & 13 of 14\\
+G-1 median [exact interval] & 0.313 [0.164, 0.461] & 0.304 [0.190, 0.441] & 0.293 [0.211, 0.389]\\
+G-2 above / below, $n_2$ & 2 / 6, 8 & 3 / 6, 9 & 3 / 10, 13\\
+G-2 median difference & $-$0.035 & $-$0.025 & $-$0.045\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[!htb]\centering\footnotesize
+\caption{Exploratory AM-17 (G-5): TabICLv2 VPR on the four tables rerun with the corrected neighbour set, beside the pre-correction value from the main run. The pre-correction values are superseded and enter no pooled statistic (G-1, G-2 and the medians use the corrected values only).}\label{tab:am17:g5}
+\begin{tabular}{lrrr}\toprule
+Table & Corrected (AM-17) & Pre-correction, superseded & Above 0.05 (corrected)\\\midrule
+196 & 0.172 & 0.172 & yes\\
+982 & 0.159 & 0.153 & yes\\
+46929 & 0.293 & 0.170 & yes\\
+46950 & 0.454 & 0.434 & yes\\
+\bottomrule\end{tabular}\end{table}

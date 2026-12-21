@@ -1,0 +1,182 @@
+{
+ "rows": [
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "alcohol",
+   "metric": "vpr",
+   "value": 0.10813298055907052,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "alcohol",
+   "metric": "vpr_mass",
+   "value": 0.005515748761102004,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "alcohol",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "alcohol",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "volatile_acidity",
+   "metric": "vpr",
+   "value": 0.0601897608222969,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "volatile_acidity",
+   "metric": "vpr_mass",
+   "value": 0.002267431888493115,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "volatile_acidity",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "volatile_acidity",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "44972",
+   "seed": 1,
+   "arm": "A25",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.6265354696538958,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "alcohol",
+  "volatile_acidity"
+ ],
+ "device": "cuda",
+ "curves_file": "44972__s1__a25_limix.curves.npz",
+ "k": 50,
+ "arm_label": "A25",
+ "n_train": 1087,
+ "K": 16,
+ "flat_floor_used": 1.1748542264315916e-05,
+ "limix": {
+  "seed": 1,
+  "device": "cuda",
+  "arch_version": "2.0",
+  "model_sha256": "ed01f7a0a18d25451bc9d1058b479ba6b68048aa1ebde06156c8fcfaf8b8fe81",
+  "model_bytes": 1625774719,
+  "task": "reg",
+  "config_file": "reg_default_noretrieval_v2.json",
+  "config_md5": "2e8c9c8131ee3a20a9bf576a73437638",
+  "chunk": 512,
+  "deterministic": false,
+  "n_pipelines": 8,
+  "softmax_temperature": 0.9,
+  "mix_precision": true,
+  "test_batch_mode": "full_first",
+  "test_batch_size": 16384,
+  "seed_predictor": 1,
+  "predictor_module": "inference.v2_0.predictor",
+  "versions": {
+   "python": "3.14.3",
+   "numpy": "2.4.2",
+   "torch": "2.11.0+cu130",
+   "limix": "2.0.0",
+   "kditransform": "1.2.0",
+   "nvtx": "0.2.17"
+  },
+  "triton_shim": true,
+  "rmsnorm_impl": "torch",
+  "rmsnorm_keys_changed": 1
+ },
+ "x_pairing_grids": 10,
+ "selfcheck": {
+  "loss": {
+   "loss_a25": 0.6265354696538958,
+   "loss_a20": 0.8110915761973055,
+   "passed": true
+  },
+  "determinism": {
+   "max_abs_diff": 0.0,
+   "tol_abs": 0.00011748542264315915,
+   "bit_equal": true,
+   "passed": true
+  },
+  "chunk": {
+   "d0": 0.002556478947559171,
+   "d_128": 0.002556478947559171,
+   "d_shift": 0.0008503508510528945,
+   "prediction_range": 2.7132373259862526,
+   "d0_share": 0.0009422245975588957,
+   "tol_abs": 0.27132373259862524,
+   "tol_share": 0.1,
+   "diag_tol_abs": 0.027132373259862525,
+   "diag_tol_share": 0.01,
+   "passed": true,
+   "diag_passed": true
+  },
+  "passed": true,
+  "abort_rule_a1": false,
+  "input_rows": 1320
+ },
+ "n_estimators_resolved": 8,
+ "exec_s": 361.3128798007965,
+ "peak_uss_gb": 3.4149017333984375,
+ "memory_limits": {
+  "cap_gb": 14.0,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 8.0
+ },
+ "cuda_guard": {
+  "locks": {
+   "lock_files": [
+    "prp4-am19.lock"
+   ],
+   "md_holder": "PRP4-S40",
+   "held_by": "PRP4-S40"
+  },
+  "free_vram_gb": 11.66,
+  "used_vram_gb": 0.0
+ },
+ "wall_s": 364.04618763923645,
+ "unit": "44972__s1__a25_limix",
+ "table": "44972",
+ "tier": "A",
+ "seed": 1,
+ "item": "a25_limix",
+ "arm": "limix"
+}

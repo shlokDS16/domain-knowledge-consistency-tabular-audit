@@ -1,0 +1,111 @@
+Traceback (most recent call last):
+  File "C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\torch\cuda\__init__.py", line 489, in _lazy_init
+    queued_call()
+    ~~~~~~~~~~~^^
+  File "C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\torch\cuda\__init__.py", line 1792, in _register_triton_kernels
+    has_triton = importlib.util.find_spec("triton") is not None
+                 ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<frozen importlib.util>", line 110, in find_spec
+ValueError: triton.__spec__ is None
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 526, in run_loop
+    rec = execute(u)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 811, in execute
+    rec = execute_a25(u, table, sign_rows, a.device, out, probe=a.probe, predictor_factory=factory)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 429, in execute_a25
+    predictor, meta = predictor_factory(ctx.task, unit.seed, device)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 796, in factory
+    return L.build_predictor(task, seed, device, deterministic=a.limix_deterministic, mix_precision=not a.limix_fp32)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_limix.py", line 266, in build_predictor
+    pred = LimiXPredictor(device=torch.device(device), model_path=ckpt_path, inference_config=str(config_path(task, limix_root)), seed=int(seed),
+                          deterministic=bool(deterministic), mix_precision=bool(mix_precision), ckpt=ckpt)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\inference\predictor.py", line 84, in LimiXPredictor
+    return predictor(*args, **kwargs)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\inference\v2_0\predictor.py", line 551, in __init__
+    self.model, self.model_config = _load_model_for_predictor(
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model_path=model_path,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        deterministic=deterministic,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\inference\v2_0\predictor.py", line 355, in _load_model_for_predictor
+    return _load_once()
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\inference\v2_0\predictor.py", line 349, in _load_once
+    return load_from_checkpoint(
+        ckpt, mask_prediction=False, deterministic=deterministic
+    )
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\utils\loading.py", line 28, in load_from_checkpoint
+    return _loading_module(arch_version).load_from_checkpoint(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        ckpt, mask_prediction=mask_prediction, deterministic=deterministic
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\model\v2_0\loading.py", line 159, in load_from_checkpoint
+    model = build_model(config)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\model\v2_0\loading.py", line 6, in build_model
+    return FeaturesTransformer(
+        preprocess_config_x=config['preprocess_config_x'],
+    ...<141 lines>...
+        ),
+    )
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\model\v2_0\transformer.py", line 144, in __init__
+    self.get_encoders(encoder_config_x, encoder_config_y)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\model\v2_0\transformer.py", line 293, in get_encoders
+    self.cls_y_encoder = get_cls_y_encoder(**encoder_config_y)
+                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\model\v2_0\encoders.py", line 598, in get_cls_y_encoder
+    with SetRandomSeed(init_seed_dict.get('encoder_cls_y_seed', None)):
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\third_party\LimiX\model\v2_0\utils.py", line 222, in __enter__
+    self.state_torch_cuda = torch.cuda.get_rng_state()
+                            ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\torch\cuda\random.py", line 33, in get_rng_state
+    _lazy_init()
+    ~~~~~~~~~~^^
+  File "C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\torch\cuda\__init__.py", line 495, in _lazy_init
+    raise DeferredCudaCallError(msg) from e
+torch.cuda.DeferredCudaCallError: CUDA call failed lazily at initialization with error: triton.__spec__ is None
+
+CUDA call was originally invoked at:
+
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 834, in <module>
+    sys.exit(main())
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 818, in main
+    res = run_loop(units, execute, out, one_item=a.one_item, gate=gate)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 526, in run_loop
+    rec = execute(u)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 811, in execute
+    rec = execute_a25(u, table, sign_rows, a.device, out, probe=a.probe, predictor_factory=factory)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 429, in execute_a25
+    predictor, meta = predictor_factory(ctx.task, unit.seed, device)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_run.py", line 796, in factory
+    return L.build_predictor(task, seed, device, deterministic=a.limix_deterministic, mix_precision=not a.limix_fp32)
+  File "C:\Users\Shlok\Downloads\research paper for proctor\Research paper proctor 4\analysis\revamp\main\am19_limix.py", line 260, in build_predictor
+    import torch
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\torch\__init__.py", line 2167, in <module>
+    _C._initExtension(_manager_path())
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\torch\cuda\__init__.py", line 1812, in <module>
+    _lazy_call(_register_triton_kernels)
+  File "C:\Users\Shlok\AppData\Roaming\Python\Python314\site-packages\torch\cuda\__init__.py", line 421, in _lazy_call
+    _queued_calls.append((callable, traceback.format_stack()))
+

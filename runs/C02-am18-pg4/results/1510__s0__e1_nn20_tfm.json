@@ -1,0 +1,85 @@
+{
+ "rows": [
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "V1",
+   "metric": "vpr",
+   "value": 0.44831649831649834,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "V1",
+   "metric": "vpr_mass",
+   "value": 0.040819760074249756,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "V1",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "V1",
+   "metric": "flat_share",
+   "value": 0.0035149384885764497,
+   "fold": -1
+  },
+  {
+   "table": "1510",
+   "seed": 0,
+   "arm": "A1_nn20",
+   "feature": "",
+   "metric": "loss",
+   "value": 0.06378120975540258,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "V1"
+ ],
+ "device": "cuda",
+ "curves_file": "1510__s0__e1_nn20_tfm.curves.npz",
+ "k": 20,
+ "arm_label": "A1_nn20",
+ "n_train": 455,
+ "K": 16,
+ "flat_floor_used": 3.7834979593753815e-06,
+ "n_estimators_resolved": 2,
+ "exec_s": 17.950324535369873,
+ "peak_uss_gb": 2.556243896484375,
+ "memory_limits": {
+  "cap_gb": 4.0,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 5.7
+ },
+ "cuda_guard": {
+  "locks": {
+   "lock_files": [
+    "PRP4-S38.lock"
+   ],
+   "md_holder": "PRP4-S38",
+   "held_by": "PRP4-S38"
+  },
+  "free_vram_gb": 11.66,
+  "used_vram_gb": 0.0
+ },
+ "wall_s": 19.80480694770813,
+ "unit": "1510__s0__e1_nn20_tfm",
+ "table": "1510",
+ "tier": "A",
+ "seed": 0,
+ "item": "e1_nn20_tfm",
+ "arm": "tfm"
+}

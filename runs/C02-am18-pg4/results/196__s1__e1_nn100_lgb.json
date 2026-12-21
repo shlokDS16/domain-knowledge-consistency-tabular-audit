@@ -1,0 +1,147 @@
+{
+ "rows": [
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "weight",
+   "metric": "vpr",
+   "value": 0.2013406751256883,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "weight",
+   "metric": "vpr_mass",
+   "value": 0.007753810403678335,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "weight",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "weight",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "displacement",
+   "metric": "vpr",
+   "value": 0.259332622276398,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "displacement",
+   "metric": "vpr_mass",
+   "value": 0.02344807432993192,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "displacement",
+   "metric": "excl_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "displacement",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "horsepower",
+   "metric": "vpr",
+   "value": 0.12615551930396954,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "horsepower",
+   "metric": "vpr_mass",
+   "value": 0.006713157751130997,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "horsepower",
+   "metric": "excl_share",
+   "value": 0.7261306532663316,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "horsepower",
+   "metric": "flat_share",
+   "value": 0.0,
+   "fold": -1
+  },
+  {
+   "table": "196",
+   "seed": 1,
+   "arm": "A3_nn100",
+   "feature": "",
+   "metric": "loss",
+   "value": 2.764503585829336,
+   "fold": -1
+  }
+ ],
+ "features": [
+  "weight",
+  "displacement",
+  "horsepower"
+ ],
+ "device": "cpu",
+ "curves_file": "196__s1__e1_nn100_lgb.curves.npz",
+ "k": 100,
+ "arm_label": "A3_nn100",
+ "n_train": 318,
+ "K": 16,
+ "flat_floor_used": 0.0001332823963700669,
+ "exec_s": 12.685239553451538,
+ "peak_uss_gb": 0.1577606201171875,
+ "memory_limits": {
+  "cap_gb": 2.5,
+  "min_free_gb": 3.0,
+  "launch_free_gb": 3.4
+ },
+ "wall_s": 14.963917016983032,
+ "unit": "196__s1__e1_nn100_lgb",
+ "table": "196",
+ "tier": "A",
+ "seed": 1,
+ "item": "e1_nn100_lgb",
+ "arm": "lgb"
+}

@@ -1,0 +1,7 @@
+# C02 freeze amendment AM18 (2026-12-17 13:51 IST, PRP4-S38): AM-18: neighbour-count sensitivity (iii), k = 20 and 100, of H1 and H1c; exploratory, no Holm slot; run driver, report, tests, plan stub and the proposal with the final bands (s7) [adds to hash control: analysis/revamp/main/am18_pg4_plan.py, analysis/revamp/main/am18_pg4_report.py, analysis/revamp/main/am18_pg4_run.py, analysis/revamp/main/tests/test_am18_pg4.py, research/revamp/design/AM18_PG4_PROPOSAL.md]
+# Lists only the files AM18 changed; C02_FREEZE.md and C02_FREEZE.md5 are never rewritten. `--verify` reads the base list, then each amendment list in name order.
+c57a5a3d00405ccc48f39abb363899bd  analysis/revamp/main/am18_pg4_plan.py
+db5c4cf674c4097488d2db47a2267833  analysis/revamp/main/am18_pg4_report.py
+83c2d5654fca3376723355bb58b0ac08  analysis/revamp/main/am18_pg4_run.py
+25de5be5e446824fb58ecbfc590dbf36  analysis/revamp/main/tests/test_am18_pg4.py
+0abd6ec73a832b6eb533f2bbe97faa23  research/revamp/design/AM18_PG4_PROPOSAL.md

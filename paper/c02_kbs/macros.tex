@@ -1,0 +1,19 @@
+% macros.tex: macros used by sections/*.tex. No result values are defined here.
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array,longtable}
+\usepackage{xurl}
+\usepackage{xcolor}
+\usepackage{dsfont}
+\usepackage[capitalise,noabbrev]{cleveref}
+% sections write \mathbb{1} for an indicator; map that case to dsfont.
+\let\oldmathbb\mathbb
+\renewcommand{\mathbb}[1]{\ifx1#1\mathds{1}\else\oldmathbb{#1}\fi}
+% A finding that the final analysis supplies: red bracketed placeholder.
+\newcommand{\RESULT}[1]{\textcolor{red}{[RESULT: #1]}}
+% A missing item for the authors: visible bold red bracket.
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+% Archive identifier; renders as plain text until the DOI exists.
+\newcommand{\DOI}[1]{doi:#1}
+% A C-3 stage-B or verification fact that does not exist yet (S36c): visible bold bracket, never filled with an invented value.
+\newcommand{\CThreePending}[1]{\textbf{[pending: #1]}}
